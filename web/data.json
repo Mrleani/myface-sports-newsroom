@@ -1,23 +1,623 @@
 {
-  "generated_at": "2026-11-28T14:58:46.619697+00:00",
+  "generated_at": "2026-11-28T23:18:27.115223+00:00",
   "stats": {
-    "total": 2120,
+    "total": 2181,
     "categories": {
-      "football": 1363,
-      "formula1": 411,
-      "ufc": 346
+      "football": 1401,
+      "formula1": 430,
+      "ufc": 350
     },
     "priorities": {
-      "HIGH": 733,
-      "LOW": 1157,
-      "MEDIUM": 230
+      "HIGH": 757,
+      "LOW": 1185,
+      "MEDIUM": 239
     },
     "sources": 8,
-    "last_scan": "2026-11-28T14:58:45.113010+00:00",
-    "last_scan_new": 37,
+    "last_scan": "2026-11-28T23:18:25.225315+00:00",
+    "last_scan_new": 61,
     "last_scan_errors": 0
   },
   "articles": [
+    {
+      "url": "https://www.bbc.co.uk/iplayer/episode/m00351f4",
+      "title": "Match of the Day",
+      "summary": "Highlights from four Premier League matches, including Manchester United v Brentford.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T09:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/strategy-guide-what-are-the-tactical-options-for-the-qatar-gp.5jG6npXHmc1nInAyTc1ybT",
+      "title": "What are the tyre strategy options for the Qatar Grand Prix?",
+      "summary": "Matt Youson takes a look at the different pit stop and tyre options that are available to the teams on race day at the Lusail International Circuit.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/what-to-watch-for-in-the-qatar-grand-prix.4Y9LGig9uqFuTJv9MO8njE",
+      "title": "What To Watch For in the Qatar Grand Prix",
+      "summary": "Chris Medland picks out five key things to keep an eye on when the lights go out on race day at the Lusail International Circuit,.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/wolff-explains-why-antonelli-was-unhappy-after-qatar-gp-qualifying-as-russell-pole-merited.uq7afmkJsE6mxw2uAiY20",
+      "title": "Wolff explains why Antonelli was unhappy after Qatar Qualifying",
+      "summary": "Mercedes boss Toto Wolff has explained why Kimi Antonelli was left unhappy after Qualifying for the Qatar Grand Prix, and praised George Russell's pole position performance.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/what-the-teams-said-qualifying-in-qatar-2026.4edXRsCozPVWBb7op3mc7S",
+      "title": "What the teams said – Qualifying in Qatar",
+      "summary": "The drivers and teams report back on all the action from final practice and Qualifying at the Lusail International Circuit, ahead of the 2026 Qatar Grand Prix.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/lindblad-explains-what-made-a-big-difference-after-outpacing-a-ferrari-in-qatar-qualifying.9OF0kZXvvc3VUjgjoT8Ji",
+      "title": "Lindblad reacts to Qatar Qualifying after outpacing a Ferrari",
+      "summary": "It was a solid Qualifying for Racing Bulls at the Qatar Grand Prix, with Arvid Lindblad splitting the Ferrari cars in P8 while Liam Lawson followed in P10.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/why-did-you-send-me-first-antonelli-questions-mercedes-qualifying-run-plan-in-qatar.pxEMGQt1I1x0JFWI7YEhM",
+      "title": "Antonelli questions Mercedes’ Qualifying run plan in Qatar",
+      "summary": "Kimi Antonelli has called for a review of Mercedes’ Qualifying run plan after missing out on pole position to team mate George Russell in Qatar.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/theyve-been-in-another-category-norris-doubtful-mclaren-can-challenge-mercedes-for-victory-in-qatar.3YW7bpNm078EAB3lslCjiV",
+      "title": "Mercedes 'in another category' in Qatar – Norris",
+      "summary": "Lando Norris has praised McLaren's Qualifying performance in Qatar but is doubtful the team can challenge Mercedes for victory on Sunday.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/there-is-something-not-working-leclerc-explains-the-problem-that-impacted-his-qatar-qualifying.3pRfCOwi1D8Incz1sqMlWB",
+      "title": "Leclerc explains the ‘problem’ that impacted Qatar Qualifying",
+      "summary": "Charles Leclerc has identified what affected Ferrari’s pace as they were limited to P7 and P9 in Qualifying for the Qatar Grand Prix.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/were-not-quick-enough-verstappen-laments-red-bulls-lack-of-pace-in-qatar-gp-qualifying.4MXc5z8aK8D4Mn5MG1a2ix",
+      "title": "Red Bull 'not quick enough' in Qatar Qualifying – Verstappen",
+      "summary": "Max Verstappen believes that Red Bull are \"not quick enough\" ahead of the Qatar Grand Prix, with the Dutchman and team mate Isack Hadjar set to start on the third row of the grid.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/camara-handed-penalty-after-qatar-qualifying-incident-with-bortoleto.7x7J1uorVBmypRfRZA9QNz",
+      "title": "Camara handed penalty after Qatar Qualifying incident",
+      "summary": "Haas' Rafael Camara is set to serve a penalty following an incident during Q2 of Qualifying for the Qatar Grand Prix.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/nov/28/jude-bellingham-sent-off-for-diving-real-madrid-alaves-la-liga",
+      "title": "Jude Bellingham sent off for diving as Real Madrid slip to shock loss against Alavés",
+      "summary": "Jude Bellingham was sent off as Real Madrid were ⁠stunned 2-1 by Alavés in La Liga as ⁠their 10-game ⁠winning ​run in all competitions ended with their first home ⁠defeat this season. Toni ⁠Martínez scored in the first half ​and Ángel Pérez struck in ‌the second before Kylian Mbappé ‌pulled a goal back for José Mourinho’s side. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-11-28T22:35:08+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmwy5ngvg090o",
+      "title": "La Liga condemns racist abuse of Williams brothers",
+      "summary": "Brothers Nico and Inaki Williams are allegedly racially abused during Athletic Club's 4-3 win at Malaga.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-28T22:30:30+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13617797/manchester-united-get-worse-by-the-week-is-this-rock-bottom-or-can-new-levels-of-low-be-found-in-the-perils-of-the-premier-league-relegation-scrap",
+      "title": "How much worse can it possibly get for Man Utd?",
+      "summary": "Mauricio Pochettino is new to this. It's not his fault. But one might argue there is a reason Joshua Zirkzee had not started a Premier League game since early May until Saturday. He is not very good.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-11-28T22:30:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/videos/cq0k6ndr73zko",
+      "title": "Watch Saturday's Scottish Premiership highlights",
+      "summary": "Watch highlights of Saturday's Scottish Premiership games as Rangers go top by beating Falkirk, St Johnstone fire seven past Dundee United, while there are wins for Aberdeen, Kilmarnock and Motherwell.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-28T22:28:25+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/f1/news/12433/13617471/kimi-antonelli-explains-qatar-gp-qualifying-unhappiness-as-george-russell-targets-victory-from-pole-position",
+      "title": "Frustrated Antonelli left unhappy with Mercedes decision",
+      "summary": "A frustrated Kimi Antonelli said he wanted to \"review\" with Mercedes why they did not grant his track-positioning request for the final run of a Qatar Grand Prix qualifying session in which he was beaten to pole position by team-mate George Russell.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-11-28T21:50:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6jre5ypznleo",
+      "title": "Chelsea eye Estevao swap with Barca - Sunday's gossip",
+      "summary": "Chelsea want to swap Estevao Willian for Barcelona's Fermin Lopez, Aston Villa might terminate Alejandro Garnacho's loan, Fulham are trying to hold on to Calvin Bassey, plus more.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-28T21:26:08+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sounds/play/p0pqfswp",
+      "title": "Listen: Late Ibrox drama puts Rangers top as Saints stun United",
+      "summary": "Reaction to Saturday's Premiership matches following a dramatic afternoon.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-28T21:22:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/verstappen-points-out-why-mercedes-has-dominated-in-qatar/10878841",
+      "title": "Verstappen points out why Mercedes has dominated in Qatar",
+      "summary": "Max Verstappen feels Red Bull simply cannot match Mercedes in terms of performance around the Lusail International Circuit, having qualified in sixth place for the Formula 1 Qatar Grand Prix. After four victories in the past six grands prix for Verstappen, Mercedes is once again the dominant force in Qatar. The extent of its advantage is somewhat reminiscent of the start of this season ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-11-28T21:16:14+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/f1/news/12433/13617466/qatar-gp-qualifying-george-russell-bounces-back-with-superb-performance-to-beat-mercedes-team-mate-kimi-antonelli-to-pole-position",
+      "title": "Russell bounces back by beating Antonelli to Qatar GP pole",
+      "summary": "George Russell produced a superb performance in Qatar Grand Prix Qualifying to beat his Mercedes team-mate Kimi Antonelli to pole position.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-11-28T21:15:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/f1/news/12433/13617468/qatar-gp-ferrari-boss-frederic-vasseur-laments-worst-qualifying-of-2026-formula-1-season-for-lewis-hamilton-and-charles-leclerc",
+      "title": "Ferrari lament 'worst qualifying' of season",
+      "summary": "Ferrari boss Frederic Vasseur says the team had their \"worst\" qualifying of the season after Charles Leclerc and Lewis Hamilton qualified seventh and ninth for the Qatar Grand Prix.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-11-28T21:10:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/nov/28/city-and-co-all-huffing-and-puffing-to-keep-pace-with-the-arsenal-title-juggernaut",
+      "title": "City and co all huffing and puffing to keep pace with the Arsenal title juggernaut | Jonathan Wilson",
+      "summary": "Recent wobbles aside, Mikel Arteta’s supreme side are widening the gap to Liverpool, Brighton and Sunday’s vexed rivals Two draws in a row. Three draws and a shootout defeat in their past eight games. Three of their past four games have seen a second-half drop-off. Are Arsenal wobbling? Might there actually be some prospect of a title race? It says something for how dominant they have appeared that even slight suggestions they may not be infallible are being seized on in the desperate hope there might be a title race this season. Mikel Arteta may have looked frustrated on the touchline against Borussia Dortmund on Tuesday but his positive words post-match were surely broadly true. It might not quite have been the “brilliant” performance he claimed but, as at Newcastle last Saturday, Arsenal would have won comfortably had they not missed a string of first-half chances. “The execution,” he said, “can be better, but everything in between was really good.” That they hadn’t taken more chances, he explained, was a matter of “luck … composure … quality”. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-11-28T20:00:48+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo",
+      "title": "Pochettino's Man Utd in crisis after Brentford battering",
+      "summary": "Manchester United lose back-to-back league games by four goals after being thumped by Brentford in Mauricio Pochettino's first Premier League game in charge at Old Trafford.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-28T20:00:15+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq5y1pn7j72ro",
+      "title": "Longstaff scores twice as Leeds stay in hunt for Europe",
+      "summary": "Sean Longstaff scores two goals and sets up another as Leeds United cruises past Coventry City to boost their hopes of playing European football next season.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-28T20:00:12+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/c65y1ee1qzx7o",
+      "title": "Ipswich and Villa extend winless runs with draw",
+      "summary": "Ipswich hold Aston Villa to a draw in their Premier League clash, leaving the Tractor Boys six games without a win while Villa have yet to take victory in seven.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-28T20:00:03+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/523190/anything-but-fighting-glover-teixeira-wrote-his-first-book-reflects-on-career-highs-and-lows",
+      "title": "Anything but fighting: Glover Teixeira wrote his first book, reflects on career highs and lows",
+      "summary": "NEW YORK — Former UFC light heavyweight champion Glover Teixeira joined José Youngs on Anything But Fighting to promote his first book, ‘Breaking the Rules,’ open up about his long journey to the UFC, reflect on his career’s highs and lows, and more. Teixeira (33-9) was last seen coming up short to former champion Jamahal […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-11-28T20:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/nov/28/european-football-hamburg-bayern-munich-lazio-inter-real-madrid-psg",
+      "title": "European football: Kimmich red card for hair pull in goalless draw caps Bayern’s bad week",
+      "summary": "Munich captain sent off in 0-0 at Hamburg Lazio beat Torino to maintain Serie A title charge Bayern Munich were held to a scoreless draw at Hamburg in the Bundesliga on Saturday, with their captain, Joshua Kimmich, sent off in the first half for a hair pull, while Schalke were hammered 8-1 at Paderborn . The draw, Bayern’s second in two league games, leaves them a point behind the leaders, Borussia Dortmund, who host Bayer Leverkusen on Sunday. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-11-28T19:59:41+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/why-mercedes-caused-an-unhappy-kimi-antonelli-in-q3-at-f1s-qatar-gp/10878769",
+      "title": "Why Mercedes caused an unhappy Antonelli in Q3 at F1's Qatar GP",
+      "summary": "Mercedes boss Toto Wolff has explained why his team went against the wishes of an unhappy Kimi Antonelli during qualifying for the Formula 1 Qatar Grand Prix. The Silver Arrows took 1-2 for Sunday’s grid with George Russell on pole ahead of Antonelli, who trailed his team-mate by 0.128s while McLaren’s Lando Norris took third. Despite it being a strong performance from Mercedes ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-11-28T19:59:06+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw05399rqzqvo",
+      "title": "Lens striker Sima scores five goals in 38 minutes",
+      "summary": "Abdallah Sima becomes the first the first player to score five goals in a game in Europe’s big five leagues since 2018 as Lens beat Angers in Ligue 1.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-28T19:56:58+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm782446d9n6o",
+      "title": "Brentford aim for 'special things' after ending 89-year Old Trafford wait",
+      "summary": "Brentford have set their sights on Europe after ending 89-year wait for away victory against Manchester United.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-28T19:39:15+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/nov/28/ipswich-aston-villa-premier-league-match-report",
+      "title": "Davis earns Ipswich vital point as they recover twice to draw with Aston Villa",
+      "summary": "Unai Emery remains adamant that Aston Villa are going in the right direction, but acknowledged he was “a little bit worried” about another lead thrown away in their entertaining 2-2 draw at Ipswich. The result extended Villa’s winless run to seven matches. Villa deservedly went in front twice through Alysson and João Gomes during a one-sided first half, but Emersonn’s smart close-range finish provided a lifeline for the hosts. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-11-28T19:37:19+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno",
+      "title": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
+      "summary": "Mauricio Pochettino has suffered a nightmare start as Manchester United manager, conceding 10 goals in three matches. Is there a way out of this mess for the club?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-28T19:36:59+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13617794/ipswich-town-2-2-aston-villa-premier-league-highlights",
+      "title": "Ipswich come from behind TWICE to share points with Villa",
+      "summary": "FREE TO WATCH: Highlights from the Premier League match between Ipswich Town and Aston Villa.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-11-28T19:35:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/ipswich-town-vs-aston-villa/report/559559",
+      "title": "Ipswich twice fight back in exciting draw with Villa",
+      "summary": "Ipswich came from behind twice to pick up a 2-2 draw with Aston Villa, who extended their run of unbeaten Premier League games to eight.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-11-28T19:30:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/f1-qatar-gp-russell-beats-antonelli-to-pole/10878742",
+      "title": "F1 Qatar GP: Russell beats Antonelli to pole",
+      "summary": "George Russell has grabbed an emphatic pole for Formula 1's Qatar Grand Prix, defeating team-mate Kimi Antonelli as Mercedes blitzed the competition in Doha. On the demanding, high-downforce circuit of Lusail, Mercedes proved a step ahead of the competition in every session over the weekend, and the Silver Arrows capitalised on their cornering advantage by locking out the front ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-11-28T19:15:17+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/live-blog/11095/13210475/west-ham-latest-news",
+      "title": "West Ham latest: Injured Bowen to have scan on Sunday, reveals Parker",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-11-28T19:15:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13617781/qatar-grand-prix-qualifying-highlights",
+      "title": "Qatar Grand Prix - Qualifying Highlights",
+      "summary": "Highlights from qualifying at the 2026 Qatar Grand Prix.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-11-28T19:13:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13617771/mauricio-pochettino-admits-manchester-united-job-tougher-than-expected-after-second-successive-4-0-premier-league-thrashing",
+      "title": "Pochettino admits Man Utd job is tougher than he expected",
+      "summary": "Manchester United boss Mauricio Pochettino has admitted the job he faces at Old Trafford is \"tougher than expected\" after a humiliating 4-0 defeat to Brentford left his side facing another difficult week.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-11-28T19:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60rk07wp22vo",
+      "title": "From jeers to European dreams - how Farke transformed Leeds",
+      "summary": "Leeds United fans are starting to dream of Europe after climbing to sixth in the Premier League - but what is behind the Whites' rise under boss Daniel Farke?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-28T18:51:44+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/nov/28/manchester-united-mauricio-pochettino-brentford-relegation-threat",
+      "title": "Manchester United need it to be their darkest hour to avoid the unthinkable | Jonathan Wilson",
+      "summary": "Mauricio Pochettino desperately needs a breakthrough at Manchester United as the threat of relegation grows Presented with a fresh start, there is little fans can do other than hope. A great roar greeted Mauricio Pochettino as he emerged from the tunnel, a roar of welcome, a roar of yearning, a roar of defiance, but not, surely, a roar of expectation. Before long, the television cameras were cutting to Omar Berrada and Jason Wilcox in the stand, glum and glummer, sinking into their coats and trying to ignore the increasingly abusive criticism being hurled at them. By the end, Pochettino was walking off, hope dwindling after a second successive 4-0 defeat in England’s top tier, the worst league start by any manager in Manchester United history. Yet in some aspects, they weren’t that bad. They had 25 shots to Brentford’s 12. United shaded the xG. There were spells that, divorced of context, would have seemed quite encouraging. But this is no longer a football club that can be judged by normal standards; the dislocation between stature and performance has become so great that abnormal things keep happening. If Pochettino was not aware of that when he negotiated his contract amid a Con",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-11-28T18:44:38+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/videos/523653/missed-fists-fighter-inexplicably-continues-attacking-opponent-after-final-bell",
+      "title": "Missed Fists: Fighter inexplicably continues attacking opponent after final bell",
+      "summary": "Welcome to the latest edition of Missed Fists where we shine a light on fights from across the globe that may have been overlooked in these hectic times where it seems like there’s an MMA show every other day. That’s right, folks, after 20 weeks we have a Saturday with—gasp—NO UFC EVENT? Dana White and […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-11-28T18:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq36gj9x0kn9o",
+      "title": "4-0 win over Man Utd a 'surreal' feeling - Andrews",
+      "summary": "Brentford head coach Keith Andrews is full of praise for his side after their massive 4-0 win at Old Trafford, highlighting their mentality to \"block out the noise\" and focus on their performance.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-28T17:49:50+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm36gj95y3kgo",
+      "title": "Lampard credits high-flying Leeds after 3-0 loss",
+      "summary": "Coventry City head coach Frank Lampard post match reaction to his sides disappointing loss to Leeds United that leaves them three points above the drop with the clubs below them still to play.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-28T17:45:10+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmlyd70nd775o",
+      "title": "Difficult to be positive after Brentford loss - Pochettino",
+      "summary": "Manchester United Mauricio Pochettino says it is \"difficult to be positive\" after their four-goal home thrashing at the hands of Brentford, but that \"it is only a matter of time\" before things improve for the club.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-28T17:42:12+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/nov/28/championship-roundup-norwichs-clement-sent-off-in-bad-tempered-preston-draw",
+      "title": "Championship roundup: West Ham end winless run but lose Bowen to injury",
+      "summary": "Hammers beat Stoke 1-0 as Jarrod Bowen limps off Wolves held 0-0 at Lincoln; Birmingham 2-4 Bolton West Ham overcame the worrying loss of their talisman Jarrod Bowen to beat Stoke 1-0 at the London Stadium and record their first win under Scott Parker. A powerful Konstantinos Mavropanos header after 71 minutes denied Stoke the point Mark Robins’ side needed to take over as Championship leaders. But, as welcome as a first victory in seven matches was for West Ham, they must wait anxiously to hear the extent of what appeared to be a right ankle injury to Bowen, which forced the England international to leave the field in discomfort after only 10 minutes. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-11-28T17:32:46+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cwdr1k85kgexo",
+      "title": "Europe-chasing Leeds can 'dream big' - Farke",
+      "summary": "Leeds United manager Daniel Farke post match reaction as his side got a strong three goal win to keep in the hunt for European football for the first time since 2003.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-28T17:23:45+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/rangers-vs-falkirk/report/558421",
+      "title": "90+9! Naderi scores late winner as Rangers move top",
+      "summary": "Ryan Naderi's last-gasp penalty gave Rangers their 10th straight Premiership win as they stormed to the top of the table.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-11-28T17:20:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13617679/mauricio-pochettino-leads-man-utd-players-in-lap-of-old-trafford-after-4-0-brentford-defeat-not-fit-to-wear-the-shirt",
+      "title": "'Not fit to wear the shirt!' - Poch leads Man Utd players in lap of angry Old Trafford",
+      "summary": "Mauricio Pochettino led his players in a lap of an Old Trafford as fans sang: 'You're not fit to wear the shirt' after Brentford's 4-0 win over Manchester United in the Premier League.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-11-28T17:14:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13617677/manchester-united-0-4-brentford-premier-league-highlights",
+      "title": "Brentford thump Man Utd for FOUR to condemn Poch to Old Trafford debut defeat",
+      "summary": "FREE TO WATCH: Highlights from Manchester United’s match against Brentford in the Premier League.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-11-28T17:13:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13617660/leeds-3-0-coventry-premier-league-highlights",
+      "title": "Leeds in control as win over Coventry see Farke's side move to sixth",
+      "summary": "FREE TO WATCH: Highlights from the Premier League match between Leeds United and Coventry City.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-11-28T17:09:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6x2wjegj9nko",
+      "title": "Whose Man Utd days look numbered? Player ratings v Brentford",
+      "summary": "Callum Wilson scored twice as Brentford secured their first victory at Old Trafford since 1937 and kept Manchester United in relegation trouble - how they rated.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-28T17:04:43+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/manchester-united-vs-brentford/report/559561",
+      "title": "Poch suffers nightmare Old Trafford debut as brilliant Brentford pile on misery",
+      "summary": "Manchester United sank to another frightening low in Mauricio Pochettino's first home game in charge, thrashed 4-0 by Champions League-chasing Brentford at Old Trafford.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-11-28T17:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/nov/28/leeds-coventry-premier-league-match-report",
+      "title": "Sean Longstaff double fires Leeds past overwhelmed Coventry",
+      "summary": "Leeds are becoming the poster boys of evolutionary progress in the Premier League. In their second season back in the top flight, they sit sixth after almost a third of the season, having made light work of a meek Coventry. Sean Longstaff’s double after Dominic Calvert-Lewin’s opener were more than enough, although Leeds should have had plenty more. Guided by Daniel Farke’s efficient and effective tactics and careful recruitment, without breaking the bank, they are rapidly becoming one of the league’s least favoured opponents thanks to their physicality and technical ability. They are yet to lose here this season and never looked like relinquishing that statistic on Saturday, as fans start to dream of European qualification. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-11-28T16:54:51+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/leeds-united-vs-coventry-city/report/559560",
+      "title": "Leeds climb into top six with dominant Coventry win",
+      "summary": "Leeds' European push continued in a dominant 3-0 victory over Coventry.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-11-28T16:50:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/west-ham-united-vs-stoke-city/report/560712",
+      "title": "Parker gets first West Ham win to end winless run vs Stoke",
+      "summary": "West Ham overcame the worrying loss of talisman Jarrod Bowen to beat Stoke 1-0 at the London Stadium and record their first win under new manager Scott Parker.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-11-28T16:45:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/523663/video-song-yadong-wants-merab-dvalishvili-next-reacts-to-usman-nurmagomedov-incident",
+      "title": "Video: Song Yadong wants Merab Dvalishvili next, reacts to Usman Nurmagomedov incident",
+      "summary": "CHICAGO — UFC bantamweight contender Song Yadong, who wrestles Henry Cejudo in the main event of RAF 15, reacts to Merab Dvalishvili calling him out for his next fight, discusses his RAF match against Cejudo, reacts to Usman Nurmagomedov attacking Dvalishvili and his own run-in with Usman, and more.",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-11-28T16:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13617579/manchester-utd-vs-brentford-paul-merson-reacts-to-both-goals-from-the-visitors",
+      "title": "'They're in trouble' - Merse reacts to Brentford's FOUR goals at Man Utd",
+      "summary": "Paul Merson reacts to all FOUR goals as Manchester United are beaten 4-0 in Mauricio Pochettino's first game in charge at Old Trafford.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-11-28T15:37:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/f1-qatar-gp-fp3-report/10878646",
+      "title": "F1 Qatar GP: Antonelli takes clean sweep of top spot in practice",
+      "summary": "Kimi Antonelli has handed Mercedes a clean sweep of Qatar Grand Prix practice sessions as the Silver Arrows head to Formula 1 qualifying with a huge advantage. George Russell went quickest before halfway as teams embarked on soft-tyre runs as Mercedes' continued its ominous form on the high-downforce motorcycle circuit of Lusail, only for Antonelli to take another chunk out of that lap time in ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-11-28T15:36:53+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/f1/news/12433/13617464/qatar-gp-kimi-antonelli-fastest-in-final-practice-from-george-russell-as-mercedes-domination-continues-ahead-of-qualifying",
+      "title": "Antonelli fastest in Qatar final practice as Mercedes continue domination",
+      "summary": "Kimi Antonelli outpaced Mercedes team-mate George Russell in final practice for the Qatar Grand Prix as the Silver Arrows continued to dominate.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-11-28T15:30:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/nov/28/ashley-cole-bristol-rovers-manager-steve-evans-league-two",
+      "title": "Ashley Cole holds talks with Bristol Rovers for first management job in England",
+      "summary": "Steve Evans on the brink after 3-1 home defeat Swansea poised to appoint Freyr Alexandersson Ashley Cole is in talks with Bristol Rovers about taking his first management job in England, with Steve Evans on the brink of being sacked. Cole, whose sole senior coaching job was in Serie B with Cesena, is prominent among the candidates to succeed Evans if the League Two club decide to act. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-11-28T15:29:35+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
     {
       "url": "https://www.formula1.com/en/latest/article/live-coverage-third-practice-in-qatar-2026.tg0SyDKW7zSS95TpZSB3t",
       "title": "LIVE COVERAGE: All the action from final practice in Qatar",
@@ -57,6 +657,16 @@
       "published": "2026-11-28T14:00:00+00:00",
       "priority": "LOW",
       "first_seen": "2026-11-28T14:58:45.113010+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/523670/arman-tsarukyan-rejects-alexander-volkanovski-skipping-over-him-for-lightweight-title-this-is-only-bullsht",
+      "title": "Arman Tsarukyan rejects Alexander Volkanovski skipping over him for lightweight title: ‘This is only bullsh*t’",
+      "summary": "Arman Tsarukyan is confident that the UFC won’t pass him over. For over a year, Tsarukyan has been held by many to be the rightful next contender for the UFC lightweight title. However, things haven’t worked out for “Batman,” who was passed over for an interim title fight in January, leaving him out in the […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-11-28T14:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-11-28T23:18:25.225315+00:00"
     },
     {
       "url": "https://www.bbc.co.uk/sport/football/articles/cwj0579d8jvpo",
