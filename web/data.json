@@ -1,23 +1,823 @@
 {
-  "generated_at": "2026-11-29T14:58:48.205296+00:00",
+  "generated_at": "2026-11-29T23:39:59.970399+00:00",
   "stats": {
-    "total": 2226,
+    "total": 2308,
     "categories": {
-      "football": 1432,
-      "formula1": 438,
-      "ufc": 356
+      "football": 1486,
+      "formula1": 459,
+      "ufc": 363
     },
     "priorities": {
-      "HIGH": 771,
-      "LOW": 1210,
-      "MEDIUM": 245
+      "HIGH": 797,
+      "LOW": 1255,
+      "MEDIUM": 256
     },
     "sources": 8,
-    "last_scan": "2026-11-29T14:58:47.532511+00:00",
-    "last_scan_new": 45,
+    "last_scan": "2026-11-29T23:39:58.229116+00:00",
+    "last_scan_new": 82,
     "last_scan_errors": 0
   },
   "articles": [
+    {
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035186",
+      "title": "Watch: Match of the Day",
+      "summary": "On a big Sunday of Premier League action, Arsenal face Manchester City.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-30T00:01:59+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/qatar-lowdown-all-the-key-moments-as-antonelli-triumphs-while-russell-suffers-further-misfortune.1jjkYjXbWCCZLVAGxPCNXB",
+      "title": "All the key moments from the 2026 Qatar Grand Prix",
+      "summary": "Mercedes reminded everyone why they were crowned this season’s Teams’ Champions with a superlative performance at the Qatar Grand Prix.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/what-the-teams-said-race-day-in-qatar-2026.g6YbgxKkDW7Udph8h1Yti",
+      "title": "What the teams said – Race day in Qatar",
+      "summary": "The drivers and teams report back on all the action at the Lusail International Circuit for the 2026 Qatar Grand Prix.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/too-much-of-a-2016-reminder-wolff-explains-the-call-to-stop-antonelli-racing-russell-in-qatar.5H1v50NYMmYnvuKmJNHVnr",
+      "title": "Antonelli-Russell battle ‘too much of a 2016 reminder’ – Wolff",
+      "summary": "Toto Wolff has delved into Mercedes’ performance at the Qatar Grand Prix, including another close battle between Kimi Antonelli and George Russell.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/f2-dunne-takes-victory-and-championship-lead-in-qatar-feature-race.3QlPnis5JlXmKy5JLxCEmn",
+      "title": "Dunne takes victory and F2 championship lead in Qatar Feature Race",
+      "summary": "Alexander Dunne now leads the F2 championship standings after taking victory in the Qatar Feature Race.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/a-bit-rude-to-say-the-least-racing-bulls-drivers-offer-verdict-on-opening-lap-contact-in-qatar-gp.4tmtUZKAYLopoDac84M87o",
+      "title": "Racing Bulls drivers offer verdict on contact in Qatar GP",
+      "summary": "Arvid Lindblad and Liam Lawson have given their respective views following contact between the Racing Bulls team mates on the opening lap of the Qatar Grand Prix.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/hamilton-and-leclerc-explain-qatar-gp-issues-as-ferrari-secure-p2-in-constructors-despite-painful-run.4ynulgN6A4Ktl7SLfdA0kc",
+      "title": "Hamilton and Leclerc explain Qatar issues amid ‘painful’ run",
+      "summary": "Lewis Hamilton and Charles Leclerc ended the Qatar Grand Prix in sixth and seventh respectively, a result that secured P2 for Ferrari in the Constructors' Championship.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/piastri-insists-p3-in-qatar-definitely-the-best-we-couldve-done-after-stressful-final-stint.2jUh2LYH3bXuBxH4axJpyJ",
+      "title": "P3 in Qatar ‘definitely the best we could’ve done’ – Piastri",
+      "summary": "McLaren’s Oscar Piastri maintained his record of finishing on the podium in every Qatar Grand Prix he has competed in.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/it-definitely-hurt-my-pace-verstappen-and-hadjar-detail-damage-caused-to-red-bull-cars-in-qatar-gp.3XStNIU82DrcciAJSGb8de",
+      "title": "Red Bull drivers detail damage caused to cars in Qatar GP",
+      "summary": "Max Verstappen and Isack Hadjar have detailed the damage which both suffered in the early stages of the Qatar Grand Prix, as neither Red Bull driver managed to reach the podium.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/it-shouldnt-have-been-that-way-russell-reacts-to-damage-ruining-his-victory-chances-in-qatar-grand-prix.27NCSQqwFbiohFvxhmRaAB",
+      "title": "Russell reacts to damage ruining Qatar GP victory chances",
+      "summary": "After leading in the early stages of the Qatar Grand Prix, George Russell saw his race come undone after picking up damage to his Mercedes.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/antonelli-clarifies-offer-to-hand-russell-qatar-gp-win-as-he-celebrates-unbelievable-pace.2Ucz4CubLoz1Q6DmN4K9sD",
+      "title": "Antonelli clarifies offer to hand Russell Qatar GP win",
+      "summary": "Although Kimi Antonelli beat George Russell to victory by a considerable margin in Qatar, he had initially been willing to let his team mate overtake him.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6y490y2j0vjo",
+      "title": "Has Scotland got another three-team title race on its hands?",
+      "summary": "Heart of Midlothian's 3-1 win over reigning champions Celtic leaves Rangers top of the Scottish Premiership, so do we have a three-team title race for a second year running?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T23:16:23+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund",
+      "title": "European football: Barcelona thrash Deportivo, Dortmund slip to Leverkusen loss",
+      "summary": "Deportivo 1-5 Barcelona, Dortmund 1-2 Leverkusen Como outclass Juventus, Napoli held at Sassuolo Raphinha hit a ⁠second-half hat-trick as Barcelona crushed ⁠ Deportivo A ⁠Coruña ​5-1 at Riazor on Sunday ⁠to move five points clear at ⁠the top of ​La Liga ‌before next ‌week’s showdown with ‌their nearest challengers Atlético Madrid. Lamine Yamal and Dani Olmo also scored as Hansi Flick’s ‌side climbed to 39 points, with ​Diego Simeone’s Atleti – who won 3-2 on Saturday at struggling Elche – on 34 before Wednesday’s meeting ⁠at Camp Nou. Real ​Madrid are ​third on ​33 points after their ​surprise ‌2-1 ​home ​defeat by Alavés on Saturday. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-11-29T23:09:40+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/what-was-the-crazy-steering-wheel-issue-that-cost-lewis-hamilton-up-to-eight-seconds-in-qatar-gp/10879274",
+      "title": "Lewis Hamilton reveals \"crazy\" steering wheel issue that cost him up to eight seconds in Qatar GP",
+      "summary": "Ferrari secured second place in this year's Formula 1 constructors' championship in Qatar, but the race itself did not give the Maranello-based team much reason to be satisfied. Hamilton and Leclerc crossed the finish line in sixth and seventh at the Lusail International Circuit, with the latter being asked to hold position in the closing stages, primarily to prevent another battle between the ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-11-29T22:12:58+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/nov/29/arsenal-manchester-city-viktor-gyokeres-handball-penalty-premier-league",
+      "title": "Gyökeres hands us the perfect finale to a Premier League age of rage classic | Barney Ronay",
+      "summary": "Humdinger between Arsenal and Manchester City was the ideal game for now, with everything happening but nothing changing Was this a great game of football? By the end of a gripping, fine-margins, occasionally very funny afternoon at the Emirates, it definitely felt like a great something or other. But what exactly? Entertainmo-ball? Real‑time herd-rage creation? Rolling content lasagne? To see the world in an inconclusive 2-2 draw . Mainly, this was the perfect Premier League game for right now, in the Premier League’s season of we’re-not-really-here. Nothing much had changed at the end of two hours of rage and micro-drama. Arsenal remain safely clear at the top of the table, and fully deserving of their current status, if only on the basis of being less ruined, less failing, less hysterically wasteful than everyone else. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-11-29T21:50:01+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9p835mr6vrgo",
+      "title": "109-year-old Sirius win Swedish title for first time on dramatic final day",
+      "summary": "Swedish club Sirius win the country's top flight league, Allsvenskan, for the first time in their 119-year history.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T21:46:15+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm3egp9x124lo",
+      "title": "Who has made Troy's Premier League team of the week?",
+      "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T21:32:07+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/videos/cmrlg2n5egpxo",
+      "title": "Watch highlights as Hearts beat Celtic in Scottish Premiership",
+      "summary": "Watch highlights as Heart of Midlothian defeat Celtic 3-1 to move into third place in the Scottish Premiership, with the visitors left trailing leaders Rangers by two points.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T21:20:47+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck5y1vne89pro",
+      "title": "Richarlison on Man Utd's radar for January - Monday's gossip",
+      "summary": "Manchester United target Richarlison in January, Chelsea do not want Alejandro Garnacho to return from Aston Villa and three Serie A clubs are eyeing Joshua Zirkzee.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T21:16:24+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/f1/news/12433/13617922/george-russell-says-he-did-not-want-to-be-gifted-qatar-grand-prix-victory-from-kimi-antonelli-after-sustaining-massive-damage",
+      "title": "Russell: I didn't want to be 'gifted' Qatar GP win from Antonelli",
+      "summary": "George Russell says he didn't want victory at the Qatar Grand Prix to be \"gifted\" to him despite Kimi Antonelli offering to give up the win.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-11-29T21:15:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/f1/news/12433/13617919/lewis-hamilton-says-ferrari-made-right-call-on-holding-position-with-charles-leclerc-late-on-in-qatar-grand-prix",
+      "title": "'Why risk it?' - Hamilton defends Ferrari call to hold position",
+      "summary": "Lewis Hamilton says Ferrari made \"the smartest decision\" to freeze the position of their cars for the final laps of the Qatar Grand Prix given recent incidents after Charles Leclerc finished on his tail for sixth place.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-11-29T21:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/523328/tallison-teixeira-urges-mick-maynard-not-to-go-crazy-again-after-ufc-qatar-win",
+      "title": "Tallison Teixeira urges Mick Maynard not to ‘go crazy again’ after UFC Qatar win",
+      "summary": "MMA fighters usually ask for big-name opponents after winning fights in the UFC, calling out the highest-ranked athlete possible, but that won’t be the case with Tallison Teixeira after his UFC Qatar victory over Shamil Gaziev on Nov. 21. It’s the exact opposite of that, actually. Back to the winning column against Gaziev in Doha, […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-11-29T21:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/what-caught-mercedes-out-with-russells-damage-issue-in-qatar/10879248",
+      "title": "What caught Mercedes out with Russell’s damage issue in Qatar",
+      "summary": "The first-lap contretemps between Racing Bulls drivers Liam Lawson and Arvid Lindblad had an entirely unexpected effect on the outcome of the Qatar Grand Prix. George Russell converted pole position into the race lead – then, at the start of the second lap, encountered a debris field which included Linblad’s front-wing endplate as well as various pieces of polystyrene advertising hoardings ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-11-29T20:49:15+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo",
+      "title": "Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw",
+      "summary": "Manchester City will make an official complaint about a number of key decisions in the loss to Arsenal. Were they right?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T20:44:18+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmq8l3xvp0vdo",
+      "title": "Arsenal not at their best - but do they have realistic title rivals?",
+      "summary": "BBC Sport looks at if there is still a title race following Arsenal's draw with Manchester City.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T20:30:23+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cme39x1pp297o",
+      "title": "Holders Celtic drawn with Motherwell in Scottish Cup",
+      "summary": "Holders Celtic are drawn away to Motherwell in one of two all-Premiership ties in the fourth round of the Scottish Cup.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T20:20:27+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/c804wgpyddzqo",
+      "title": "Raphinha scores hat-trick in five-star Barcelona win",
+      "summary": "Raphinha stars for Barcelona as they thrash Deportivo in their La Liga clash, leaving Hansi Flick's side five points clear at the top of the table following Real Madrid's loss to Alaves.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T20:12:13+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq5y1p52em4po",
+      "title": "Impressive Bournemouth emerging as Champions League contenders",
+      "summary": "After beating Fulham to earn a sixth straight win in the Premier League, will Bournemouth disrupt the established order and qualify for the Champions League this season?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T20:00:30+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/c52e8n9r7vrko",
+      "title": "Everton hold Liverpool in entertaining Merseyside derby",
+      "summary": "Everton fight back after Dominik Szoboszlai gives Liverpool an early lead, putting on an impressive display at the Hill Dickinson Stadium to claim a well-earned point in another Merseyside derby spectacle.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T20:00:29+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cwlym43dxnj7o",
+      "title": "Arsenal and Man City play out controversy-filled draw",
+      "summary": "Jurrien Timber grabs a late equaliser for Arsenal as they share the spoils with Man City in match featuring VAR involvement in several key decisions.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T20:00:10+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmn0d262047zo",
+      "title": "Maddison stars in Spurs victory over 10-man Sunderland",
+      "summary": "James Maddison scores twice, including a goal directly from a corner, as Spurs defeat a struggling Sunderland were down to10 men for much of the game following Thomas Meunier's straight red card.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T20:00:07+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6808dzdny75o",
+      "title": "Bournemouth continue incredible run with win at Fulham",
+      "summary": "Bournemouth extend their Premier League win streak to six games following tight affair against Fulham, with substitute Justin Kluivert scoring the winner before seeing red.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T20:00:05+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm9q8yzyx54po",
+      "title": "Hull hold off late Palace push for back-to-back wins",
+      "summary": "Hull City survive a late scare from Crystal Palace to earn back-to-back league wins and spoil Thomas Frank's first home league game in charge.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T20:00:02+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/523921/justin-gaethje-ilia-topuria-has-no-chance-of-getting-ufc-championship-rematch-next",
+      "title": "Justin Gaethje: Ilia Topuria ‘has no chance’ of getting UFC championship rematch next",
+      "summary": "Justin Gaethje vs. Ilia Topuria will have to wait, if it ever happens. “The Highlight” authored arguably the most memorable in-cage moment of 2026 this past June when he forced Topuria to quit on the stool at UFC White House and finally became undisputed lightweight champion. It was the first loss of Topuria’s career and […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-11-29T20:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6kg7jljrl4eo",
+      "title": "Newcastle earn needed win against high-flying Brighton",
+      "summary": "Newcastle earn their first victory in four games in a resolute performance against Brighton, inflicting the Seagulls' first home defeat of the season and their second league loss in a row.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T19:59:57+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmd71yq0e71qo",
+      "title": "'We made life very difficult for ourselves' - Arteta",
+      "summary": "Arsenal manager Mikel Arteta is left to rue mistakes his side made in their draw with Man City, both on the ball and in front of goal, saying he doesn't know why they occured.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T19:46:05+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13618137/martin-oneill-fuming-by-penalty-decision-in-celtics-3-1-loss-vs-hearts-but-neil-lennon-insists-hoops-not-good-enough",
+      "title": "Celtic 'not good enough' as O'Neill left fuming by penalty call in Hearts defeat",
+      "summary": "\"Bottom line is they weren't good enough.\"",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-11-29T19:45:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cmkg51j3rp32o",
+      "title": "Police charge Hearts fan over alleged hate crime at Celtic match",
+      "summary": "Police Scotland said a 36-year-old man has been arrested and charged with a hate crime.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T19:02:26+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/523781/video-alex-pereira-spars-with-former-opponent-sean-strickland-to-get-ready-for-ufc-335",
+      "title": "Video: Alex Pereira spars with former opponent Sean Strickland to get ready for UFC 335",
+      "summary": "Alex Pereira is teaming up with a former opponent to get ready for his return to heavyweight at UFC 335. The former two-division champion showed off some footage training alongside Sean Strickland as he prepares for his return to action on Dec. 12 when he faces Russian contender Seei Pavlovich in the co-main event. Pereira […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-11-29T19:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13618057/liverpool-remain-in-transition-as-magic-james-maddison-keeps-spurs-moving-upwards-premier-league-hits-and-misses",
+      "title": "Liverpool remain in transition as Maddison's magic helps Spurs revival",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-11-29T19:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/nov/29/arsenal-manchester-city-premier-league-match-report",
+      "title": "Timber earns Arsenal dramatic draw with Manchester City before late VAR controversy",
+      "summary": "Manchester City are not in the best position to talk about injustice. Their breaches of more than 100 of the Premier League’s financial rules have seen to that. They continue to await the result of their appeal against the verdict – and the sanctions that will surely follow. But at the end of a pulsating game here, City could not help it. To put it bluntly, they felt robbed. Enzo Maresca and his players were unhappy at how Arsenal were able to equalise from a corner towards the end of regulation time, arguing that Gabriel Magalhães had stuck an elbow into the back of Gianluigi Donnarumma’s neck. It looked like a foul, albeit the City goalkeeper had to be stronger. It has been a difficult season for him. This was another bad moment. The video assistant referee (VAR), Darren England, focused on whether Jurriën Timber had used a hand to smuggle the ball over the line. He had not. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-11-29T18:54:34+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13618142/arsenal-2-2-man-city-premier-league-highlights",
+      "title": "Arsenal rescue draw vs Man City in controversy-packed game",
+      "summary": "FREE TO WATCH: Highlights from the Premier League match between Arsenal and Manchester City.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-11-29T18:53:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13618123/pen-appeal-j-gvardiol-arsenal-2-2-manchester-city",
+      "title": "Should Man City have been awarded a penalty?",
+      "summary": "Man City were denied a penalty as VAR deemed that Viktor Gyokeres had his arms in a natural position after Josko Gvardiol's stoppage time shot was blocked by the Arsenal striker.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-11-29T18:35:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqn7060pjkreo",
+      "title": "Brilliant Bouaddi and Anderson impress - Arsenal v Man City player ratings",
+      "summary": "How Arsenal and Man City players rated in Sunday's Premier League match.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T18:34:56+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13618120/man-city-denied-by-shocking-var-decision-over-handball-in-thrilling-draw-at-arsenal",
+      "title": "'Shocker', 'Disgrace', 'Unbelievable' - Pundits analyse VAR penalty controversy",
+      "summary": "Manchester City were denied by a \"shocking\" stoppage-time VAR decision over handball in their 2-2 draw with Arsenal .",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-11-29T18:29:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/arsenal-vs-manchester-city/report/559554",
+      "title": "Man City denied late penalty by VAR in stormy draw with Arsenal",
+      "summary": "Manchester City were controversially denied a stoppage-time penalty in an incident-packed 2-2 draw with Premier League leaders Arsenal at the Emirates Stadium.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-11-29T18:15:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqgm3x7yv937o",
+      "title": "Palace 'embarrassing' in defeat but can they turn it around?",
+      "summary": "Crystal Palace's 3-2 home defeat by Hull in a \"must-win\" game was \"embarrassing\" according to goalscorer Jorgen Strand Larsen - but he still sees a way out of trouble for the Eagles.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T18:08:47+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkglmzxzx2o",
+      "title": "Bayern keeper Neuer to retire at end of season",
+      "summary": "Injured Bayern Munich goalkeeper Manuel Neuer says he expects to retire at the end of this season.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T17:58:44+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sounds/play/p0pqjkb4",
+      "title": "Listen: Reaction as Hearts overwhelm Celtic to claim vital three points",
+      "summary": "Richard Gordon, Michael Stewart and Pat Bonner review Hearts 3-1 Celtic",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T17:48:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/f1-qatar-gp-report/10879111",
+      "title": "F1 Qatar GP: Antonelli wins after Russell sustains Mercedes car damage",
+      "summary": "Kimi Antonelli has snared his 10th victory of the Formula 1 season at the Qatar Grand Prix, defeating an ailing Mercedes team-mate George Russell, as Max Verstappen claimed second in the championship. Antonelli passed long-time leader Russell during the final round of pitstops as Russell suffered early car damage, with McLaren's Oscar Piastri taking the final step on the podium. Polesitter ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-11-29T17:44:44+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13618087/qatar-grand-prix-race-highlights",
+      "title": "Qatar Grand Prix: Race highlights",
+      "summary": "Highlights from the 2026 Qatar Grand Prix.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-11-29T17:43:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/f1/news/12433/13617913/qatar-gp-kimi-antonelli-wins-after-george-russell-slowed-by-debris-and-damage-on-mercedes-car-in-lusail-race",
+      "title": "Antonelli wins Qatar GP after damage scuppers Russell",
+      "summary": "World champion Kimi Antonelli claimed a fortuitous victory over George Russell in the Qatar Grand Prix after damage from debris slowed his Mercedes team-mate's car.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-11-29T17:40:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6894d909gn3o",
+      "title": "Wasteful, ill-disciplined Sunderland are own worst enemies",
+      "summary": "It never rains but it pours for Sunderland – and that's not just a comment on winter in the north east of England.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T17:33:55+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13618082/qatar-gp-kimi-antonelli-offers-to-give-win-to-george-russell-in-wholesome-gesture",
+      "title": "Antonelli offers to give Russell win",
+      "summary": "Kimi Antonelli offered to hand over his win to George Russell, although Mercedes advised against it due to Russell's time deficit.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-11-29T17:32:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/c65y13nqyx1jo",
+      "title": "Crystal Palace need to strengthen in January - Frank",
+      "summary": "Crystal Palace manager Thomas Frank says his side have improvements to make in the January transfer window as his first home Premier League match in charge of the Eagles ends in defeat to Hull.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T17:06:28+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/523365/matt-brown-offers-advice-to-navajo-stirling-amid-calls-for-him-to-fight-carlos-ulberg-next",
+      "title": "Matt Brown offers advice to Navajo Stirling amid calls for him to fight Carlos Ulberg next",
+      "summary": "Navajo Stirling might soon find himself in a tough position. Following his stunning knockout win over Jiri Prochazka at UFC Qatar, the popular opinion is that Stirling could be next in line for a title shot but that puts him in direct opposition to his teammate Carlos Ulberg, who is the reigning UFC light heavyweight […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-11-29T17:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/nov/29/hearts-celtic-scottish-premiership-match-report",
+      "title": "McPake’s stunner helps Hearts gain revenge on dismal weekend for Celtic",
+      "summary": "Hearts and their supporters had waited six long months for this. Only a trophy win for the Edinburgh club at the expense of Celtic may exorcise ghosts from May, when the 2025-26 season concluded in agonising ­fashion for them in Glasgow. This was, however, an afternoon of maroon redemption; even more so given the 7-1 thumping dished out to them by Celtic in October. From the position of a goal behind, Hearts roared back to remind Scottish football they remain a credible force. This proved a troubling weekend for Celtic. Rangers’ late, late show over Falkirk had planted the Ibrox side atop the league before Martin O’Neill and his players reached Edinburgh. Rather than respond in kind, Celtic wilted when Hearts gained a foothold in proceedings. Celtic’s annual general meeting on Tuesday was likely to be a platform for disillusioned ­supporters even before this defeat. The tone of that get together has now been cranked up several notches. The ragged, unsophisticated nature of Celtic’s performance must worry O’Neill. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-11-29T16:59:37+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13618064/qatar-gp-george-russell-loses-lead-after-team-struggle-to-remove-debris-from-car",
+      "title": "How Russell lost Qatar lead as team struggled to remove debris",
+      "summary": "George Russell was forced to pit during the Qatar GP so the Mercedes team could remove debris stuck in his car.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-11-29T16:58:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqdj12vmg1vxo",
+      "title": "A privilege to have 'special' Maddison - De Zerbi",
+      "summary": "Tottenham head coach Roberto De Zerbi praises the performance of James Maddison, who scored twice in their win at Sunderland in the Premier League.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T16:54:41+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/hearts-vs-celtic/report/558419",
+      "title": "McPake hits stunner as Hearts stop Celtic from reclaiming top spot",
+      "summary": "Celtic were unable to reclaim top spot in the Scottish Premiership as they were blown away by Hearts at Tynecastle Park.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-11-29T16:50:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/c39w9yzx1dj7o",
+      "title": "Rose delights in 'remarkable' Bournemouth winning run",
+      "summary": "Bournemouth head coach Marco Rose highlights the \"quality\" and \"togetherness\" of his side in their sixth successive victory in the Premier League, this time defeating Fulham at Craven Cottage.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T16:48:06+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13618048/qatar-gp-more-disaster-lewis-hamilton-confused-by-pit-call-as-charles-leclerc-gets-a-slow-stop",
+      "title": "Hamilton confused by pit call as Leclerc gets a slow stop!",
+      "summary": "Lewis Hamilton was left confused after Ferrari stayed out during the VSC, followed by more disaster as Charles Leclerc got a slow stop in the pits.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-11-29T16:34:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13618046/fulham-1-2-bournemouth-premier-league-highlights",
+      "title": "Bournemouth defeat Fulham to claim eleventh win in a row despite late red",
+      "summary": "FREE TO WATCH: Highlights from Fulham’s match against Bournemouth in the Premier League.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-11-29T16:31:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13618041/crystal-palace-2-3-hull-premier-league-highlights",
+      "title": "Hull hold on for all three points at Palace",
+      "summary": "FREE TO WATCH: Highlights from the Premier League match between Crystal Palace and Hull City.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-11-29T16:26:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/nov/29/brighton-newcastle-premier-league-match-report",
+      "title": "Newcastle hold on after Barnes’s early penalty and bring Brighton back down to earth",
+      "summary": "Another defeat for Brighton. Their dream sequence is grinding to a halt. A resetting of targets is in order, fantasies of a title challenge slipping from reality. Champions League football next season remains very much on, though losing their last game before December, a calendar month where Fabian Hürzeler is yet to enjoy victory, was untimely. Had Sergej Jakirovic, Hull’s victorious head coach last week, hit on a blueprint to calm the Brighton storm? Would Matthias Jaissle, with shared history from Hoffenheim days with both Hürzeler and Pascal Gross, follow a similar pathway? A 2-2 draw with Arsenal suggested an uneven Newcastle season had grounds for improvement. “If you show like that against – at the moment – the best team in Europe you can challenge any team,” said Jaissle. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-11-29T16:25:20+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/nov/29/sunderland-tottenham-premier-league-match-report",
+      "title": "Maddison scores direct from a corner as Tottenham win at 10-man Sunderland",
+      "summary": "Once again, this fixture proved synonymous with suffering and sadness. The only difference was that, this time, Tottenham were the team inflicting the wounds. Almost eight months on from Roberto De Zerbi’s first game in charge of a then relegation-threatened Spurs, which ended in a debilitating 1-0 defeat here that left players in the away dressing room close to tears, it was Sunderland’s turn to feel doubt-inducing pain. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-11-29T16:23:49+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/nov/29/crystal-palace-hull-premier-league-match-report",
+      "title": "McBurnie on target again for Hull to give Crystal Palace and Frank sinking feeling",
+      "summary": "A match that began in autumn sunshine ended in wintry darkness and you don’t need the mind of a poet to see a message for Crystal Palace there. After conceding three goals to a promoted side for the third time this season, Palace remain rooted to the bottom of the table and Thomas Frank’s honeymoon as manager is definitively over. The Dane was already casting forward to the transfer window as he looked to pick the bones out of this capitulation, with two late consolation goals only giving the scoreline a veneer of respectability. Sergej Jakirovic’s side were stronger and smarter than their hosts and continued the form that has taken the Premier League by surprise. While the Serb insists “our target is clear, we’re not looking up”, Hull now have an eight-point gap to the relegation zone. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-11-29T16:17:49+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/nov/29/fulham-bournemouth-premier-league-match-report",
+      "title": "Brillliant Bournemouth make it 11 wins in a row after Kluivert strikes at Fulham",
+      "summary": "Marco Rose knows his Bournemouth side will get “no trophy” for being Europe’s most in-form side after they extended their winning run to 11 in all competitions with victory at Fulham. That, combined with Real Madrid’s defeat by Alavés on Saturday, ending their own 10-match winning streak, means that no team in Europe’s top five leagues now has a longer unbroken winning streak than Bournemouth. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-11-29T16:17:21+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13618031/brighton-0-1-newcastle-premier-league-highlights",
+      "title": "Important win for Newcastle as Brighton's unbeaten home record ends",
+      "summary": "FREE TO WATCH: Highlights from the Premier League match between Brighton and Newcastle United.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-11-29T16:14:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13618024/sunderland-0-2-spurs-premier-league-highlights",
+      "title": "Maddison double gives Spurs win over 10-man Sunderland",
+      "summary": "FREE TO WATCH: Highlights from Sunderland’s match against highlights in the Premier League.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-11-29T16:09:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13618022/qatar-gp-russell-holds-lead-as-hamilton-passes-leclerc-on-opening-lap",
+      "title": "Opening lap carnage! Lindblad obliterates marker board as Hamilton passes Leclerc",
+      "summary": "George Russell holds the lead on the opening lap of the Qatar GP, as Lewis Hamilton gets past Charles Leclerc.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-11-29T16:08:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/523880/artem-lobov-blames-khabib-nurmagomedov-for-escalating-infamous-confrontation-he-came-back-with-10-people",
+      "title": "Artem Lobov blames Khabib Nurmagomedov for escalating infamous confrontation: ‘He came back with 10 people’",
+      "summary": "Artem Lobov still remembers the part he played in one of the ugliest incidents in UFC history. April 2018. Brooklyn. UFC 223 fight week. Lobov has a heated confrontation with soon-to-be lightweight champion Khabib Nurmagomedov at a hotel, kicking off a chain of events that ends with Lobov’s close friend Conor McGregor flying in from […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-11-29T16:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/sunderland-vs-tottenham-hotspur/report/559563",
+      "title": "Maddison scores direct from a corner as Spurs win at 10-man Sunderland",
+      "summary": "James Maddison's double, including a goal directly from a corner, gave Tottenham a 2-0 win at 10-man Sunderland to leave the Black Cats in the relegation zone.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-11-29T16:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/nov/29/liverpool-everton-andoni-iraola-david-moyes-merseyside-derby-premier-league",
+      "title": "Iraola frustrated by Liverpool’s lack of ‘sharpness’ in derby draw with Everton",
+      "summary": "Liverpool head coach says draw ‘not a good point for us’ David Moyes pleased with ‘a committed performance’ Andoni Iraola lamented a lack of “cleanness and sharpness” from Liverpool as their impressive recent run came to a halt in the 249th Merseyside derby at Everton. Dominik Szoboszlai appeared to have set Liverpool on course for a fourth successive win in all competitions, and fourth consecutive derby triumph for the first time since 1991, with a fifth-minute opener at Hill Dickinson Stadium. But an unfortunate own goal from the Liverpool defender Jeremie Frimpong, plus a determined response from David Moyes’s team, gave Everton a deserved share of the spoils . Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-11-29T15:54:34+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c674292k81wxo",
+      "title": "Reality bites for 'pathetic' Cardiff in derby loss",
+      "summary": "Cardiff City's lack of depth is exposed and their defending labelled \"pathetic\" as they are beaten 3-0 by Swansea City.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T15:46:33+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvg2r22dpg1o",
+      "title": "Dewsbury-Hall is Everton's jewel - but will he ever play for England?",
+      "summary": "Kiernan Dewsbury-Hall was Everton's shining light again but will make an appearance for England?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T15:43:50+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/nov/29/police-called-manchester-united-training-ground-fan-protest",
+      "title": "Police called to Manchester United’s training ground after fan protest",
+      "summary": "GMP called to Carrington training complex on Sunday No arrests after protest ‘passed peacefully and dispersed’ Police were called to attend a protest outside Manchester United’s training ground on Sunday, but no arrests were made. It is understood there were very few people at the Carrington complex, with the players being on a day off following United’s 4-0 home defeat to Brentford . That match had seen fans ramp up their protests against the club’s ownership and plans to demolish Old Trafford. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-11-29T15:20:07+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2xrx3ex90o",
+      "title": "'100% sure there was contact' - Bellingham denies diving",
+      "summary": "Jude Bellingham denies diving after he was sent off during Real Madrid's 2-1 defeat by Alaves in La Liga on Saturday.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T15:11:52+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/boxing/523787/eddie-hearn-accuses-dana-white-of-sabotaging-tyson-fury-vs-anthony-joshua-card-they-want-it-to-fail",
+      "title": "Eddie Hearn accuses Dana White of sabotaging Tyson Fury vs. Anthony Joshua card: ‘They want it to fail’",
+      "summary": "Eddie Hearn has heard the complaints about the Tyson Fury vs. Anthony Joshua undercard and bout times, and he’s wondering if it is all part of Dana White’s plan. Fury and Joshua meet in a highly anticipated battle of heavyweight boxing stars on Dec. 12 at Principality Stadium in Cardiff, Wales, and so far there […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-11-29T15:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cqlyklkdkg3eo",
+      "title": "Police at Man Utd training ground over fan protest",
+      "summary": "Police say the protest at Manchester United's Carrington training ground passed peacefully.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T14:59:24+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
+    },
     {
       "url": "https://www.formula1.com/en/latest/article/our-final-qatar-grand-prix-betting-predictions-before-lights-out-at-lusail-international-circuit.2dx6X3pu7ywa7QbAuYBCf6",
       "title": "Our final Qatar Grand Prix betting predictions",
@@ -167,6 +967,16 @@
       "published": "2026-11-29T14:00:00+00:00",
       "priority": "LOW",
       "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/520385/carlos-prates-islam-makhachev-has-no-way-to-run-or-hide-after-i-beat-michael-morales",
+      "title": "Carlos Prates: Islam Makhachev has ‘no way to run or hide’ after I beat Michael Morales",
+      "summary": "Carlos Prates is still trying to figure out why he’s not fighting Islam Makhachev for the undisputed welterweight title in January instead of going for an interim belt against Michael Morales. The original plan for UFC 336 was pitting Prates against Makhachev in the main event, but the reigning welterweight champion ultimately turned down the […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-11-29T14:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
     },
     {
       "url": "https://www.bbc.co.uk/sport/football/articles/cv62pzkpdklgo",
@@ -977,6 +1787,16 @@
       "published": "2026-11-28T17:04:43+00:00",
       "priority": "LOW",
       "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/nov/28/manchester-united-brentford-premier-league-match-report",
+      "title": "Manchester United mauled by Brentford in Pochettino’s ugly Old Trafford debut",
+      "summary": "Utter despair for Mauricio Pochettino’s new Manchester United project; sheer deserving delight for Brentford who ended an 89-year wait to win here. They made this fine history because they were ruthless – Callum Wilson’s double preying on the latest Senne Lammens, Lisandro Martínez and Harry Maguire errors and sending them on their way to a memorable triumph. For United, it was the latest in a sorry catalogue of horror shows, from front to back. To paraphrase the famous cricket aphorism: they can’t attack, can’t defend and the midfield is a liability too. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-11-28T17:03:40+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T23:39:58.229116+00:00"
     },
     {
       "url": "https://www.skysports.com/football/manchester-united-vs-brentford/report/559561",
