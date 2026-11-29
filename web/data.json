@@ -1,23 +1,293 @@
 {
-  "generated_at": "2026-11-28T23:18:27.115223+00:00",
+  "generated_at": "2026-11-29T14:58:48.205296+00:00",
   "stats": {
-    "total": 2181,
+    "total": 2226,
     "categories": {
-      "football": 1401,
-      "formula1": 430,
-      "ufc": 350
+      "football": 1432,
+      "formula1": 438,
+      "ufc": 356
     },
     "priorities": {
-      "HIGH": 757,
-      "LOW": 1185,
-      "MEDIUM": 239
+      "HIGH": 771,
+      "LOW": 1210,
+      "MEDIUM": 245
     },
     "sources": 8,
-    "last_scan": "2026-11-28T23:18:25.225315+00:00",
-    "last_scan_new": 61,
+    "last_scan": "2026-11-29T14:58:47.532511+00:00",
+    "last_scan_new": 45,
     "last_scan_errors": 0
   },
   "articles": [
+    {
+      "url": "https://www.formula1.com/en/latest/article/our-final-qatar-grand-prix-betting-predictions-before-lights-out-at-lusail-international-circuit.2dx6X3pu7ywa7QbAuYBCf6",
+      "title": "Our final Qatar Grand Prix betting predictions",
+      "summary": "Our expert betting writers bring you their final predictions and latest odds before the Qatar Grand Prix.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/our-qatar-grand-prix-bet-builder-selections-after-george-russell-claims-pole-position.7wzHjoOmW9wT3vmNIKMDd8",
+      "title": "Our Qatar GP Bet Builder as Russell starts on pole",
+      "summary": "We have picked a five-leg Bet Builder for Qatar, including podium and top-six finish selections.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/it-is-unbelievable-what-he-has-achieved-f1-drivers-pay-tribute-to-retiring-motogp-legend-marc-marquez.yOhgaz9R8orc8Wf3ApXLm",
+      "title": "F1 drivers pay tribute to retiring MotoGP legend Marquez",
+      "summary": "Drivers have paid tribute to legendary motorcycle racer Marc Marquez, who recently announced his retirement after winning a record-equalling eighth MotoGP title.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/i-pushed-it-to-the-absolute-limit-bearman-surprises-haas-with-perfect-lap-to-earn-p11-in-qatar.7mrKzD3EqU8aIASAyKYfWM",
+      "title": "Bearman surprises Haas with 'perfect lap' to earn P11 in Qatar",
+      "summary": "Haas' Ollie Bearman executed a superb lap to qualify P11 for the Qatar Grand Prix.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/gasly-identifies-where-alpine-are-lacking-in-qatar-as-he-reflects-on-challenging-weekend-so-far.3JndYziyDQgtdw8jVuBVqA",
+      "title": "Gasly identifies where Alpine are lacking in Qatar",
+      "summary": "Pierre Gasly and Franco Colapinto reflected on a challenging Qualifying for the Qatar Grand Prix as Alpine struggled to replicate their impressive Las Vegas form.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/c50mdlepwvg4o",
+      "title": "Moyes praises 'excellent' Everton players after derby draw",
+      "summary": "Everton manager David Moyes says his players delivered some \"excellent performances\" as they fought back to earn a draw in the Merseyside derby.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T14:51:19+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqd01d9k4k0zo",
+      "title": "Point not good enough for Liverpool - Iraola",
+      "summary": "Liverpool's Andoni Iraola says a draw was not \"a good result for us\" after the Merseyside derby finished 1-1.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T14:45:28+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/live/2026/nov/29/brighton-v-newcastle-sunderland-v-tottenham-and-more-premier-league-live",
+      "title": "Brighton v Newcastle, Sunderland v Tottenham, and more: Premier League – live",
+      "summary": "️⚽️ Premier League updates from the 2.05pm GMT kick-offs ⚽️ Live match centre | Latest table | Follow us on BlueSky Dominic Booth is here and the football is not far away – kick-off is in 15 minutes’ time. Manchester United will be bottom of the Premier League if Crystal Palace beat Hull at Selhurst Park this afternoon. In case you’ve been living under a rock, here’s how Mauricio Pochettino’s first home game in charge went down yesterday … Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-11-29T14:44:39+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/arsenal-vs-manchester-city/live/559554",
+      "title": "Arsenal vs Man City team news and build-up LIVE!",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-11-29T14:40:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13617961/qatar-gp-rio-ferdinand-chats-f1-then-goes-in-on-man-utd-woes",
+      "title": "'Don't ruin my day!' - Ferdinand chats F1 then goes in on Man Utd woes!",
+      "summary": "Rio Ferdinand discusses Kimi Antonelli's sensational season in F1 and shares his throughts on Man Utd woes.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-11-29T14:24:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/everton-vs-liverpool/report/559557",
+      "title": "Liverpool held by Everton in lively derby as Szoboszlai scores stunner",
+      "summary": "Liverpool had their recent winning momentum halted by rivals Everton in a lively 1-1 draw at the Hill Dickinson Stadium.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-11-29T14:15:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/nov/29/everton-liverpool-premier-league-match-report",
+      "title": "Everton battle back to claim draw against Liverpool in frantic Merseyside derby",
+      "summary": "Andoni Iraola had hoped to become the seventh permanent Liverpool manager to savour victory in his first Merseyside derby but, despite the perfect start and growing momentum in the visiting ranks, Everton were in no mood to stand aside. An entertaining 249th edition of the most played derby in English football ended in a deserved draw after Jeremie Frimpong’s unfortunate own goal cancelled out Dominik Szoboszlai’s early opener. Szoboszlai struck Liverpool’s 300th league goal against their old rivals from the visitors’ first meaningful attack but the immediate sense of foreboding that filled Hill Dickinson Stadium was misplaced. David Moyes’s side responded impressively and, while they needed a slice of fortune to restore parity, their overall display merited a share of the points. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-11-29T14:08:52+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13617950/everton-1-1-liverpool-premier-league-highlights",
+      "title": "Points shared in entertaining Merseyside derby",
+      "summary": "FREE TO WATCH: Highlights from Everton’s match against Liverpool in the Premier League.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-11-29T14:06:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/nov/29/swansea-cardiff-championship-match-report",
+      "title": "Swansea soar to take south Wales derby spoils and leave Cardiff flagging",
+      "summary": "Swansea claimed the south Wales derby bragging rights with a 3-0 win over Cardiff to return to the Championship playoff places. Joseph Opoku, the Cardiff-born captain Ben Cabango and Zan Vipotnik were on target as Swansea moved up to seventh and five points off the top. For Cardiff, it was more away-day misery as the search for a win on the road this season continues. They drop to 19th after a third successive defeat, four points above the relegation zone with Brian Barry-Murphy’s squad looking thin. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-11-29T14:05:34+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/f1/live-blog/12433/13617480/f1-qatar-gp-live-race-updates-results-stream-and-highlights-from-22nd-round-of-2026-formula-1-season-in-doha",
+      "title": "Qatar GP: Russell heads Antonelli on front row with Mercedes rivals in behind LIVE!",
+      "summary": "",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-11-29T14:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv62pzkpdklgo",
+      "title": "Who had a game to forget? - player ratings for Everton v Liverpool",
+      "summary": "How Everton and Liverpool's players rated in their Premier League match",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T13:53:50+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/swansea-city-vs-cardiff-city/report/560710",
+      "title": "Swansea thrash Cardiff in South Wales derby",
+      "summary": "Swansea claimed the South Wales derby bragging rights with a 3-0 win over Cardiff to return to the Championship play-off places.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-11-29T13:50:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/hearts-vs-celtic/live/558419",
+      "title": "Can Celtic reclaim top spot vs Hearts LIVE on Sky!",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-11-29T13:35:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/live-blog/11095/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "title": "Fulham latest: Bobb to undergo scan on groin injury",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-11-29T13:15:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/why-max-verstappen-thinks-qatar-gp-reality-check-is-actually-positive-for-red-bull/10879009",
+      "title": "Why Verstappen thinks Qatar GP reality check is actually positive for Red Bull",
+      "summary": "Things have largely been on an upward trajectory for Max Verstappen and Red Bull over the past few Formula 1 weekends. In fact, since the Spanish Grand Prix in Madrid, Verstappen alone has scored more points than both Mercedes drivers combined, and the same applies when comparing his tally with those of Ferrari and McLaren. Ahead of the Qatar Grand Prix, Verstappen had already said that things ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-11-29T12:35:32+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/fulham-vs-bournemouth/live/559558",
+      "title": "Fulham level against Bournemouth as Bassey reprieved for error LIVE!",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-11-29T12:35:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/crystal-palace-vs-hull-city/live/559556",
+      "title": "McBurnie heads Hull in front at Crystal Palace LIVE!",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-11-29T12:30:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/sunderland-vs-tottenham-hotspur/live/559563",
+      "title": "Ten-man Sunderland miss chance to equalise against Tottenham LIVE!",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-11-29T12:25:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-newcastle-united/live/559555",
+      "title": "Newcastle in front at Brighton through Barnes penalty LIVE!",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-11-29T12:15:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwkgry7e4g39o",
+      "title": "Bristol Rovers sack Evans after latest home defeat",
+      "summary": "Bristol Rovers part company with manager Steve Evans following a 10th defeat of the season against Tranmere Rovers.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T12:03:04+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwdd1mvgv188o",
+      "title": "Arsenal keeper Raya awaits medical clearance to face Man City",
+      "summary": "Arsenal hope David Raya will be fit to face Manchester City as medical staff prepare to test his injured shoulder.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T11:54:40+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/mclaren-asks-for-clear-guidance-as-pirelli-maintains-qatar-gp-stint-limit/10878983",
+      "title": "McLaren asks for \"clear guidance\" as Pirelli maintains Qatar GP stint limit",
+      "summary": "McLaren boss Andrea Stella has urged for “clear guidance” from Formula 1’s tyre supplier Pirelli after it confirmed it will not lower the stint limit at the Qatar Grand Prix. Drivers are restricted to maximum stint lengths of 27 laps during Sunday’s race at Lusail International Circuit, which is two more per stint than 2025’s limit for the 57-lap contest. It is due to tyre wear ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-11-29T11:29:29+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
     {
       "url": "https://www.bbc.co.uk/iplayer/episode/m00351f4",
       "title": "Match of the Day",
@@ -27,6 +297,156 @@
       "published": "2026-11-29T09:00:00+00:00",
       "priority": "LOW",
       "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvg2dx3qxzyo",
+      "title": "Stopping Pajor key to Republic of Ireland World Cup hopes",
+      "summary": "BBC Sport NI looks at how Republic of Ireland will try to contain Poland's prolific captain Ewa Pajor over two legs as they look to qualify for the Women's World Cup.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T08:51:18+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjwy5ng0y6rqo",
+      "title": "'Duran committed to Celtic despite Premier League interest' - gossip",
+      "summary": "Reports suggest Camilo Duran does not expect to leave Celtic any time soon despite rumoured interest from the Premier League.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T08:43:24+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/nov/29/jack-wilshere-aaron-ramsey-luton-oxford-league-one",
+      "title": "Ramsey and Wilshere reunite to see Luton and Oxford deliver breathless draw",
+      "summary": "Former teammates turned rival managers are making their mark, but a striker older than both sealed point Jack Wilshere and Aaron Ramsey were keen to divert the attention away from themselves in the buildup to Saturday’s clash between two of the form sides in League One. At the full-time whistle after a breathless 2-2 draw between Luton and Oxford, with multiple players strewn across the pitch in exhaustion, there were not many eyes on the two former Arsenal teammates as they shook hands in the dugout at Kenilworth Road. Nahki Wells, who at 36 is older than both Wilshere and Ramsey, converted his late penalty to earn Luton a point in a game made exciting by two teams that approached it in different ways. “Like I said before, it was not about me and Jack,” Ramsey said at full-time. “It was about the teams that are out there. It was a great advert for League One.” Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-11-29T07:55:03+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9e85715my6zo",
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T07:39:57+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60md827w38mo",
+      "title": "Why counter-attacks will be crucial for Man City against Arsenal - Pulis",
+      "summary": "BBC Sport columnist Tony Pulis explains what Arsenal and Manchester City do without the ball could decide Sunday's clash of the Premier League giants.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T06:51:26+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck9q8yj9893do",
+      "title": "Arsenal v Man City: The title showdown that probably doesn't matter",
+      "summary": "Arsenal and Manchester City face each other in a title showdown which may end up being meaningless.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T06:25:57+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/raf-wrestling/523815/henry-cejudo-vs-arman-tsarukyan-headlines-raf-17",
+      "title": "Henry Cejudo vs. Arman Tsarukyan headlines RAF 17",
+      "summary": "Arman Tsarukyan is still waiting for the call to fight for a UFC title, but he’ll get his chance to tangle with a two-time UFC champion on the RAF mats soon. On Saturday, following RAF 15, MMA Fighting’s Mike Heck confirmed with RAF co-founder Chad Bronstein that Tsarukyan is set to wrestle former UFC bantamweight […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-11-29T05:12:23+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/523865/henry-cejudo-calls-out-arman-tsarukyan-after-quick-technical-fall-victory-over-song-yadong-in-raf-15-main-event",
+      "title": "Henry Cejudo calls out Arman Tsarukyan after quick technical fall victory over Song Yadong in RAF 15 main event",
+      "summary": "Olympic gold medalist Henry Cejudo got a measure of revenge on Saturday after he dominated former UFC opponent Song Yadong in the RAF 15 main event. After eye pokes marred their actual fight, Cejudo wanted to get one back and he showed off his superior wrestling skills on Saturday. Cejudo went up quickly in the […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-11-29T04:34:21+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2wr4mx1v2o",
+      "title": "Will Wilkinson's story lead to a sixth World Cup?",
+      "summary": "The remarkable story of Rhian Wilkinson, the Wales head coach who is hoping to lead the land of her mother to a first Women's World Cup.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T04:32:31+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/raf-wrestling/523684/raf-15-live-blog-henry-cejudo-vs-song-yadong",
+      "title": "RAF 15 live blog: Henry Cejudo vs. Song Yadong",
+      "summary": "This is the live blog for Henry Cejudo vs. Song Yadong, the lightweight crossover title match on Saturday night at NOW Arena in Chicago. This is Cejudo’s fourth RAF match and the first defense of the lightweight crossover championship that he won by pinning Merab Dvalishvili at RAF 12 in August. The former Olympic champion […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-11-29T04:25:26+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/raf-wrestling/523816/raf-15-results-arman-tsarukyan-pins-anthony-pettis-just-45-seconds-into-opening-round",
+      "title": "RAF 15 results: Arman Tsarukyan pins Anthony Pettis just 45 seconds into opening round",
+      "summary": "Arman Tsarukyan needed just 45 seconds to score a takedown and a pin to dispatch former UFC champion Anthony Pettis at RAF 15 on Saturday. It was a rapid fire sequence with Tsarukyan scoring a takedown and then putting Pettis’ shoulders the mat, which the referee immediately called to end the match. Afterwards, Tsarukyan acknowledged […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-11-29T04:19:06+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/raf-wrestling/523689/raf-15-live-blog-arman-tsarukyan-vs-anthony-pettis",
+      "title": "RAF 15 live blog: Arman Tsarukyan vs. Anthony Pettis",
+      "summary": "This is the live blog for Arman Tsarukyan vs. Anthony Pettis, the middleweight crossover title match on Saturday night at NOW Arena in Chicago. Considered by many to be the face of RAF, this is Tsarukyan’s eleventh match in RAF this year. The only setback Tsarukyan has suffered in his RAF career is a points […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-11-29T04:12:14+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq7420v0ene3o",
+      "title": "What Farke is doing right at Leeds United",
+      "summary": "Kasper Schmeichel and Danny Murphy talk about how Daniel Farke has got Leeds United playing so well as they get another good win in the Premier League.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T00:02:04+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/crlyeqw8ve0lo",
+      "title": "How 'clever' Damsgaard picked apart Man Utd",
+      "summary": "Danny Murphy and Kasper Schmeichel break down the starring role Mikkel Damsgaard played for Brentford in their 4-0 win at Manchester United in the Premier League.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-29T00:02:01+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/523775/baisangur-susurkaev-out-of-ufc-335-due-to-injury-damian-pinas-calls-him-a-pssy",
+      "title": "Baisangur Susurkaev out of UFC 335 due to injury, Damian Pinas calls him a ‘p*ssy’",
+      "summary": "UFC 335 has taken a hit with top prospect Baisangur Susurkaev out of his scheduled fight against Damian Pinas on Dec. 12 in Las Vegas. On Saturday, Susurkaev took to Instagram where he revealed that he suffered a broken foot in training that is going to prevent him from competing again before the end of […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-11-28T23:30:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
     },
     {
       "url": "https://www.formula1.com/en/latest/article/strategy-guide-what-are-the-tactical-options-for-the-qatar-gp.5jG6npXHmc1nInAyTc1ybT",
@@ -127,6 +547,16 @@
       "published": null,
       "priority": "HIGH",
       "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13617849/real-madrid-1-2-alaves-la-liga-highlights",
+      "title": "Real Madrid suffer shock defeat as Bellingham is sent off",
+      "summary": "Highlights of the La Liga match between Real Madrid and Alaves.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-11-28T22:44:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
     },
     {
       "url": "https://www.theguardian.com/football/2026/nov/28/jude-bellingham-sent-off-for-diving-real-madrid-alaves-la-liga",
@@ -379,6 +809,16 @@
       "first_seen": "2026-11-28T23:18:25.225315+00:00"
     },
     {
+      "url": "https://www.theguardian.com/football/2026/nov/28/mauricio-pochettino-admits-relegation-fears-affecting-manchester-united-players",
+      "title": "‘Everyone feels the pressure’: Pochettino admits relegation fears affecting United",
+      "summary": "‘You cannot win only with the badge and the history’ United only team in top four divisions with one win Mauricio Pochettino admitted the pressure of Manchester United being in the relegation zone is affecting players’ ability to perform. Saturday’s 4-0 loss to Brentford at Old Trafford followed last Sunday’s 4-0 defeat at Liverpool in his first match in charge. United began brightly, but folded against Brentford as Callum Wilson scored in the 19th and 32nd minutes, before Kristoffer Ajer and Kevin Schade added to the hosts’ misery on 82 minutes and in added time. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-11-28T19:13:24+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
+    },
+    {
       "url": "https://www.skysports.com/watch/video/13617781/qatar-grand-prix-qualifying-highlights",
       "title": "Qatar Grand Prix - Qualifying Highlights",
       "summary": "Highlights from qualifying at the 2026 Qatar Grand Prix.",
@@ -417,6 +857,16 @@
       "published": "2026-11-28T18:44:38+00:00",
       "priority": "MEDIUM",
       "first_seen": "2026-11-28T23:18:25.225315+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx7v21l9mgpzo",
+      "title": "Sky still the limit for Wrexham - Parkin",
+      "summary": "Departing assistant manager Steve Parkin believes the sky is the limit for Wrexham as he leaves the Championship club following 292 matches in the dugout.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-28T18:11:38+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-11-29T14:58:47.532511+00:00"
     },
     {
       "url": "https://www.mmafighting.com/videos/523653/missed-fists-fighter-inexplicably-continues-attacking-opponent-after-final-bell",
