@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-02T01:05:05.145224+00:00",
+  "generated_at": "2026-12-03T06:08:53.019878+00:00",
   "stats": {
-    "total": 2466,
+    "total": 2568,
     "categories": {
-      "football": 1592,
-      "formula1": 488,
-      "ufc": 386
+      "football": 1661,
+      "formula1": 502,
+      "ufc": 405
     },
     "priorities": {
-      "HIGH": 845,
-      "LOW": 1340,
-      "MEDIUM": 281
+      "HIGH": 873,
+      "LOW": 1405,
+      "MEDIUM": 290
     },
     "sources": 8,
-    "last_scan": "2026-12-02T01:05:03.681208+00:00",
-    "last_scan_new": 98,
+    "last_scan": "2026-12-03T06:08:51.795700+00:00",
+    "last_scan_new": 102,
     "last_scan_errors": 0
   },
   "articles": [
@@ -37,6 +37,956 @@
       "published": "2026-12-04T01:00:00+00:00",
       "priority": "MEDIUM",
       "first_seen": "2026-12-02T01:05:03.681208+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/verstappen-to-race-at-daytona-24-hours-in-2027-aboard-mercedes-gt3.1wEpAl0aqQJ6J6d1y31a7e",
+      "title": "Verstappen to race at Daytona 24 Hours in 2027",
+      "summary": "Max Verstappen will take part in the IMSA 24 Hours of Daytona next year at the wheel of a Mercedes-AMG GT3.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/the-risk-perspective-how-f1-drivers-engineers-and-strategists-tackle-the-abu-dhabi-grand-prix.7FiKwkE7oWSAx3fqwdzDUZ",
+      "title": "How F1 drivers and strategists tackle the Abu Dhabi Grand Prix",
+      "summary": "In Formula 1, performance is decided in moments where conditions change instantly, and decisions carry consequence. The difference isn’t just speed – it’s perspective.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/whats-still-at-stake-at-the-2026-season-finale-in-abu-dhabi.6p0LSVWZQsxryT7XQfiSyP",
+      "title": "What’s still at stake at the season finale in Abu Dhabi?",
+      "summary": "There’s still plenty to be decided at the final round of the 2026 season in Abu Dhabi, from the Red Bull-McLaren contest to George Russell’s hold on P3.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/i-have-more-hope-now-alonso-on-why-he-believes-aston-martin-and-honda-can-turn-their-fortunes-around.4cVMnfMaWaV1hG6GAQUrsO",
+      "title": "Alonso has 'more hope now' with Aston Martin and Honda",
+      "summary": "Fernando Alonso has explained why he believes Aston Martin and Honda can turn their fortunes around after a difficult 2026 campaign.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/its-race-week-5-storylines-were-excited-about-ahead-of-the-2026-abu-dhabi-grand-prix.7idZLuUVfFCCzWmXc6yI8F",
+      "title": "5 storylines we're excited about ahead of the Abu Dhabi GP",
+      "summary": "With 22 race weekends down, there is just one more to go. The 2026 Formula 1 season will come to a close at the Yas Marina Circuit after a year of thrilling racing, dramatic incidents and a new World Champion being crowned. The top two positions in each championship might be confirmed, but there is still plenty to play for as we make our final stop in Abu Dhabi.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/what-tyres-will-the-teams-and-drivers-have-for-the-2026-abu-dhabi-grand-prix.6WBwC0BfRpZdK4j7VFTna7",
+      "title": "What tyres will the teams have for the Abu Dhabi Grand Prix?",
+      "summary": "The final race weekend of the 2026 season comes from the Yas Marina Circuit in Abu Dhabi, and tyre suppliers Pirelli have confirmed which compounds the teams and drivers will have to play with for the 23rd Grand Prix of the year.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/what-is-the-weather-forecast-for-the-2026-abu-dhabi-grand-prix.7qCffDhaIvrG4aZCJekQOT",
+      "title": "What is the weather forecast for the Abu Dhabi Grand Prix?",
+      "summary": "Abu Dhabi is set to host the final round of a record-breaking 2026 season, but what kind of weather conditions will the drivers enjoy at the Yas Marina Circuit?",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/how-to-stream-the-formula-1-2026-abu-dhabi-grand-prix-on-f1-tv-premium.7LHc1zWGr0nP9nsgG3Iz97",
+      "title": "How to stream the 2026 Abu Dhabi Grand Prix on F1 TV Premium",
+      "summary": "Here is all the information you need to follow the Abu Dhabi Grand Prix weekend live on F1 TV.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/slater-to-drive-for-audi-in-abu-dhabi-post-season-test.vpzPMVWHL9FedzM0uZF9m",
+      "title": "Slater to drive for Audi in Abu Dhabi post-season test",
+      "summary": "Audi Driver Development Programme member Freddie Slater will take part in the Abu Dhabi post-season test with the German manufacturer next week.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/official-weigh-results-zuffa-boxing-14",
+      "title": "Official Weigh-In Results | Zuffa Boxing 14",
+      "summary": "The Official Weights Of The Athletes Competing At The Venue Dec 04, 2026 In Riyadh Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-03T06:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/02/mls-playoffs-roundup-revolution-philadelphia-union-lafc-st-louis-earthquakes-dynamo",
+      "title": "Gil and Harrison send Revs over Union as LAFC and Son’s season ends in St Louis: MLS roundup",
+      "summary": "New England advance to face Columbus Crew St Louis City will play at FC Dallas in Western semi-final San Jose Earthquakes advance with win over Houston Carles Gil drove in a brilliant 89th-minute free-kick to send the New England Revolution advanced to the Eastern Conference semifinals with ⁠a 2-1 victory over the Philadelphia Union on Wednesday night in Foxborough, Massachusets. Gil also assisted on Jack Harrison’s sensational opener for No 3 ⁠seed New England, who ⁠sealed the best-of-three ​opening-round series and advanced in the MLS Cup playoffs for the first time since reaching the 2020 Eastern Conference final. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-03T05:34:27+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck24e60gdq1zo",
+      "title": "Change of striker but same story as lack of killer instinct hurts Arsenal",
+      "summary": "Arsenal draw for their fourth successive match as a failure to take chances continues to hurt them.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-03T00:36:57+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm930wzd9x81o",
+      "title": "Five days, 12 games, 48 goals - what can we learn from Premiership chaos?",
+      "summary": "The Scottish Premiership has been wildly unpredictable this season, but what have we learned from the 48 goals in 12 games across the past five days?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-03T00:35:45+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cvj6l9le4k06o",
+      "title": "Murphy praises 'phenomenal' Haaland after he reaches 100 home goals for City",
+      "summary": "Match of the Day's Kelly Cates, Danny Murphy and Ashley Williams call Erling Haaland \"devastating\" as he reaches 100 home goals for Manchester City.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-03T00:26:35+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po",
+      "title": "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game",
+      "summary": "Mauricio Pochettino has made the worst start of any new Man Utd boss for 105 years - and they have a \"massive\" match next.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-03T00:16:50+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqgm3n3j7ee2o",
+      "title": "Real Madrid thrash Real Sociedad to keep pressure on Barcelona",
+      "summary": "Lamine Yamal scores one and wins a penalty to help Barcelona beat Atletico Madrid 2-1 in La Liga, keeping them six points clear at the top of the table.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-03T00:14:42+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm04wvw7qxg3o",
+      "title": "Yamal stars as Barcelona beat Atletico to stay six points clear",
+      "summary": "Lamine Yamal scores one and wins a penalty to help Barcelona beat Atletico Madrid 2-1 in La Liga, keeping them six points clear at the top of the table.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-03T00:07:20+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sounds/play/p0pr57kc",
+      "title": "Football Daily",
+      "summary": "Reaction as Chelsea strike late to beat Palace, and Man Utd are beaten at Newcastle.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-03T00:05:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/ckgj3n93wx11o",
+      "title": "Did Szoboszlai keep the ball in play for Liverpool's opening goal?",
+      "summary": "Danny Murphy talking on if Dominik Szoboszlai keep the ball in play just before Liverpool opened the scoring against Sunderland on Match of the Day.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-02T23:59:19+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/ck3rg75gdvjwo",
+      "title": "Are Man Utd genuinely one of the worst three teams in the league?",
+      "summary": "Match of the Day's Kelly Cates, Danny Murphy and Ashley Williams discuss Man Utd's terrible start to the season, their poor defending against Newcastle and whether or not they are genuine relegation candidates.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-02T23:59:13+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm36gzl6g5p1o",
+      "title": "Barcola finally 'arrives' for Liverpool - but Sunderland fury at opener",
+      "summary": "Bradley Barcola is Liverpool's hero with last-gasp winner against Sunderland - but are the Black Cats right to be upset with the Reds' opening goal?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-02T23:58:36+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/02/european-football-real-madrid-sociedad-barcelona-atletico-la-liga",
+      "title": "European football: Lamine Yamal leads Barcelona to crucial win over Atlético",
+      "summary": "Barcelona 2-1 Atlético, Real Sociedad 0-4 Real Madrid Dortmund and Leverkusen crash out of German Cup Lamine Yamal led Barcelona to a 2-1 win over Atlético Madrid on Wednesday, but went off early as his side moved six points clear at the top of La Liga. Raphinha converted a first-half penalty won by Lamine Yamal after a brilliant dribble, and then the Spain international scored the second himself soon after the break. Jonathan David pulled one back late on for Atlético, who drop to third, eight points adrift of Barça and two behind Real Madrid, who won 4-0 at Real Sociedad. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-02T23:56:50+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/c64gnkvv7ejlo",
+      "title": "'We have to keep believing' - Pochettino urges Man Utd to 'stay strong'",
+      "summary": "Manchester United manager Mauricio Pochettino says his team must \"keep believing\" after losing 2-1 at Newcastle United, leaving the club 19th in the Premier League table.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-02T23:38:25+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq0k6dgjzr1go",
+      "title": "'It's what we needed' - Alonso praises Chelsea spirit after victory",
+      "summary": "Xabi Alonso reacts to Chelsea's dramatic late win against Crystal Palace at Stamford Bridge in the Premier League.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-02T23:21:59+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/02/scottish-premiership-dundee-celtic-rangers-dundee-united-hearts-aberdeen",
+      "title": "Scottish Premiership: Durán double leads Celtic comeback, Rangers win again",
+      "summary": "Dundee 1-3 Celtic, Rangers 3-0 Dundee United Third-placed Hearts ease to 4-1 win over Aberdeen Camilo Durán scored twice as Celtic came from behind to beat Dundee at Dens Park, while Scottish Premiership leaders Rangers saw off Dundee United at Ibrox. The Colombian striker took his goal tally for the season to 18 as the defending champions stayed two points behind Rangers, fighting back to win 3-1 after Owen Bevan had headed the struggling hosts ahead in the 19th minute. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-02T23:18:05+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cknv4201ry9no",
+      "title": "Estevao's escape act drags Chelsea manager Alonso back from crisis point",
+      "summary": "Chelsea manager Xabi Alonso is pulled back from crisis point by a late win against Crystal Palace - but he still needs improvement says chief football writer Phil McNulty.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-02T23:13:46+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmqlqk5064edo",
+      "title": "Bournemouth's 11-game winning streak ends against Brighton",
+      "summary": "Bournemouth misses the chance to move into the Premier League top four as their 11-game winning streak in all competitions is ended by a goalless draw at home against Brighton.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-02T23:09:51+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5n4el4kj237o",
+      "title": "Maresca finds solution to Fernandez problem as Man City's £125m man shines",
+      "summary": "Enzo Maresca's decision to drop mercurial midfielder Rayan Cherki from the starting line-up for Sunday's controversial Premier League draw at champions Arsenal felt like a seismic moment in his managerial reign at Manchester City as Enzo Fernandez's talents have come to the fore.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-02T23:05:43+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13619340/chelsea-2-1-crystal-palace-could-dramatic-late-victory-be-turning-point-for-xabi-alonso-at-stamford-bridge",
+      "title": "Could late win over Palace be turning point for Chelsea and Alonso?",
+      "summary": "Usually so reserved on the touchline, not even Xabi Alonso could keep his cool when Estevao scored Chelsea's winner to complete a stunning stoppage-time turnaround against Crystal Palace.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-02T23:04:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm4gnelrn81lo",
+      "title": "Teenager Madjo scores winner as Villa come from behind to beat Everton",
+      "summary": "Teenage substitute Brian Madjo earns Aston Villa a first win in eight games with a goal 54 seconds after coming on against Everton.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-02T23:00:02+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/boxing/524274/jake-paul-asks-president-donald-trump-not-to-sign-very-scary-muhammad-ali-revival-act-into-law",
+      "title": "Jake Paul asks President Donald Trump not to sign ‘very scary’ Muhammad Ali Revival Act into law",
+      "summary": "Jake Paul has plenty of concerns about the new Muhammad Ali Boxing Revival Act that soon lands on President Donald Trump’s desk. The long debated bill passed through the Senate and the House of Representatives recently with overwhelming support, with Trump expected to sign the act into law sooner than later. But Paul continued to […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-02T23:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13619386/man-utd-jamie-carragher-says-mauricio-pochettino-doesnt-know-his-squad-as-relegation-fears-grow-following-newcastle-loss",
+      "title": "Carragher: Poch doesn't know Man Utd squad and it's costing them",
+      "summary": "Jamie Carragher says Mauricio Pochettino \"doesn't know the squad\" after his team selection came under fire during Manchester United's 2-1 defeat at Newcastle, extending their winless run to 11 games.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-02T22:50:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqrmgdjzdlyyo",
+      "title": "Iraola hails 'big moment' for match-winner Barcola",
+      "summary": "Liverpool head coach Andoni Iraola says Bradley Barcola's injury-time winner against Sunderland is a \"big moment\" for the player, as he opens his Premier League account.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-02T22:46:46+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/ckn801y02leyo",
+      "title": "Man Utd woes continue with defeat at Newcastle",
+      "summary": "Manchester United's dreadful start to the season continues as they lose at Newcastle to leave new boss Mauricio Pochettino winless and his side three points adrift of a position of safety.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-02T22:43:32+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13619377/newcastle-2-1-manchester-united-premier-league-highlights",
+      "title": "Man Utd lose again as Barnes scores twice to seal Newcastle win",
+      "summary": "Highlights from the Premier League match between Manchester United and Newcastle.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-02T22:41:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/liverpool-vs-sunderland/report/559570",
+      "title": "Barcola bags 95th-minute winner for Liverpool to sink Sunderland",
+      "summary": "Bradley Barcola’s first Premier League goal proved to be a 95th-minute winner for Liverpool as they edged to a 2-1 victory over a stubborn Sunderland side at Anfield.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-02T22:39:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cwzd9g4017n7o",
+      "title": "Arsenal drop points at Brentford after late Ouattara strike",
+      "summary": "Arsenal dropped points for the third Premier League match in a row as Dango Ouattara struck an 88th-minute equaliser to rescue a late point for Brentford.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-02T22:38:37+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/ck5y1qg4g2qro",
+      "title": "McBurnie scores again as Hull come from behind to draw with Forest",
+      "summary": "Hull go three unbeaten as they share the spoils with a Nottingham Forest side that are struggling to put together results, as Oli McBurnie's penalty deep in first half stoppage time cancels out Ryan Yates' goal.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-02T22:31:35+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6wy0pdq9y4wo",
+      "title": "Barcola's stoppage-time winner sinks spirited Sunderland",
+      "summary": "Bradley Barcola scores his first Premier League goal to snatch a dramatic late win for Liverpool which heaps more woe on struggling Sunderland.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-02T22:31:31+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmkg59zr303xo",
+      "title": "Man City end winless run with victory over Leeds",
+      "summary": "Erling Haaland moves up to second on Manchester City's all-time goalscoring list after helping his side return to winning ways with victory over Leeds United.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-02T22:31:27+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cr8948xy92y9o",
+      "title": "Heartbreak for Palace as Chelsea end losing streak in dramatic fashion",
+      "summary": "Chelsea strike twice in stoppage time to secure a dramatic victory just as Crystal Palace stood on their brink of their first Premier League win under new manager Thomas Frank.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-02T22:31:21+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/manchester-city-vs-leeds-united/report/559571",
+      "title": "Man City end winless run as Haaland scores another landmark goal",
+      "summary": "Manchester City won for the first time in the Premier League since mid-October as goals from Enzo Fernandez and Erling Haaland secured a comfortable 2-0 victory over Leeds.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-02T22:30:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/crd91zpll9gpo",
+      "title": "Innocent Bellingham 'in prison' after losing appeal - Mourinho",
+      "summary": "Real Madrid boss Jose Mourinho says Jude Bellingham \"was in prison\" as he served a one-match ban for his side's 4-0 win at Real Sociedad on Wednesday.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-02T22:27:57+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13619361/aston-villa-2-1-everton-premier-league-highlights",
+      "title": "Madjo magic gives Villa comeback win over Everton",
+      "summary": "Premier League highlights from the match between Aston Villa and Everton.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-02T22:27:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13619358/brentford-1-1-arsenal-premier-league-highlights",
+      "title": "Ouattara scores late Brentford leveller to deny Arsenal win",
+      "summary": "Highlights from the Premier League match between Brentford and Arsenal.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-02T22:26:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/02/aston-villa-everton-premier-league-match-report",
+      "title": "Brian Madjo’s classy touch earns comeback win for Aston Villa against Everton",
+      "summary": "Aston Villa came into this game on a sapping seven-game winless run but this welcome victory over Everton was proof Unai Emery still has the magic touch, not that too many would question his wisdom. At 1-1, after João Gomes cancelled out Jake O’Brien’s opener, Villa’s manager turned to his bench and Brian Madjo, a hulking 17-year-old forward who announced himself by scoring on debut against Paris Saint-Germain in the Super Cup in Salzburg in August. This time, 54 seconds after replacing Nicolas Jackson, who had a first-half equaliser disallowed for offside, Madjo became Villa’s youngest Premier League goalscorer with his first touch, an exquisite backheel to earn a comeback win over David Moyes’s side. “We really needed this win,” Emery said. “In the first half we were a bit nervous. We need to sometimes play with our heart, but can never forget to use our minds to impose ourselves.” Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-02T22:26:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/02/bournemouth-brighton-premier-league-match-report",
+      "title": "Bournemouth’s winning run ends in gritty Brighton draw as Tuchel watches on",
+      "summary": "This is England 2026, where three teams beginning with “B” are the Premier League model to follow and learn from. Bournemouth were aiming for 12 wins in succession, Brighton were seeking a resumption of their chase for the Champions League, and a first victory in December in three seasons with their head coach. Something had to give, and did. Bournemouth’s golden run came to its end and Brighton continued to sputter as the attack of the previously killer B’s ended in a stalemate. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-02T22:22:03+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-united/report/559572",
+      "title": "'Horror show' defending costs Man Utd at Newcastle",
+      "summary": "\"Horror show\" defending from Manchester United cost them in a 2-1 defeat at Newcastle, as their miserable wait for a Premier League win stretched to 11 games.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-02T22:22:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/02/brentford-v-arsenal-premier-league-match-report",
+      "title": "Dango Ouattara’s late Brentford leveller stuns Arsenal and angers Mikel Arteta",
+      "summary": "Mikel Arteta knew he would enjoy a “better view” from the padded seats at the Gtech Stadium as he served a touchline ban for three yellow cards, the last of which was picked up during Sunday’s fiery 2-2 home draw with Manchester City . “It will be a different experience,” the Arsenal manager said. All Arteta wanted was a positive one – however difficult it was for him to watch from afar – and, above all, a victory. Arsenal had drawn at Newcastle in the Premier League game before City. It was hardly a wobble but it was nevertheless time for them to make it happen against a Brentford team who have won plenty of admirers and added more here. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-02T22:20:14+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/02/newcastle-manchester-united-premier-league-match-report",
+      "title": "Barnes double piles on Manchester United misery for Pochettino in Newcastle win",
+      "summary": "As, late in the second half, Manchester United forfeited possession in a dangerous area and, yet again, Newcastle attacked, Mauricio Pochettino spun on his heels, faced the away dugout and shook his head. After three Premier League games and three defeats, 10 goals conceded and just one scored, he and his staff are starting to appreciate the sheer scale of the challenge they have accepted at Old Trafford. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-02T22:18:21+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/aston-villa-vs-everton/report/559564",
+      "title": "Magical Madjo goal ends Villa's winless run with win over Everton",
+      "summary": "A moment of magic from 17-year-old Brian Madjo ended Aston Villa's seven-match winless run, beating Everton 2-1 in the Premier League on Wednesday.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-02T22:15:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/02/chelsea-crystal-palace-premier-league-match-report",
+      "title": "Chelsea’s last-gasp turnaround sinks Palace and blows doors off at the Bridge",
+      "summary": "Xabi Alonso described it as an “explosion”; the noise, the relief, the sheer delight that engulfed Stamford Bridge after two added-time goals turned defeat into victory for his side. A win against Crystal Palace has not put all Chelsea’s woes behind them – for much of this match they were all too present in fact – but it’s a start and it could prove cathartic. A stunning late strike by Estêvão completed a turnaround that had looked entirely unlikely as this match moved into stoppage time. At that point Chelsea were staring at a seventh defeat in just 13 league fixtures as they trailed to Jean-Philippe Mateta’s poacher’s goal. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-02T22:04:39+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/02/hull-nottingham-forest-premier-league-match-report",
+      "title": "McBurnie extends fine scoring form as Hull share spoils with Nottingham Forest",
+      "summary": "Amid all the significant ramifications in play at the top and bottom of the Premier League table on Wednesday night, for Hull and Nottingham Forest this was a significant evening. Avoiding being dragged into a relegation battle would constitute a success for both clubs given Forest’s travails of last season and the fact that Hull were playing in the Championship. They defied the odds there, and are threatening to do it again this time. Hull are unbeaten at home since securing promotion in May and were looking for a third successive win that would have pushed them into an unlikely conversation for European places; so with that in mind, this was a point Forest will be pleased with, their seventh from the past four matches. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-02T22:03:05+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13619329/liverpool-2-1-sunderland-premier-league-highlights",
+      "title": "Barcola's late winner gives Liverpool victory over Sunderland",
+      "summary": "Premier League highlights from the match between Liverpool and Sunderland.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-02T21:57:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/chelsea-vs-crystal-palace/report/559567",
+      "title": "Chelsea stage stunning stoppage-time comeback to beat Crystal Palace",
+      "summary": "Chelsea scored in the 94th and 97th minutes to claim a stunning comeback win over Crystal Palace at Stamford Bridge.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-02T21:56:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/02/liverpool-sunderland-premier-league-match-report",
+      "title": "Bradley Barcola’s first league goal lifts Liverpool to late win over Sunderland",
+      "summary": "The first Premier League goal of Bradley Barcola’s Liverpool career sent Andoni Iraola soaring into the Anfield sky and Sunderland to the depths of despair. It was a rescue act and a 95th‑minute winner combined. Misgivings were growing over both the £123m winger’s end product and the Liverpool performance when Alexis Mac Allister’s stoppage-time shot deflected off ­Dayann Méthalie into the path of Barcola. ­Sunderland, having resisted ­sustained ­second‑half pressure, were about to endure a painful final blow. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-02T21:53:30+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/02/manchester-city-leeds-premier-league-match-report",
+      "title": "Fernández and Haaland see off Leeds as Manchester City end winless streak",
+      "summary": "Erling Haaland’s 178th goal for Manchester City crowned a first Premier League victory in more than six weeks for Enzo Maresca’s side, who closed the gap to four points to Arsenal. The winless run began with their 2-1 defeat at Aston Villa on 24 October , a product of City’s shaky defending and inability to control the ball. But not here as Haaland’s strike took him to second, only behind Sergio Agüero, in the club’s all‑time scoring list, his dead-eyed finish coming as the interval approached ­after Enzo ­Fernández’s equally impressive 28th-minute strike. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-02T21:50:10+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13619316/chelsea-2-1-crystal-palace-premier-league-highlights",
+      "title": "Colwill and Estevao inspire remarkable Chelsea comeback to beat Palace",
+      "summary": "Highlights from the Premier League match between Chelsea and Crystal Palace.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-02T21:50:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/hull-city-vs-nottingham-forest/report/559569",
+      "title": "Hull keep unbeaten home record intact with Forest draw",
+      "summary": "Hull continued their unbeaten start at home after Oli McBurnie's penalty helped them claim a hard-fought point in a 1-1 draw with Nottingham Forest.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-02T21:46:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cr3wg72nzjq7o",
+      "title": "Actor Jackman 'on verge of Norwich investment'",
+      "summary": "The Greatest Showman star has been a keen supporter of the Championship side since he was a boy.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-02T21:12:25+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/524259/renato-moicano-not-fighting-again-in-the-ufc-if-its-not-an-easy-fight-like-dan-hooker",
+      "title": "Renato Moicano not fighting again in the UFC if it’s not an easy fight ‘like Dan Hooker’",
+      "summary": "Renato Moicano might never come back to the octagon again to fight if it’s not against what he considers an easy opponent, especially Dan Hooker. A veteran of 21 octagon appearances over 12 years, including a short-notice shot at the UFC lightweight title, Moicano admits he “miscalculated” his most recent move in the UFC but […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-02T21:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/bournemouth-vs-brighton-and-hove-albion/report/559565",
+      "title": "Bournemouth's winning run ended by Brighton draw",
+      "summary": "Bournemouth's 11-game winning run came to an end as they drew 0-0 with Brighton in the Premier League.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-02T21:00:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqm2l1rlgkpwo",
+      "title": "Liverpool offer Mac Allister new deal - Thursday's gossip",
+      "summary": "Liverpool offer Alexis Mac Allister a new deal, AC Milan are ready to make a bid for Real Madrid's Endrick, plus more.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-02T20:16:50+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c62058lj3dj8o",
+      "title": "Ronaldo 'nervous' when son joined Al-Nassr training",
+      "summary": "Al-Nassr coach Ange Postecoglou says Cristiano Ronaldo was \"a bit nervous\" as his eldest son trained with the club's first team this week.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-02T20:15:30+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/mairon-santos-wants-all-the-tough-challenges-ufc-saudi-arabia",
+      "title": "Mairon Santos Wants All The Tough Challenges",
+      "summary": "Promising Brazilian Mairon Santos Discusses Divisional Future, Matchup With Akbar Abdullaev Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-02T20:02:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/zak-chelli-bring-big-guns-zuffa-boxing-14",
+      "title": "Zak Chelli | Bring On The Big Guns | Zuffa Boxing 14",
+      "summary": "Hot On The Heels Of His Biggest Win To Date, England’s Zak Chelli Wants The Big Challenges To Keep On Coming. Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-02T19:56:05+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/fury-vs-joshua-official-fight-card",
+      "title": "Fury vs Joshua Official Fight Card",
+      "summary": "British Heavyweight Superstars Collide December 11 In A Legacy-Defining Moment From Cardiff, Wales Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-02T19:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/523992/mairon-santos-out-to-prove-dana-white-wrong-at-ufc-saudi-arabia",
+      "title": "Mairon Santos out to prove Dana White wrong at UFC Saudi Arabia",
+      "summary": "Mairon Santos wants to derail the hype of Akbar Abdullaev and prove UFC CEO Dana White wrong at UFC Saudi Arabia, which goes down Dec. 5 in Riyadh. White called Abdullaev “possibly the greatest talent that’s ever been” on this year’s Contender Series, predicting he would go on to become “a huge superstar and a […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-02T19:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/jevgenijs-aleksejevs-hurricane-warning-zuffa-boxing-14",
+      "title": "Jevgenijs Aleksejevs | Hurricane Warning",
+      "summary": "Undefeated Latvian Jevgenijs Aleksejevs Contender Plans On Gatecrashing The Middleweight Elite. Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-02T18:54:53+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cm1dvzz7pxw6o",
+      "title": "Boy, 10, removed from stadium over alleged racial abuse",
+      "summary": "Police are investigating the allegation during Grimsby Town's match against Colchester United.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-02T18:53:51+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/aaron-mckenna-silencing-the-opposition-zuffa-boxing-14",
+      "title": "Aaron McKenna | Silencing The Opposition",
+      "summary": "Undefeated Irishman Aaron McKenna Has Risen To The Top Of The Middleweight Tree. Now His Job Is To Stay There. Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-02T18:45:59+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/fight-fight-preview-zuffa-boxing-14-mckenna-vs-aleksejevs",
+      "title": "Fight By Fight Preview | Zuffa Boxing 14: McKenna vs Aleksejevs",
+      "summary": "Zuffa Boxing Has Arrived In Riyadh, Saudi Arabia, With A World Title Fight At The Top Of The Bill. Here’s Everything You Need To Know. Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-02T18:17:04+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/how-to-watch-fury-vs-joshua",
+      "title": "How To Watch Fury vs Joshua",
+      "summary": "Find Start Times, Fight Card And Streaming Information For Fury vs Joshua, Live From Principality Stadium In Wales, United Kingdom On Friday, December 11 Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-02T18:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/02/colchester-grimsby-two-players-cut-smashed-glass-one-racially-abused",
+      "title": "Grimsby ban 10-year-old boy ejected from stadium after report of racial abuse",
+      "summary": "Colchester’s Moses Sesay reported abuse in first half Visiting club say two players cut when window smashed A 10-year-old boy was removed from Grimsby’s game at home to Colchester, with an appropriate adult, after a report of racial abuse towards a visiting player. Colchester’s manager, Danny Cowley, said after Tuesday’s match that Moses Sesay had reported discriminatory abuse as he prepared to take a corner and that two other members of his team had been cut by glass when a window was smashed in their changing room after their 2-1 League Two defeat. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-02T17:18:30+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/the-lessons-abu-dhabi-can-give-red-bull-as-it-assesses-f1-2027-development/10879946",
+      "title": "The lessons Abu Dhabi can give Red Bull as it assesses F1 2027 development",
+      "summary": "Red Bull boss Laurent Mekies reckons the Abu Dhabi Grand Prix will give his squad an “important” indicator for where to take car development in the 2027 Formula 1 campaign. The 2026 season finishes this weekend and it’s been rather positive for Red Bull, which is on course to finish third after recovering from a slow start with its Baku upgrade in September. Red Bull has won four ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-02T17:00:03+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/rizin/524220/brutal-reminder-pros-react-to-tragic-death-of-sho-sekihara",
+      "title": "‘Brutal reminder’: Pros react to tragic death of Sho Sekihara",
+      "summary": "Sho Sekihara’s death has led to an outpouring of support from the MMA community. RIZIN announced Thursday that the 35-year-old fighter had succumbed to injuries suffered in a knockout loss to Takumi Hamada at an event on Nov. 8 in Chiba, Japan. Hamada defeated Sekihara with a powerful slam and several follow-up punches on the […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-02T17:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035xqb",
+      "title": "Putellas and Bronze talk friendship and rivalry",
+      "summary": "Icons Alexia Putellas and Lucy Bronze discuss their incredible football journeys.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-02T17:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxj051nm788qo",
+      "title": "Caf shifting focus from 'extraordinary situation' in Afcon final",
+      "summary": "After months of controversy following the 2025 Afcon final, one of the continent's top football officials says it is time to move on from an \"extraordinary situation\".",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-02T15:54:46+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/f1/news/12433/13619172/mercedes-chief-toto-wolff-accuses-cadillac-owners-of-being-all-talk-no-substance-amid-f1-team-sale-rumours",
+      "title": "'All show, no substance' - Wolff hits out at Cadillac owners amid sale rumours",
+      "summary": "Mercedes chief Toto Wolff has hit out at the owners of Formula 1 rivals Cadillac amid speculation the American-owned team's majority shareholder could sell its stake just a year on from joining the grid.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-12-02T15:30:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/524213/israel-adesanya-reveals-he-left-city-kickboxing-because-coach-told-him-to-retire",
+      "title": "Israel Adesanya reveals he left City Kickboxing because coach told him to retire",
+      "summary": "Israel Adesanya reached the point of no return with former coach Eugene Bareman. Following his recent loss to Joe Pyfer, Adesanya found himself at a crossroads, and according to comments he made on a UFC Journey video ahead of his upcoming fight with Shara “Bullet” Magomedov at UFC Saudi Arabia this Saturday, Bareman told him […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-02T15:06:59+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/imsa/news/verstappen-to-contest-daytona-24-hours-with-mercedes/10879912",
+      "title": "Verstappen to contest 2027 Daytona 24 Hours with Mercedes",
+      "summary": "It had been on the cards for some time, but is now official: Max Verstappen will compete in the Daytona 24 Hours on the weekend of 28-31 January 2027. The four-time Formula 1 world champion had already hinted at this in the Las Vegas paddock when Autosport asked him about a visit to Daytona ahead of that grand prix. Verstappen indicated that he was exploring the possibility of adding the ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-02T15:05:09+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/02/tottenham-hotspur-football-daily-newsletter",
+      "title": "Football Daily | Four clean sheets in their last five league games. Lads, it’s Tottenham?",
+      "summary": "Sign up now! Sign up now! Sign up now? Sign up now! At 7.15pm on Saturday 10 October, Manchester United were 1-0 up against the 10 players – the 10 eejits more like – of Tottenham Hotspur. United were heading for their 27th victory over Spurs at Old Trafford in the last 30 years, an entirely predictable result that would put them on eight points after six Premier League games. Spurs were winless, nigh-on goalless, bottom of the table and gawping gormlessly down the barrel of a relegation battle despite spending £300m in the summer. Or so we were told. Dominic Solanke’s added-time equaliser wrenched both teams into an alternative reality. In yesterday’s Football Daily you wrote that ‘one bad word-loaded clip doing the rounds offered a neat precis of United fans’ feelings towards the hierarchy, while a banner in the stands depicted Wilcox and Berrada as the Chuckle Brothers’. Which, if anything, is a bit harsh on the Chuckle Brothers.’ The Chuckle Brothers, Barry (RIP) and Paul, were life presidents of Rotherham United. I am sure they would be utterly unimpressed with being associated with another failing United. To you …” – Dan Levy. In the early days of football, the team was picke",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-02T15:00:57+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/524124/yaroslav-amosov-surprised-by-ian-machado-garry-booking-but-not-buying-ufc-punishing-recent-title-challenger",
+      "title": "Yaroslav Amosov ‘surprised’ by Ian Machado Garry booking, but not buying UFC punishing recent title challenger",
+      "summary": "Yaroslav Amosov was as surprised as most that Ian Machado Garry was offered to face him at UFC Saudi Arabia. The two top welterweights battle in a five-round co-main event at Saturday’s UFC Fight Night event. The bout serves as Amosov’s third octagon appearance after a long run with Bellator, while Machado Garry makes a […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-02T14:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqm2jv435g2po",
+      "title": "Premier League panel backs Yoro red despite FA overturning ban",
+      "summary": "The Premier League's Key Match Incidents Panel rules that referee Sam Barrott was correct to send off Manchester United's Leny Yoro against Liverpool.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-02T13:26:56+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/02/another-copa-america-in-the-us-proves-world-soccers-priority-is-money-not-growth",
+      "title": "Another Copa América in the US proves world soccer’s priority is money, not growth",
+      "summary": "The tournament’s return to the United States in 2028 make sense if what you care about is profit rather than serving the sport’s best values When some South American national team captain lifts the Copa América trophy in the summer of 2028, he will probably do so in a leviathan NFL stadium. Same as when the bulky silver cup was hoisted aloft in 2024 and in 2016. It defies the imagination that it won’t somehow be Lionel Messi doing so, even though he will be 41 by then, has recently retired from Argentina duty , and his lawyers are sending cease-and-desist letters to the federation for still using his image. Donald Trump will probably be there, too, loitering on the stage in the feckless final months of his second presidency, having insinuated himself into the proceedings again. Leander Schaerlaeckens is the author of The Long Game: U.S. Men’s Soccer and Its Savage, Four-Decade Journey to the Top, or Thereabouts, which is out now . He teaches at Marist University. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-02T13:25:14+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/antonelli-and-verstappen-open-to-future-nurburgring-conquest/10879877",
+      "title": "Antonelli and Verstappen open to future conquest of Nurburgring 24 Hours together",
+      "summary": "Mercedes Formula 1 team boss Toto Wolff has given his blessing to Kimi Antonelli teaming up with Max Verstappen at next year's Nurburgring 24 Hours. Antonelli revealed he and Verstappen had been discussing plans to contest the endurance classic together, with the four-time world champion making his debut in May aboard a Mercedes GT3. The 2026 F1 champion also has some sportscar experience ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-02T13:02:01+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/524088/morning-report-alex-pereira-expects-light-heavyweight-title-shot-if-he-drops-back-down-thats-actually-in-my-contract",
+      "title": "Morning Report | Alex Pereira expects light heavyweight title shot if he drops back down: ‘That’s actually in my contract’",
+      "summary": "Alex Pereira is certain he’s fighting for a UFC title one way or another in the near future. At the moment, “Poatan” is focused on becoming the first-ever UFC fighter to become champion in three divisions. Pereira won the middleweight title in just his 8th pro MMA fight with a late knockout over rival Israel […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-02T13:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqn49j27ze0zo",
+      "title": "Northampton sack boss Hogg after poor start",
+      "summary": "Northampton Town sack manager Chris Hogg after a poor start to the season leaves the Cobblers near the League Two relegation zone.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-02T12:40:23+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmp86e979edpo",
+      "title": "American dream: The growing MLS influence in the Championship",
+      "summary": "Major League Soccer is increasingly becoming a happy hunting ground for Championship clubs in the transfer market.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-02T12:03:09+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw23jereknexo",
+      "title": "Ex-Wales boss Coleman named Lithuania head coach",
+      "summary": "Former Wales manager Chris Coleman has been appointed head coach of Lithuania.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-02T10:39:31+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwx2edg02362o",
+      "title": "'Every cap gets better' - O'Sullivan equals Republic of Ireland record",
+      "summary": "Republic of Ireland midfielder Denise O'Sullivan reflects on equalling Emma Byrne's record of 134 caps against Poland in the first leg of the Women's World Cup play-off.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-02T08:07:20+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/02/football-prophecies-the-grandchildren-who-were-correctly-predicted-to-play-for-their-country",
+      "title": "Football prophecies: the grandchildren who were correctly predicted to play for their country | The Knowledge",
+      "summary": "Plus: perfectly sequential league tables, career resurrections (part II) and keepers scoring on their debuts Mail us with all of your questions and answers “I heard on commentary during Wales v Portugal that Harry Wilson’s grandad put a £50 bet on his grandson playing for the national team when Wilson was only 18 months old. He went on to win £125,000 in 2013. Have there been any other footballing prophecies such as this one, when an unlikely prediction made far in advance – by a manager, player, fan etc – has come true?” asks George Jones. A number of Knowledge readers highlighted the similar story of Chris Kirkland , whose grandfather Eddie backed him to play for England before the age of 30. Kirkland was older than Harry Wilson, around 14 or 15 years rather than 18 months, so the odds were much shorter. Kirkland’s grandad bet £100 at 100-1 and took home £10,000 when Kirkland, aged 25, made his England debut against Greece in 2006. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-02T08:00:25+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmqj5gqzw1vqo",
+      "title": "Lack of cutting edge proves costly for 'surprised' Scotland",
+      "summary": "Scotland fell to 2-0 defeat in the first leg of their World Cup play-off against Sweden, but captain for the night Erin Cuthbert is defiant and taking comfort from a dominant first-half display.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-02T07:11:04+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/f1/news/12433/13618731/how-red-bull-mclaren-are-in-abu-dhabi-gp-showdown-over-third-place-in-constructors-championship-in-f1-2026s-final-race",
+      "title": "Red Bull vs McLaren 'showdown' worth millions and 2027 momentum",
+      "summary": "Formula 1's two biggest prizes for the 2026 season may have been wrapped up already as the sport prepares for its season-ending round this weekend, but there are several other intriguing fights still to settle at the Abu Dhabi Grand Prix.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-12-02T06:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/01/uswnt-jamaica-concacaf-world-cup",
+      "title": "Sluggish USWNT lose 1-0 to Jamaica: what went wrong and what does it mean for the World Cup?",
+      "summary": "A fantastic Jamaica performance saw the Reggae Girlz get their first-ever goal and win against the US A well-organized, composed Jamaica side scored their first-ever goal against the United States and the Americans’ late push for an equalizer never bore fruit as Emma Hayes’s side took a shock 1-0 defeat to the Reggae Girlz on Tuesday night in the Concacaf W Championship semi-finals. Just days after securing a spot in the 2027 Women’s World Cup with an 8-0 domination of El Salvador, the US put in a lackluster performance to miss out on the final of the regional championship for just the third time in 12 editions. Entering Tuesday, the Americans had won all six of their meetings with Jamaica by an aggregate score of 35-0. Perhaps most worryingly for the US: the result could also make the team’s path next summer significantly more difficult. The reigning Olympic champions are likely to fall from their No 2 spot in Fifa’s world rankings, a drop that would affect their seeding for next week’s World Cup draw. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-02T04:13:06+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
     },
     {
       "url": "https://www.formula1.com/en/latest/article/the-5-drivers-who-are-most-likely-to-qualify-fastest-in-abu-dhabi.tUIp2YekalE5Y1oEOsaxk",
@@ -129,6 +1079,16 @@
       "first_seen": "2026-12-02T01:05:03.681208+00:00"
     },
     {
+      "url": "https://www.mmafighting.com/raf-wrestling/524138/aljamain-sterling-faces-former-bellator-rizin-champion-at-raf-16",
+      "title": "Aljamain Sterling faces former Bellator, RIZIN champion at RAF 16",
+      "summary": "Aljamain Sterling takes on another MMA champion in his next appearance for RAF. The freestyle wrestling organization announced Tuesday that Sterling is set to face former Bellator and RIZIN bantamweight champion Juan Archuleta at RAF 16 on Dec. 19 at Nassau Coliseum in Long Island, N.Y. See the official announcement below. Sterling has been busy […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-02T01:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
       "url": "https://www.bbc.co.uk/sport/football/articles/c8g46nvdd15go",
       "title": "Neymar 'never wanted to leave' PSG after Mbappe fallout",
       "summary": "Neymar says he never wanted to leave Paris St-Germain and that his deteriorating relationship with Kylian Mbappe contributed to his exit in 2023.",
@@ -219,6 +1179,16 @@
       "first_seen": "2026-12-02T01:05:03.681208+00:00"
     },
     {
+      "url": "https://www.skysports.com/football/news/11095/13618982/premier-league-hits-and-misses",
+      "title": "Man Utd's defence fails again as sloppy Arsenal give title rivals hope",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-01T22:39:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
       "url": "https://www.bbc.co.uk/sport/football/articles/ckge3x994533o",
       "title": "Bullish Wilkinson says Wales can still reach World Cup",
       "summary": "Rhian Wilkinson insists Wales remain right in the hunt for a place at next year's Women's World Cup despite a home defeat by Norway in their play-off final first leg.",
@@ -277,6 +1247,26 @@
       "published": "2026-12-01T22:00:00+00:00",
       "priority": "HIGH",
       "first_seen": "2026-12-02T01:05:03.681208+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/524067/ian-machado-garry-defends-himself-over-criticism-for-islam-makhachev-loss-i-can-respect-someone-and-break-their-face",
+      "title": "Ian Machado Garry defends himself over criticism for Islam Makhachev loss: ‘I can respect someone and break their face’",
+      "summary": "Four months have passed since Ian Machado Garry entered the octagon to challenge Islam Makhachev for the UFC welterweight championship at UFC 330, and he still has to respond for allegedly showing the Russian too much respect in the cage. UFC CEO Dana White was very critical of Garry’s performance in his title bout against […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-01T22:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/ian-machado-garry-back-to-the-future-ufc-saudi-arabia",
+      "title": "Ian Machado Garry | Back To 'The Future'",
+      "summary": "Irish Superstar Ian Machado Garry Tackles Criticism, Reflects On Title Fight Lessons As He Readies To Face Yaroslav Amosov On Saturday At UFC Fight Night: Adesanya vs Magomedov Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-01T21:52:07+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
     },
     {
       "url": "https://www.theguardian.com/football/2026/dec/01/scotland-sweden-womens-world-cup-playoff-first-leg-match-report",
@@ -347,6 +1337,16 @@
       "published": "2026-12-01T20:11:00+00:00",
       "priority": "MEDIUM",
       "first_seen": "2026-12-02T01:05:03.681208+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/524118/khamzat-chimaev-interested-in-grappling-match-with-jon-jones",
+      "title": "Khamzat Chimaev interested in grappling match with Jon Jones",
+      "summary": "Khamzat Chimaev has gone toe-to-toe with some of the best fighters of his generation and now he’d like to share the mats with arguably the best of all-time, Jon Jones. This Friday, Chimaev headlines ALF League’s inaugural submissions-only event opposite fellow former UFC middleweight champion Chris Weidman. Chimaev answered questions at a press conference on […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-01T20:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
     },
     {
       "url": "https://www.theguardian.com/football/2026/dec/01/wilcox-the-latest-fall-guy-under-ratcliffe-as-exit-exposes-cracks-at-manchester-united",
@@ -1407,6 +2407,16 @@
       "published": "2026-11-30T11:00:00+00:00",
       "priority": "HIGH",
       "first_seen": "2026-11-30T18:15:43.450503+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/brentford-vs-arsenal/report/559566",
+      "title": "Arsenal held to fourth straight draw as Brentford strike late",
+      "summary": "Arsenal were held to their fourth successive draw as Dango Ouattara's late equaliser for Brentford salvaged a 1-1 draw for the Bees - and cut the Gunners' lead at the top of the Premier League table to four points.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-11-30T11:00:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
     },
     {
       "url": "https://www.skysports.com/f1/news/12433/13618293/qatar-grand-prix-martin-brundles-verdict-on-mercedes-dominance-george-russell-damage-and-struggle-for-ferraris",
@@ -24347,6 +25357,16 @@
       "published": "2026-10-13T10:13:34+00:00",
       "priority": "HIGH",
       "first_seen": "2026-11-09T17:27:27.016427+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/iplayer/episode/b0074sv0",
+      "title": "Sir Michael Caine stars in a 1965 classic spy thriller",
+      "summary": "Nobody can be trusted in this tense film based on Len Deighton's novel",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-10-11T13:55:39+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-03T06:08:51.795700+00:00"
     },
     {
       "url": "https://www.skysports.com/football/news/11095/13596475/declan-rice-arsenals-total-player-and-105m-bargain-can-unlock-more-levels-after-agreeing-new-contract",
