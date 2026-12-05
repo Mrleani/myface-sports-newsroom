@@ -1,23 +1,623 @@
 {
-  "generated_at": "2026-12-04T20:15:52.363636+00:00",
+  "generated_at": "2026-12-05T15:09:44.322606+00:00",
   "stats": {
-    "total": 2734,
+    "total": 2796,
     "categories": {
-      "football": 1756,
-      "formula1": 544,
-      "ufc": 434
+      "football": 1797,
+      "formula1": 556,
+      "ufc": 443
     },
     "priorities": {
-      "HIGH": 923,
-      "LOW": 1504,
-      "MEDIUM": 307
+      "HIGH": 943,
+      "LOW": 1542,
+      "MEDIUM": 311
     },
     "sources": 8,
-    "last_scan": "2026-12-04T20:15:50.936990+00:00",
-    "last_scan_new": 75,
+    "last_scan": "2026-12-05T15:09:43.156392+00:00",
+    "last_scan_new": 62,
     "last_scan_errors": 0
   },
   "articles": [
+    {
+      "url": "https://www.ufc.com/news/ufc-saudi-arabia-results-adesanya-vs-kopylov",
+      "title": "Main Card Results | UFC Saudi Arabia",
+      "summary": "Live Results, Highlights, Post-Fight Interviews With The Main Card Winners And More From UFC Fight Night: Adesanya vs Kopylov, Live From The Venue In Riyadh, Saudi Arabia On Dec. 5 Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-05T18:00:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/live-coverage-qualifying-in-abu-dhabi-2026.21HfcZif13LMSR4zK4zM6w",
+      "title": "LIVE COVERAGE: Top-10 shoot-out in Abu Dhabi Qualifying",
+      "summary": "Live coverage of Saturday's Qualifying session for the 2026 Abu Dhabi Grand Prix.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/fp3-norris-beats-russell-and-piastri-in-final-practice-session-of-2026-in-abu-dhabi.110C4RNqACNPpZEesXaNPc",
+      "title": "Norris beats Russell and Piastri in Abu Dhabi FP3",
+      "summary": "Lando Norris finished fastest in Free Practice 3 ahead of the Abu Dhabi Grand Prix, the McLaren driver beating George Russell and team mate Oscar Piastri.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/live-coverage-third-practice-in-abu-dhabi-2026.1wT9Co4SID1mimcUqSS662",
+      "title": "AS IT HAPPENED: Final practice for the Abu Dhabi Grand Prix",
+      "summary": "Live coverage of Saturday's third practice session for the 2026 Abu Dhabi Grand Prix.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/vasseur-insists-ferrari-wont-change-approach-despite-missing-out-on-2026-title.3YZOX5KvS4zIHzBnopmZl4",
+      "title": "Why Vasseur won't change Ferrari's approach",
+      "summary": "Fred Vasseur believes Ferrari are on the right path despite missing out on the 2026 constructors' title, with the team focused on continued improvement.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/best-qualifying-bets-available-on-the-market-for-the-abu-dhabi-grand-prix.cwOABksl9vn7x1tyBCFPP",
+      "title": "Best Qualifying bets for the Abu Dhabi Grand Prix",
+      "summary": "Our expert betting writers share their top picks for Qualifying at the Yas Marina Circuit.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cvlyj5dp04peo",
+      "title": "First-half performance not at expected 'standards' - Iraola",
+      "summary": "Liverpool manager Andoni Iraola admits his side's performance in the first half was not up to the \"standards\" expected after they lost 3-0 against Chelsea at Stamford Bridge.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-05T15:04:48+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/524574/ufc-saudi-arabia-results-adesanya-vs-kopylov",
+      "title": "LIVE! UFC Saudi Arabia Results: Adesanya vs. Kopylov",
+      "summary": "MMA Fighting has UFC Saudi Arabia results for the Adesanya vs. Kopylov fight card, live blogs of the top two fights, and more from anb Arena in Riyadh, Saudi Arabia, on Saturday afternoon. In the main event, two-time UFC champion Israel Adesanya squares off against short-notice replacement Roman Kopylov in a middleweight contest. Adesanya is […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-05T15:02:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/ufc-saudi-arabia-prelim-results-adesanya-vs-kopylov",
+      "title": "Prelim Results | UFC Saudi Arabia",
+      "summary": "Live Results, Highlights, Post-Fight Interviews With The Prelim Winners And More From UFC Fight Night: Adesanya vs Kopylov, Live From The Venue In Riyadh, Saudi Arabia On Dec. 5 Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-05T15:00:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/live/2026/dec/05/manchester-united-v-coventry-aston-villa-v-crystal-palace-and-more-football-live",
+      "title": "Manchester United v Coventry delayed by protest; Aston Villa v Crystal Palace: football - live",
+      "summary": "⚽ Goals and updates from Saturday’s 3pm GMT kick-offs ⚽ Manchester United players blocked at training ground ⚽ Live scores | Latest tables | Top scorers | And mail Taha Not many Leeds fans could have imagined they would be challenging for Europe while Manchester United’s supporters are stopping their team getting to the ground when the Yorkshire side were at the lowest ebb in League One, but here we are. Leeds are unbeaten in 10 at home and could be in fifth at full-time, so there are few reasons to grumble on this side of the pennines. Ipswich, on the other hand, have not won in seven and have forgotten how to play progressive football. Another loss today could put Gary O’Neil in a difficult position but he has decided to add greater solidity to the team with a change of formation, going to three at the back and removing an attacker. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-05T14:59:16+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.ukundefined",
+      "title": "Bolton beat Blackburn to end winless home run",
+      "summary": "Bolton end a five-game winless home run as a strong first-half performance helps them to a well-earned Championship victory over Blackburn.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-05T14:48:27+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/bolton-wanderers-vs-blackburn-rovers/report/560714",
+      "title": "Rodrigues stars as Bolton sink Blackburn in Lancashire derby",
+      "summary": "Ruben Rodrigues scored and assisted as Bolton beat local rivals Blackburn 3-1 in their first meeting in over seven years.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-05T14:48:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/05/chelsea-liverpool-premier-league-match-report",
+      "title": "Chelsea make Liverpool pay after Barcola sees red in dominant victory",
+      "summary": "Xabi Alonso is remembered at Liverpool as a player who always made the right decision. The Spaniard’s start to life as a manager in England has been less sure-footed, but every career has its low points and Chelsea will feel better about having Alonso in the dugout after watching him deliver his best coaching performance of the season against his old club. Maybe that burst of stoppage-time joy against Crystal Palace really was the turning point. Where has this version of Chelsea been? Alonso was spot on with every tactical call, not least the decision to push Moisés Caicedo back into midfield and put Josh Acheampong next to Levi Colwill in central defence, and the result was his side’s purpose, intensity and quality making a mockery of a ragged Liverpool’s hopes of challenging Arsenal’s supremacy at the top of the table. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-05T14:39:32+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/middlesbrough-vs-derby-county/report/560719",
+      "title": "Lankshear saves the day for Middlesbrough with late leveller against Derby",
+      "summary": "Will Lankshear struck with two minutes remaining to enable Middlesbrough to scramble a 1-1 draw with Championship strugglers Derby at the Riverside.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-05T14:38:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3pw40qpy217o",
+      "title": "Nightmare for Barcola and Caicedo runs show - Chelsea v Liverpool player ratings",
+      "summary": "Chelsea beat 10-man Liverpool 3-0 thanks to goals from Moises Caicedo, Emmanuel Emegha and Estevao - here's how we rated the players, and how you rated them.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-05T14:34:01+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/chelsea-vs-liverpool/report/559577",
+      "title": "Chelsea thrash Liverpool after Barcola is sent off",
+      "summary": "Chelsea thrashed 10-man Liverpool 3-0 as they made it back-to-back Premier League home wins under Xabi Alonso for the first time in style.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-05T14:30:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo",
+      "title": "Man Utd fans try to stop team leaving training ground",
+      "summary": "A group of Manchester United fans are at the club's Carrington training ground and plan to block the team's departure for Saturday's Premier League match at Old Trafford.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-05T14:07:49+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/latest-news/524608/bare-knuckle-boxer-janusz-magdon-dies-at-event-in-poland",
+      "title": "Bare-knuckle boxer Janusz Magdon dies at event in Poland",
+      "summary": "The combat sports world suffered another tragedy this week. On Friday, Polish bare-knuckle promotion GROMDA announced that bare-knuckle boxer Janusz Magdon, 38, died from injuries sustained in his bout with Jordy Famboun at GROMDA 27 in Pionki, Poland. With deep sorrow and sadness, we inform you of the death of Janusz Magdona. This is a […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-05T14:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/leeds-united-vs-ipswich-town/live/559579",
+      "title": "Calvert-Lewin smashes Leeds ahead vs Ipswich LIVE!",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-05T13:30:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/aston-villa-vs-crystal-palace/live/559574",
+      "title": "Jackson sees early Villa goal ruled out for offside vs Palace LIVE!",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-05T13:30:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/bournemouth-vs-hull-city/live/559575",
+      "title": "Bournemouth vs Hull LIVE!",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-05T13:30:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/celtic-vs-st-johnstone/live/558430",
+      "title": "Celtic vs St Johnstone LIVE!",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-05T13:30:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/f1/live-blog/12433/13620185/f1-abu-dhabi-gp-qualifying-and-final-practice-updates-results-stream-and-highlights-from-final-formula-1-round-of-2026-at-yas-marina-circuit",
+      "title": "Abu Dhabi GP Qualifying: Hadjar on course for maiden F1 pole LIVE!",
+      "summary": "",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-12-05T13:10:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/524507/daniel-cormier-thinks-coach-had-no-right-to-tell-israel-adesanya-to-retire-youve-got-to-ride-with-him-until-the-wheels-fall-off",
+      "title": "Daniel Cormier thinks coach had no right to tell Israel Adesanya to retire: ‘You’ve got to ride with him until the wheels fall off’",
+      "summary": "Daniel Cormier supports Israel Adesanya continuing to fight and doesn’t appreciate his now-former coach attempting to stand in his way. Adesanya recently revealed that he left his longtime gym City Kickboxing and coach Eugene Bareman because Bareman suggested he retire following his loss to Joe Pyfer at UFC Seattle this past March. Instead, Adesanya has […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-05T13:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/manchester-united-vs-coventry-city/live/559580",
+      "title": "Man Utd vs Coventry kick-off DELAYED after fan protests LIVE!",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-05T13:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/05/manchester-united-players-blocked-from-leaving-training-ground-before-coventry-game-protest",
+      "title": "Manchester United’s Premier League match against Coventry delayed by fan protest",
+      "summary": "Coach stopped as it attempted to leave Carrington base Another protest from fans taking place at Old Trafford Manchester United’s Premier League match against Coventry at Old Trafford on Saturday was delayed after more than 100 protesters prevented the team coach leaving the club’s Carrington training base. A statement from United said: “Due to unforeseen circumstances today’s kick-off is delayed.” It was unclear whether the fixture set for a 3pm kick-off would go ahead. The Premier League did not respond when contacted by the Guardian. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-05T12:55:36+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13620240/man-utd-protesters-stop-team-bus-leaving-carrington-in-effort-to-see-coventry-game-called-off",
+      "title": "Man Utd confirm kick-off 'delayed' after team bus blocked by protesters",
+      "summary": "Man Utd's scheduled Premier League game with Coventry has been delayed after a group of protesters angry at the club's direction stopped the team bus from leaving their Carrington training base.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-05T12:54:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13620237/poch-remonstrates-with-protesters-as-team-bus-blocked-at-carrington",
+      "title": "Poch remonstrates with protesters as team bus blocked at Carrington",
+      "summary": "A group of protesters have gathered outside the club's Carrington training ground in an attempt to prevent a bus from leaving ahead of Saturday's Premier League match against Coventry.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-05T12:45:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/wolverhampton-wanderers-vs-southampton/live/560725",
+      "title": "Wolves vs Southampton LIVE!",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-05T12:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwzr50y6yj8do",
+      "title": "Burn extends Newcastle deal until summer of 2028",
+      "summary": "Newcastle United captain Dan Burn signs a new contract with the club until the summer of 2028.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-05T11:41:23+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-norris-gives-mclaren-advantage-by-topping-final-practice/10880639",
+      "title": "F1 Abu Dhabi GP: Norris gives McLaren advantage by topping final practice",
+      "summary": "Lando Norris laid down a marker ahead of Formula 1 qualifying for the Abu Dhabi Grand Prix by topping final practice by more than a tenth and a half from George Russell, while Max Verstappen struggled with understeer in fourth place. After Friday's practice sessions in which McLaren and Red Bull had led the way, teams had one more hour to work on their set-ups before parc ferme conditions ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-05T11:39:23+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/f1/news/12433/13620178/abu-dhabi-gp-lando-norris-stays-fastest-in-final-practice-but-mercedes-back-in-mix-despite-george-russell-spin",
+      "title": "Norris fastest again for McLaren from Russell with Verstappen frustrated",
+      "summary": "Lando Norris gave McLaren a further boost on a weekend they are attempting to beat Red Bull to third place in the Constructors' Championship by setting the pace in third practice ahead of the final qualifying session of the season at the Abu Dhabi Grand Prix.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-12-05T11:30:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13620210/abu-dhabi-gp-george-russell-takes-big-spin-in-final-practice",
+      "title": "Russell nearly hits Cadillac with big spin",
+      "summary": "George Russell takes a big spin during final practice at the Abu Dhabi GP.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-12-05T11:07:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6742wkpj459o",
+      "title": "O'Neill 'confident' NI will qualify for Euro 2028",
+      "summary": "Northern Ireland manager Michael O'Neill says his side \"have a real chance\" to qualify for Euro 2028.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-05T10:17:27+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/crgj3w3j6p3lo",
+      "title": "One game from Brazil - can Republic of Ireland reach World Cup?",
+      "summary": "Captain Katie McCabe said it would be \"right up there\" if the Republic of Ireland can reach consecutive World Cups with a play-off victory over Poland on Saturday.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-05T10:09:37+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm9q8p3ewynvo",
+      "title": "Wales eyeing history again in World Cup bid",
+      "summary": "Two years since securing qualification to a first major tournament, Wales have their eyes on history once more against Norway in Oslo.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-05T10:06:03+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sounds/play/p0prl521",
+      "title": "Football Daily",
+      "summary": "The Manchester United manager tells us about his first few weeks in the job",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-05T10:04:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/why-ferraris-boss-finds-f2-drivers-harder-to-manage-than-lewis-hamilton-and-charles-leclerc/10880601",
+      "title": "Why Ferrari boss finds F2 drivers harder to manage than Hamilton and Leclerc",
+      "summary": "Much of the talk in the Formula 1 paddock in recent weeks has centred on the internal tensions at Ferrari. Charles Leclerc and team principal Fred Vasseur both rightly pointed out that far too much has already been said and written about the subject, although there was once again no escaping a barrage of questions on the matter during Friday's press conference in Abu Dhabi. Vasseur admitted ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-05T09:11:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6ly5eknj5vdo",
+      "title": "Kilmarnock consider Bruce as next boss - gossip",
+      "summary": "Veteran English manager linked with Kilmarnock, while Hearts have no worries about losing star player...",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-05T08:49:50+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/pirelli-to-boost-f1-strategy-with-softest-c6-compound-for-2027/10880586",
+      "title": "Pirelli to boost F1 strategy with softest C6 compound for 2027",
+      "summary": "Formula 1 tyre manufacturer Pirelli has announced it full range of tyre compounds for 2027 as it aims to improve the show by increasing the number of pitstops. Following an elaborate testing and development program, Pirelli has decided to bring back a sixth dry-weather compound, expanding its range from the C1 to C6. That allows it to better mix and match compounds for individual circuits ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-05T08:13:28+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo",
+      "title": "Toone's England comeback a show of character",
+      "summary": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-05T08:00:37+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/05/roberto-de-zerbi-tottenham-arsenal-north-london-derby-premier-league",
+      "title": "De Zerbi is forging steel and style to offer Spurs hope before Arsenal test",
+      "summary": "Italian manager knows what it is like to watch Tottenham win the derby but champions have fearsome recent record Roberto De Zerbi knows how it feels when the Tottenham Hotspur Stadium is rocking and the team put Arsenal to the sword in the north London derby. The manager was in attendance when it last happened – as a fan. It was May 2022 and the Italian was in charge at Shakhtar Donetsk, although the Ukrainian league had paused after Russia’s full-scale invasion of the country. De Zerbi was in London and with so much riding on the derby – Spurs were fourth in the Premier League, Arsenal fifth – he and a couple of friends thought: why not? Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-05T08:00:21+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13620081/audi-flying-lap-abu-dhabi",
+      "title": "Audi Flying Lap: Abu Dhabi",
+      "summary": "Powered by Audi: Karun Chandhok takes us round the sensational Abu Dhabi track in a high-performance Audi, combining real laps with advanced sim data to break down racing lines, braking points and elite-level performance.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-12-05T08:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/crpd0g8l5l2xo",
+      "title": "Who am I? Guess WSL star No 14",
+      "summary": "Work out the identity of today's player in as few attempts as possible.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-05T07:31:09+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqly4m78er66o",
+      "title": "Man-management is harder without full control of your club - Pulis",
+      "summary": "BBC Sport columnist Tony Pulis explains why psychology and man-management is still a big part of being a manager, but is more difficult in the modern game.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-05T07:12:34+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13620079/man-city-goalkeepers-interview-gianluigi-donnarumma-geronimo-rulli-and-marcus-bettinelli-discuss-how-they-drive-each-other-on",
+      "title": "Goalkeepers Union! How Donnarumma uses his Man City mates to defy doubters",
+      "summary": "At every club, there is The Goalkeepers Union - a group of solidarity amongst the players tasked with keeping the ball out the net. Even at a club like Manchester City, where competition for places is fierce, the goalkeepers share a close-knit bond.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-05T07:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr4gnv1ld82no",
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your football knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-05T06:53:35+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o",
+      "title": "From Anfield to Harvard: Origi on Liverpool and life after football",
+      "summary": "Divock Origi has swapped football for Harvard. BBC Sport sits down with the former Liverpool forward.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-05T06:47:58+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cwx2ep8l0ldro",
+      "title": "'I drove 4,000 miles to every club that signed me in football game'",
+      "summary": "Toby Raison's virtual career becomes reality during a trip to six European stadiums.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-05T06:30:58+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/05/chapecoense-plane-crash-survivor-alan-ruschel-interview-brazil",
+      "title": "Chapecoense plane crash survivor Alan Ruschel: ‘I need to tell my story’",
+      "summary": "The footballer on how he got back to playing and finding a purpose in life after the 2016 disaster, which killed 71 of the 77 people on board “I had to learn to do everything all over again,” Alan Ruschel says. “I had to relearn how to walk, how to run, how to fall and how to get up. I had to relearn everything, everything, everything – absolutely everything. I lost a lot of mobility. I have eight screws and two rods in my spine. I had to reinvent myself as a player. I no longer had the speed I used to have, and my reactions weren’t the same. I knew it was going to be difficult. Very, very difficult.” Ruschel was one of only six survivors of the Chapecoense plane crash on a fateful day in late November 2016, when the Brazilian team were on their way to Medellín in Colombia to play in the final of the Copa Sudamericana, South America’s equivalent of the Europa League. Seventy-one people on board died. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-05T06:00:21+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/524163/modestino-rodrigues-sharing-ufc-saudi-arabia-card-with-one-of-the-men-that-inspired-him-to-fight-mma",
+      "title": "Modestino Rodrigues sharing UFC Saudi Arabia card with one of the men that inspired him to fight MMA",
+      "summary": "Modestino Rodrigues scored knockouts in every single one of his MMA wins, and part of that is thanks to UFC Saudi Arabia headliner Israel Adesanya. Rodrigues makes his octagon debut this weekend in Riyadh, taking on Matthieu Duclos on Dec. 5, just hours before “The Last Stylebender” meets last-minute replacement Roman Kopylov. Despite that impressive […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-05T01:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cjx2rx365g73o",
+      "title": "MK Dons beat League One rivals Wycombe to reach FA Cup third round",
+      "summary": "Ben Wiles and Aaron Collins score as MK Dons beat fellow League One side Wycombe Wanderers 2-0 in the second round of the FA Cup.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-04T23:36:57+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/c5j9mrk027ywo",
+      "title": "Bradford beat seventh-tier Wimborne to book third-round spot",
+      "summary": "Bradford City beat seventh-tier Wimborne Town 2-0 in the second round of the FA Cup to advance to the third round.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-04T23:23:04+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/04/european-football-bayern-munich-paderborn-bologna-roma-psg",
+      "title": "European football: Bayern scrape past Paderborn as Ulreich evokes memories of late son",
+      "summary": "Olise strike helps Bayern reclaim top spot in Bundesliga Pobega earns Bologna 1-0 win against Roma in Serie A Bayern Munich scraped past promoted Paderborn 1-0 on Friday to ⁠reclaim top spot in the Bundesliga, with third-choice goalkeeper Sven Ulreich delivering a man-of- the-match performance on a ⁠rare start. They also built on their 6-1 midweek German Cup win ⁠against Hertha Berlin, which had ended a three-match winless run in ​all competitions, and returned to ‌the top of the ‌table on 26 points. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-04T23:05:26+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/524579/ufc-saudi-arabia-preview-show-can-israel-adesanya-stop-the-slide-against-a-short-notice-roman-kopylov",
+      "title": "UFC Saudi Arabia Preview Show: Can Israel Adesanya stop the slide against a short-notice Roman Kopylov?",
+      "summary": "On Saturday, the UFC returns to anb Arena in Riyadh for UFC Saudi Arabia, headlined by a middleweight matchup between former two-time champion Israel Adesanya and replacement opponent Roman Kopylov, who stepped in on just a few days’ notice for Shara Magomedov. Plus, the co-main event features a five-round welterweight scrap between Ian Machado Garry […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-04T23:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwn70j4pnd5ko",
+      "title": "European giants eye Donnarumma - Saturday's gossip",
+      "summary": "Manchester City look to retain Gianluigi Donnarumma amid European interest, Liverpool weigh up whether to sign Ronald Araujo permanently and Napoli eye Aston Villa's Tammy Abraham.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-04T22:51:24+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/sheffield-united-vs-west-ham-united/report/560722",
+      "title": "Controversial goals and sending off as West Ham draw at Sheff Utd",
+      "summary": "West Ham failed to win for the seventh time in eight Sky Bet Championship games as controversial incidents dominated a 1-1 draw against 10-man Sheffield United.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-04T22:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6kgv15pvlddo",
+      "title": "Saudi official Alalshikh to revive interest in Derby takeover",
+      "summary": "Saudi Arabia government official Turki Alalshikh prepares to revive his interest in completing a takeover of Championship side Derby County.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-04T21:58:19+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cwe9k4zee1z3o",
+      "title": "Livingston come from behind to beat Raith Rovers",
+      "summary": "Watch the goals as Livingston recover from a deficit to beat Raith Rovers in the Scottish Championship.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-04T21:55:35+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/524129/marco-tulio-reflects-on-how-tiktok-generation-has-changed-the-ufc",
+      "title": "Marco Tulio reflects on how ‘TikTok generation’ has changed the UFC",
+      "summary": "Marco Tulio saw his girlfriend Norma Dumont part ways with the UFC in times where women’s bantamweights have faced criticism over lack of finishes and excitement, and he believes there’s now a chase for entertainment instead of actual fighting skill in the sport. Tulio, who takes on Jun Yong Park in a middleweight bout at […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-04T21:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
     {
       "url": "https://www.formula1.com/en/latest/article/permane-explains-racing-bulls-issues-on-toughest-friday-of-the-year-by-far-in-abu-dhabi.6sVgsj4oVi3hHCOrJI1Nzd",
       "title": "Permane explains Racing Bulls’ ‘toughest Friday of the year’",
@@ -117,6 +717,16 @@
       "published": null,
       "priority": "LOW",
       "first_seen": "2026-12-04T20:15:50.936990+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/04/manchester-united-premier-league-relegation-glazers-pochettino",
+      "title": "Manchester United should be relegated. It would be good for football and good for the world | Barney Ronay",
+      "summary": "The club is just an idea that used to feel irresistible. In reality it’s only there as long as anyone cares enough to make it work Are Manchester United in a relegation battle? Are they though? Because we’re talking Manchester United here. Not just in a battle. But in a relegation battle. Which is, as we know, the worst kind of battle there is. This is the latest question doing the rounds, circling the pundit-sphere in every post-match dissect-a-thon. Luckily it’s not a difficult one. The answer is: yes. Obviously United can be relegated. They’re not very good. Other teams are better. You don’t get away with this for ever. Entropy is real. Everything dies, baby, that’s a fact. In the end the world will come for you. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-04T20:00:05+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
     },
     {
       "url": "https://www.mmafighting.com/ufc/524473/ufc-saudi-arabia-predictions",
@@ -1307,6 +1917,16 @@
       "published": "2026-12-03T15:00:00+00:00",
       "priority": "HIGH",
       "first_seen": "2026-12-04T07:29:37.451014+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/ufc-saudi-arabia-official-scorecards-adesanya-vs-kopylov",
+      "title": "Official Scorecards | UFC Saudi Arabia",
+      "summary": "See How The Judges Score Every Round Of Every Fight From UFC Fight Night: Adesanya vs Kopylov, Live From The Venue In Riyadh, Saudi Arabia On December 5 Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-03T15:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-05T15:09:43.156392+00:00"
     },
     {
       "url": "https://www.theguardian.com/football/2026/dec/03/deadpool-v-wolverine-derby-hugh-jackman-nears-stake-norwich-wrexham-championship",
