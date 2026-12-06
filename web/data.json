@@ -1,23 +1,663 @@
 {
-  "generated_at": "2026-12-06T15:09:46.695827+00:00",
+  "generated_at": "2026-12-06T23:52:49.377639+00:00",
   "stats": {
-    "total": 2935,
+    "total": 3002,
     "categories": {
-      "football": 1888,
-      "formula1": 592,
-      "ufc": 455
+      "football": 1930,
+      "formula1": 611,
+      "ufc": 461
     },
     "priorities": {
-      "HIGH": 993,
-      "LOW": 1619,
-      "MEDIUM": 323
+      "HIGH": 1022,
+      "LOW": 1642,
+      "MEDIUM": 338
     },
     "sources": 8,
-    "last_scan": "2026-12-06T15:09:46.189151+00:00",
-    "last_scan_new": 53,
+    "last_scan": "2026-12-06T23:52:47.849347+00:00",
+    "last_scan_new": 67,
     "last_scan_errors": 0
   },
   "articles": [
+    {
+      "url": "https://www.formula1.com/en/latest/article/a-win-is-a-win-mekies-evaluates-verstappens-abu-dhabi-triumph-as-red-bull-seize-p3-in-teams-standings.5U2Y6EEm5xP1U5PdqAVNPK",
+      "title": "Mekies evaluates Abu Dhabi win as Red Bull seize teams’ P3",
+      "summary": "Laurent Mekies reacts after Max Verstappen's brilliant win in Abu Dhabi, which – combined with Isack Hadjar's P8 – was enough to secure Red Bull P3 in the Teams' Championship.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/the-team-disagrees-with-the-decision-stella-reflects-on-mclaren-losing-p3-in-standings-after-norris-penalty.5W4cW45o9Gw652o9WYmRyE",
+      "title": "McLaren 'disagrees with the decision' – Stella on penalty",
+      "summary": "Andrea Stella states that \"the team disagrees with the decision\" made by the stewards, after a post-race time penalty for Lando Norris in the Abu Dhabi Grand Prix cost McLaren third in the Constructors' Championship.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/what-the-abu-dhabi-grand-prix-tells-us-about-the-2027-constructors-championship-odds.3AdSB2XCgHzVnTFWlhID1Z",
+      "title": "What Abu Dhabi tells us about 2027 team odds",
+      "summary": "Now the 2026 season is finished, bettors are already asking questions about what they can expect from the team battle next season.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/what-the-teams-said-race-day-in-abu-dhabi-2026.5eoImw0Keg2swcK80RduQ8",
+      "title": "What the teams said – Race day in Abu Dhabi",
+      "summary": "The drivers and teams report back on all the action from the final race of the season at the Yas Marina Circuit, the Abu Dhabi Grand Prix.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/abu-dhabi-lowdown-all-the-key-moments-as-verstappen-seals-sublime-victory-and-mclaren-lose-teams-p3.7CvenqkACoQ1P8XXZoxWhE",
+      "title": "All the key moments from the 2026 Abu Dhabi Grand Prix",
+      "summary": "The Abu Dhabi Grand Prix marked an exhilarating end to the 2026 season, as Max Verstappen secured a late win and McLaren lost P3 in the Teams’ Championship.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/5-key-betting-lessons-after-max-verstappen-wins-the-2026-season-finale-in-abu-dhabi.6t0ZO5q3GlgtRx4cUnoy7f",
+      "title": "5 betting lessons after Verstappen wins in Abu Dhabi",
+      "summary": "The 2026 season is over, but what can bettors learn from the season finale at the Yas Marina Circuit.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/norris-handed-post-race-penalty-at-abu-dhabi-gp-as-mclaren-lose-p3-in-constructors-championship.44zdcszmuvGWjc0At8N9SP",
+      "title": "Norris handed post-race penalty at Abu Dhabi Grand Prix",
+      "summary": "The outcome of the Abu Dhabi Grand Prix has changed after McLaren's Lando Norris was hit with a post-race penalty.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/best-possible-way-to-sign-off-bearman-proud-of-haas-after-finishing-p7-in-teams-standings.30e1iIol41luGgXZoEtmEQ",
+      "title": "P7 in standings 'best possible way to sign off' – Bearman",
+      "summary": "Ollie Bearman states he is \"so proud of everybody\" at Haas, after the American team claimed P7 in the Constructors' Championship at the Abu Dhabi Grand Prix season finale.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/leclerc-explains-late-position-swap-with-hamilton-as-ferrari-gave-it-everything-in-abu-dhabi-grand-prix.74n3v5ZGFC9ADNIt9bg3Ns",
+      "title": "Leclerc explains position swap with Hamilton in Abu Dhabi",
+      "summary": "Charles Leclerc has shared why he was willing to let Lewis Hamilton pass him for P6 during the Abu Dhabi Grand Prix.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/a-bittersweet-end-antonelli-disappointed-to-miss-out-on-victory-in-abu-dhabi-grand-prix-season-finale.2JprZgzzlgQzGYLqa6d2A4",
+      "title": "Abu Dhabi GP result 'a bittersweet end' to 2026 – Antonelli",
+      "summary": "World Champion Kimi Antonelli has described the Abu Dhabi Grand Prix as \"a bittersweet end\" to the season, as the Mercedes driver just missed out on claiming another victory.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/06/european-football-real-madrid-borussia-dortmund-lazio-juventus",
+      "title": "European football: Betis strike late to seal incredible 6-5 win over Atlético",
+      "summary": "Atlético and Real Madrid drop points in pursuit of Barça Fan clashes mar Dortmund win, Lazio draw with Atalanta Ez Abde struck in the final seconds to earn Real Betis a sensational 6-5 victory at Atlético Madrid in one of the wildest matches in La Liga history. Marc Pubill and Giuliano Simeone fired the hosts into an early two-goal lead but Isco pulled one back for Betis before half-time. Abde levelled within seconds of the restart before Cucho Hernández and Nelson Deossa struck to complete a devastating three-goal blitz in 10 minutes, putting Betis 4-2 ahead. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-06T23:27:30+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9n70jpnvkyvo",
+      "title": "'We know what they're capable of now' - can Spurs push for Champions League?",
+      "summary": "Match of the Day pundit Danny Murphy explains why Tottenham's performance in Sunday's draw with Arsenal was so encouraging for their players and fans.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-06T23:27:20+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwq6ej2d6qmno",
+      "title": "Who has made Troy's Premier League team of the week?",
+      "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-06T22:06:07+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/06/disguised-funding-and-unreliable-witnesses-premier-leagues-full-verdict-on-manchester-citys-rule-breaches",
+      "title": "‘Disguised funding’ and ‘unreliable witnesses’: Premier League’s full verdict on Manchester City’s rule breaches",
+      "summary": "The 958-page document of the commission considering the charges brought against City has shed more light on its findings On Sunday afternoon came the latest instalment in the case overshadowing this football season when the Premier League published a 958-page document containing the “full decision” of an independent judicial commission considering more than 100 charges brought against Manchester City for breaching the competition’s financial rules. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-06T22:00:07+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/524627/king-green-vs-jared-gordon-and-another-short-notice-fight-added-to-ufc-335",
+      "title": "UFC 335: King Green return among late additions to Charles Oliveira vs. Diego Lopes fight card",
+      "summary": "King Green wants a merry Christmas. Following an initial report from Steven Strangles Kick Stream, MMA Fighting confirmed that Green (36-18-1) has been added to UFC 335 on short notice, taking on Jared Gordon (21-10) in a 165-pound catchweight contest. This is Green’s fifth fight of 2025. The longtime veteran started the year with three […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-06T22:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckq5v75pgl4po",
+      "title": "Kroupi on Arsenal's radar - Monday's gossip",
+      "summary": "Arsenal have Eli Junior Kroupi and Antonio Nusa on their radar, Bayern Munich are leading the race for Phil Foden, Chelsea want to keep hold of Estevao, plus more.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-06T21:38:23+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/crx20epv4p14o",
+      "title": "Extraordinary era is over - but Arsenal set pace in throwback season",
+      "summary": "An element of normality is returning to the Premier League after an extraordinary era of entertainment - but Arsenal's draw at Tottenham proves the Gunners remain the team to beat.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-06T21:31:26+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13620946/gary-neville-says-man-utd-fan-protest-will-go-down-in-history-and-must-have-had-an-impact-on-owners",
+      "title": "Gary Neville on Man Utd fan protest",
+      "summary": "Gary Neville says the Manchester United supporters' protest \"must matter\" to the club's hierarchy and believes the scenes at Carrington will \"go down in folklore\".",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-06T21:30:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwm2m91612y0o",
+      "title": "Lincoln name ex-Swansea boss Sheehan as head coach",
+      "summary": "Lincoln City name ex-Swansea City boss Alan Sheehan as their head coach on a contract until the end of the 2029-30 season.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-06T21:16:34+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13620989/arsenal-boss-mikel-arteta-defends-gunners-five-match-winless-run-amid-calls-for-signings-in-january-transfer-window",
+      "title": "Arteta defends Arsenal's winless run amid calls for January signings",
+      "summary": "Mikel Arteta has defended Arsenal's five-match winless streak - stating \"tell me a team in Europe that has lost just once by December\" - following the Premier League champions' 1-1 draw at Tottenham.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-06T21:15:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6n4k3x9y5kjo",
+      "title": "Belgium or Germany await Wales in Euro 2028 qualifying",
+      "summary": "Co-hosts Wales will face the winner of the Nations League quarter-final between Belgium and Germany in Euro 2028 qualifying.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-06T21:05:30+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/the-scorecard-ufc-fight-night-adesanya-vs-kopylov-saudi-arabia",
+      "title": "The Scorecard | UFC Fight Night: Adesanya vs Kopylov",
+      "summary": "Highlighting The Biggest Winners From UFC Fight Night: Adesanya vs Kopylov in Riyadh, Saudi Arabia on December 5, 2026 Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-06T20:41:19+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/mclaren-considering-right-of-review-request-after-disappointing-lando-norris-penalty/10881140",
+      "title": "McLaren considering right of review request after \"disappointing\" Lando Norris penalty",
+      "summary": "Despite Max Verstappen’s impressive victory in Abu Dhabi, McLaren appeared to have done just enough to secure third place in the Formula 1 constructors’ championship. Lando Norris’ fourth place, together with Oscar Piastri’s third consecutive podium, was enough to keep McLaren one point ahead of Red Bull, but the outgoing world champion was demoted one position after the race. Norris ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-06T20:36:44+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2x6k7n6d3o",
+      "title": "Hibs & Rangers ready for dry run before Hampden final",
+      "summary": "Hibernian and Rangers meet at Ibrox in the Scottish Premiership on Monday in a dress rehearsal for Sunday's Premier Sports Cup final.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-06T20:19:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmlye69xldl8o",
+      "title": "Hallgrimsson pleased by four-team qualifying group",
+      "summary": "Republic of Ireland manager Heimir Hallgrimsson said that a four-team group is what he wanted in Euro 2028 qualifying.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-06T20:16:47+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/crp3ezew13xko",
+      "title": "Hulme penalty earns Sunderland Tyne-Wear derby victory",
+      "summary": "Trai Hume's first-half penalty gives Sunderland a 1-0 win over Newcastle United in a dramatic Tyne-Wear derby.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-06T20:00:18+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/c9m2j4j8exrmo",
+      "title": "Fulham twice come from behind to draw with Everton",
+      "summary": "Fulham twice come from behind through goals from Hugo Larsson and Kenny Tete to draw 2-2 with Everton at the Hill Dickinson Stadium.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-06T20:00:15+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo",
+      "title": "Late Gabriel header rescues point for Arsenal against Spurs",
+      "summary": "Gabriel's 74th-minute header from a superb Declan Rice delivery earns Arsenal a draw in the north London derby at Tottenham.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-06T20:00:11+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/524589/kennedy-blades-defends-raf-title-against-aspen-ladd-at-raf-18",
+      "title": "Kennedy Blades defends RAF title against Aspen Ladd at RAF 18",
+      "summary": "Kennedy Blades has her next RAF title defense lined up. Over the weekend, Real American Freestyle announced that Blades will defend her RAF middleweight title against former PFL and UFC fighter Aspen Ladd at RAF 18 in February. Blades is one of the faces of RAF, having won the inaugural women’s middleweight title in her […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-06T20:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmvg2p673lg4o",
+      "title": "Crewe earn extra-time victory over nine-man Plymouth",
+      "summary": "League Two Crewe advance to the third round of the FA Cup as they beat nine-man Plymouth of League One 3-2 after extra-time.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-06T19:55:59+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13620960/spurs-1-1-arsenal-jamie-redknapp-says-tottenham-behaving-like-a-big-club-as-roberto-de-zerbi-sees-signs-of-a-top-team",
+      "title": "Redknapp: Spurs starting to behave like a big club",
+      "summary": "Jamie Redknapp says Tottenham are \"starting to behave like a big club\" after their 1-1 draw against Arsenal in the north London derby.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-06T19:50:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cwy7rml7z65zo",
+      "title": "Players are 'disappointed' and 'frustrated' after Arsenal draw - De Zerbi",
+      "summary": "Tottenham Hotspur head coach Roberto De Zerbi says he is \"disappointed\" his side did not \"win the game\" after a late goal from Arsenal's Gabriel denied Spurs a first north London derby victory since 2022.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-06T19:46:28+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/c37021pv1eglo",
+      "title": "Arsenal performance 'incredible' but team must 'improve' - Arteta",
+      "summary": "Arsenal manager Mikel Arteta praises his sides \"incredible\" performance after their 1-1 draw away to Tottenham extends their lead at the top of the Premier League to four points.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-06T19:30:57+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c94gndrd8dmzo",
+      "title": "'Brainless and unprofessional' - Dedic sorry for 154 seconds of chaos",
+      "summary": "Amar Dedic endured a nightmare first Tyne-Wear derby after the Newcastle full-back came on as a substitute and conceded a penalty before being sent off.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-06T19:26:15+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqp864n998eko",
+      "title": "O'Neill content with NI's Euro 2028 qualifying group",
+      "summary": "Northern Ireland boss Michael O'Neill says he is \"relatively pleased\" with their five-team Euro 2028 qualifying group that will contain either Netherlands or Portugal.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-06T19:25:38+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxlyldv7dmj7o",
+      "title": "Man City spent £420m on players after learning of charges verdict",
+      "summary": "Manchester City completed the signing of five players worth £420m in the summer after being sent a draft verdict of the Premier League charges against them, new documents show.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-06T19:23:54+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/06/england-sweden-israel-norway-euro-2028-qualifiers-graham-potter",
+      "title": "Tuchel optimistic over Kane’s fitness and England’s Euro 2028 qualifying draw",
+      "summary": "Captain expected to return for Nations League tie with Norway Three Lions could face Sweden in Euro 2028 qualifiers Thomas Tuchel expects Harry Kane to win his race against time to face Norway in March but the head coach admitted it was “painful” to see England’s in-form captain ruled out for several months after having ankle surgery a fortnight ago. Kane has made no secret of his excitement about leading England in a Euro 2028 hosted by three home nations and the Republic of Ireland, to which Tuchel’s side were dealt two potential paths during a convoluted qualifying draw in Belfast. But the head coach is counting on his presence far sooner, with the difficult two‑legged tie against Norway in the Nations League quarter-finals at the end of March. He believes Kane, who tore his left ankle ligament three and a half weeks after winning the Ballon d’Or last month, will be ready to lead the line when they first meet in Oslo. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-06T18:57:30+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjn503wx9qnyo",
+      "title": "Sweden or Serbia? England learn Euro 2028 qualifying opponents",
+      "summary": "England will face Sweden, Romania and Belarus in Group E of their Euro 2028 qualifying group if they beat Norway in the Nations League quarter-finals in March.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-06T18:56:29+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o",
+      "title": "The powerful figures and detail behind Man City deception - over 958 pages",
+      "summary": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-06T18:46:09+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13620940/spurs-1-1-arsenal-premier-league-highlights",
+      "title": "Gabriel cancels out Kudus wonder strike in dramatic derby draw",
+      "summary": "FREE TO WATCH: Highlights from Spurs’ match against Arsenal in the Premier League.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-06T18:37:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/06/tottenham-arsenal-premier-league-match-report",
+      "title": "Gabriel rescues derby point for Arsenal after Kudus’s spectacular Spurs strike",
+      "summary": "For the first time in a number of years, Tottenham brought hope into this bitter neighbour spat. They were in form, Roberto De Zerbi’s methods taking effect and the question that burned was whether they could free themselves from Arsenal’s vice-like grip. Mikel Arteta had overseen seven wins and a draw in the previous eight north London derbies. This fixture has been his. It belonged to Spurs on this occasion. There was a virtuoso performance on the left wing from the 18-year-old Luca Williams-Barnett and a stunning scissors‑kick goal by Mohammed Kudus towards the end of the first half that provided the foundation for what could have been a lift-off victory. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-06T18:36:05+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/tottenham-hotspur-vs-arsenal/report/559583",
+      "title": "Gabriel header denies Spurs north London derby win",
+      "summary": "Arsenal denied Tottenham a first north London derby win in four years as Gabriel cancelled out a superb overhead kick from Mohammed Kudus in a 1-1 draw at the Tottenham Hotspur Stadium.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-06T18:30:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c893reykwez5o",
+      "title": "Tonali's all-action display but no Havertz threat - Tottenham v Arsenal ratings",
+      "summary": "How Tottenham and Arsenal's players rated in their 1-1 Premier League draw.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-06T18:29:57+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/c3vg2nxv9djgo",
+      "title": "Luton score four in FA Cup win over Fylde",
+      "summary": "Jack Wilshere's Luton Town reach the FA Cup third round with a 4-2 victory over National League side Fylde.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-06T18:26:09+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwg5r4728r92o",
+      "title": "Co-hosts Scotland draw Denmark & Switzerland in Euro 2028 qualifying",
+      "summary": "Scotland will face Denmark, Switzerland, Latvia and Malta in Euro 2028 qualifying as the co-hosts attempt to reach their own tournament.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-06T18:06:02+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13620212/euro-2028-qualifying-draw-england-scotland-wales-northern-ireland-and-republic-of-ireland-discover-opponents",
+      "title": "Home nations and ROI discover Euro 2028 qualifying opponents",
+      "summary": "England, Scotland, Wales, Northern Ireland and the Republic of Ireland have been drawn in their Euro 2028 qualifying groups.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-06T18:05:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/boxing/524832/video-sean-omalley-n3on-walk-david-benavidez-to-ring-for-lopsided-knockout-of-michal-cieslak",
+      "title": "Video: Sean O’Malley, N3on walk David Benavidez to ring for lopsided knockout of Michal Cieslak",
+      "summary": "David Benavidez continues to make things look easy in the squared circle with another dominant performance on Saturday, but he had a couple of extra people hyping him up during his walkout in Arizona. Benavidez destroyed Michal Cieslak in the main event of the 12-fight boxing card at Desert Diamond Arena in Glendale, Ariz., and […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-06T18:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/mclaren-loses-third-place-in-f1-constructors-championship-after-norris-penalty/10881109",
+      "title": "McLaren loses third place in F1 constructors' championship after Norris penalty",
+      "summary": "Lando Norris has been handed a five-second penalty following the Formula 1 Abu Dhabi Grand Prix, which has lost McLaren third place in the world constructors' championship to Red Bull. The outgoing world champion cut the chicane that forms Turns 6 and 7 and decided not to give the position back immediately on the penultimate lap of the race, when George Russell positioned his Mercedes W17 ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-06T17:51:59+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/f1/news/12433/13620687/mclaren-lose-third-in-2026-f1-constructors-championship-to-red-bull-after-lando-norris-given-post-abu-dhabi-gp-time-penalty",
+      "title": "McLaren lose third in championship to Red Bull after Norris given penalty",
+      "summary": "McLaren have lost third place in the 2026 Constructors' Championship to Red Bull after Lando Norris received a post-race penalty at the Abu Dhabi Grand Prix.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-12-06T17:50:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/f1/news/12433/13620688/lewis-hamilton-says-abu-dhabi-grand-prix-was-a-stark-reminder-of-big-ferrari-deficit-to-overcome-before-2027-formula-1-season",
+      "title": "Hamilton: Abu Dhabi a 'stark reminder' of 'big' Ferrari deficit",
+      "summary": "Lewis Hamilton says the season-ending Abu Dhabi Grand Prix was a \"stark reminder\" to Ferrari about the \"big deficit\" they need to close over the winter.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-12-06T17:30:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sounds/play/p0prtgxy",
+      "title": "Premiership review, heartbreak for SWNT & a 13-goal thriller",
+      "summary": "Richard Gordon, Scott Allan, Callum Davidson and Ryan Jack review the weekend's action",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-06T17:29:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cv98xjz829neo",
+      "title": "'There is a lot of anger' - Jaissle on 'unacceptable' penalty decision",
+      "summary": "Newcastle United head coach Matthias Jaissle reacts to his side's 1-0 defeat by Sunderland in the Tyne–Wear derby, insisting that the decision to award the Black Cats a penalty after Amar Dedic's challenge on Wilson Isidor was \"unacceptable\".",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-06T17:13:21+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cj62pd236rk9o",
+      "title": "Palmer criticism 'ridiculous' says team-mate Rogers",
+      "summary": "Morgan Rogers says critics of his Chelsea team-mate Cole Palmer \"don't know what they're talking about\".",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-06T17:00:14+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/524404/mailbag-2027-dark-horse-contenders-in-each-weight-class",
+      "title": "Mailbag: 2027 dark horse contenders in each weight class",
+      "summary": "IIIIIIIIIIIt’s time! To answer your questions about MMA. Each week, I put up a prompt for questions in The Feed, which I then split into two separate but equally important parts: the ones I answer in the responses, and the ones I answer in the mailbag. These are those answers. Dark Horse Contenders for 2027 […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-06T17:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqx2ep92rvrko",
+      "title": "Hulmes and Roefs made 'the difference' in 'crucial' derby - Le Bris",
+      "summary": "Sunderland head coach Regis Le Bris praises his sides \"mentality\" in their 0-1 win against Newcastle in the Tyne-Wear derby, singling out goalkeeper Robin Roefs and full-back Trai Hume for having made \"the difference\".",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-06T16:59:41+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/f1/news/12433/13620686/max-verstappen-reveals-final-lap-tears-after-dedicating-abu-dhabi-gp-victory-to-late-uncle-and-family",
+      "title": "Verstappen reveals final-lap tears having promised family win after uncle's death",
+      "summary": "Max Verstappen says he was unable to hold back tears during the final lap of his Abu Dhabi Grand Prix victory, having \"promised\" his family he would win the race for them following his uncle's death.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-12-06T16:40:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/06/newcastle-sunderland-premier-league-match-report",
+      "title": "Sunderland take derby glory as 10-man Newcastle rue Amar Dedic antics",
+      "summary": "Fortune has spent much of this season frowning on Sunderland, but at least their latest trip to Tyneside proved as reliably therapeutic as usual. The UK has had seven prime ministers since Newcastle last beat their Wearside neighbours in a league match and an extraordinary run stretching back to 2011 continued with a combination of Trai Hume’s decisive penalty and Amar Dedic’s idiotic sending‑off for Matthias Jaissle’s side. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-06T16:23:04+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13620861/newcastle-0-1-sunderland-premier-league-highlights",
+      "title": "Sunderland hold off 10-man Newcastle to win dramatic derby",
+      "summary": "Highlights from the Premier League match between Newcastle and Sunderland.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-06T16:17:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/06/everton-fulham-premier-league-match-report",
+      "title": "Fulham come from behind twice for battling point as boos ring out at Everton",
+      "summary": "David Moyes glared at the South Stand of Hill Dickinson Stadium with an icy stare. Everton had dominated Fulham but the home end was in no mood for backslapping after two cheap equalisers and a lack of conviction allowed victory to slip from their team’s grasp. Boos greeted the final whistle plus Moyes’s decision to replace the tiring Tyler Dibling and Hayden Hackney moments after Fulham had levelled for the second time. The Everton manager did not appreciate the disapproval, as his pointed reaction demonstrated, which came with Andy Burnham looking on. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-06T16:15:59+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/max-verstappen-reflects-on-emotional-abu-dhabi-win-i-thought-gp-was-being-sarcastic/10881054",
+      "title": "Verstappen reflects on emotional Abu Dhabi GP win: \"I thought GP was being sarcastic!\"",
+      "summary": "Max Verstappen has won the Formula 1 Abu Dhabi Grand Prix for the sixth time, although this year’s victory ranks particularly highly for him. The Dutchman fought his way back to the front in the closing stages and managed to pass Oscar Piastri on the penultimate lap to take the win. The emotions came pouring out afterwards in a way that is rarely seen from Verstappen. He was already ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-06T16:09:32+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/newcastle-united-vs-sunderland/report/559581",
+      "title": "Hume penalty sees Sunderland beat 10-man Newcastle again",
+      "summary": "Trai Hume's first-half penalty was enough to hand struggling Sunderland a 1-0 win at 10-man Newcastle United as the visitors continued their impressive recent unbeaten run in the Tyne-Wear derby.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-06T16:05:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13620858/everton-2-2-fulham-premier-league-highlights",
+      "title": "Fulham come back twice to draw at Everton",
+      "summary": "FREE TO WATCH: Highlights from Everton's match against Fulham in the Premier League.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-06T16:05:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/everton-vs-fulham/report/559578",
+      "title": "Boos at Everton as Fulham level late through Tete",
+      "summary": "Kenny Tete's late header earned Fulham a 2-2 draw at Everton to leave the home support disgruntled at Hill Dickinson Stadium.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-06T16:05:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/524641/josh-hokit-makes-peace-with-alex-pereira-until-after-ufc-335-but-promises-im-going-to-take-everything-from-him",
+      "title": "Josh Hokit makes peace with Alex Pereira until after UFC 335 but promises ‘I’m going to take everything from him’",
+      "summary": "Josh Hokit isn’t done with Alex Pereira but he’ll call a peace treaty long enough to allow the Brazilian to focus on his upcoming fight against Sergei Pavlovich at UFC 335. The always outspoken heavyweight took to social media to match Pereira’s energy when it comes to their rivalry after the former two-division champion said […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-06T16:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
     {
       "url": "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW",
       "title": "Verstappen storms to sensational victory in Abu Dhabi thriller",
@@ -109,6 +749,26 @@
       "first_seen": "2026-12-06T15:09:46.189151+00:00"
     },
     {
+      "url": "https://www.autosport.com/f1/news/norris-investigation-threatens-mclarens-third-place-in-f1-constructors-championship/10881017",
+      "title": "Norris investigation threatens McLaren's third place in F1 constructors' championship",
+      "summary": "Despite Max Verstappen’s victory, McLaren provisionally holds third place in the Formula 1 constructors’ championship. That is thanks to a last-lap move by Lando Norris, who managed to repass George Russell to secure fourth place in the Abu Dhabi Grand Prix. Together with Oscar Piastri’s second place, it was enough to keep McLaren one point ahead of Red Bull, but immediately after the ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-06T15:07:39+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13620812/abu-dhabi-gp-nine-million-dollar-question-why-lando-norris-is-under-costly-investigation",
+      "title": "Why Norris received penalty which cost McLaren third in constructors' standings",
+      "summary": "Karun Chandhok was at the SkyPad to look at why Lando Norris is under investigation, which, if found guilty, will cost them third place in the Constructors' Championship.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-12-06T15:06:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
       "url": "https://www.theguardian.com/football/live/2026/dec/06/newcastle-v-sunderland-premier-league-live",
       "title": "Newcastle v Sunderland: Premier League – live",
       "summary": "⚽️ Premier League updates from 2pm GMT ⚽️ Live scoreboard | Follow us on Instagram | Mail Daniel So where is the game? Also in this early slot we have: Everton v Fulham. I really like what Alvaro Arbeloa is looking to do with the latter, but do they have players good enough to play his ball-dominant style? Continue reading...",
@@ -147,6 +807,16 @@
       "published": "2026-12-06T14:51:44+00:00",
       "priority": "MEDIUM",
       "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13620803/abu-dhabi-grand-prix-race-highlights",
+      "title": "Abu Dhabi Grand Prix - Race highlights",
+      "summary": "Highlights from the 2026 Abu Dhabi Grand Prix.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-12-06T14:49:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T23:52:47.849347+00:00"
     },
     {
       "url": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-race-report/10880977",
