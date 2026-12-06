@@ -1,23 +1,523 @@
 {
-  "generated_at": "2026-12-05T23:47:35.556952+00:00",
+  "generated_at": "2026-12-06T15:09:46.695827+00:00",
   "stats": {
-    "total": 2882,
+    "total": 2935,
     "categories": {
-      "football": 1856,
-      "formula1": 574,
-      "ufc": 452
+      "football": 1888,
+      "formula1": 592,
+      "ufc": 455
     },
     "priorities": {
-      "HIGH": 969,
-      "LOW": 1593,
-      "MEDIUM": 320
+      "HIGH": 993,
+      "LOW": 1619,
+      "MEDIUM": 323
     },
     "sources": 8,
-    "last_scan": "2026-12-05T23:47:33.310638+00:00",
-    "last_scan_new": 86,
+    "last_scan": "2026-12-06T15:09:46.189151+00:00",
+    "last_scan_new": 53,
     "last_scan_errors": 0
   },
   "articles": [
+    {
+      "url": "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW",
+      "title": "Verstappen storms to sensational victory in Abu Dhabi thriller",
+      "summary": "A chaotic Abu Dhabi Grand Prix saw Max Verstappen seize his fifth victory of the 2026 season on the penultimate lap.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/f2-dunne-crowned-2026-champion-as-ugochukwu-claims-maiden-f2-win.2iTJdVJ39NKfwgdOLUx32k",
+      "title": "Dunne crowned F2 champion as Ugochukwu claims maiden win",
+      "summary": "Alexander Dunne secured the Formula 2 crown at the 2026 season finale in Abu Dhabi, which was won by Formula 3 graduate Ugo Ugochukwu.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/official-grid-who-starts-where-behind-hadjar-in-abu-dhabi.45jz29dYHIpffPGreDPuPk",
+      "title": "OFFICIAL GRID: Who starts where behind Hadjar in Abu Dhabi",
+      "summary": "The full official starting order for the 2026 Abu Dhabi Grand Prix.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/live-coverage-formula-1-etihad-airways-abu-dhabi-grand-prix-2026.bJqhgV2xLNhHokMy9mgxx",
+      "title": "LIVE COVERAGE: Verstappen wins epic Abu Dhabi Grand Prix",
+      "summary": "Live coverage of Sunday's Formula 1 Etihad Airways Abu Dhabi Grand Prix 2026.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/the-art-of-the-f1-donut-lando-norris-and-lewis-hamilton-on-abu-dhabis-famous-celebrations.4XEmpzsPJhSaAs71q0Imcr",
+      "title": "Norris and Hamilton on the art of the F1 donut",
+      "summary": "Lando Norris and Lewis Hamilton discuss the art of performing donuts in an F1 car for the iconic celebrations at the Abu Dhabi Grand Prix.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/how-racing-bulls-bounced-back-from-a-challenging-friday-to-reach-q3-in-abu-dhabi.UJbX5NTrAlbGCzYhvQoMH",
+      "title": "How Racing Bulls bounced back to secure double Q3",
+      "summary": "Arvid Lindblad and Liam Lawson reflect on Racing Bulls’ recovery from a difficult Friday to secure a double Q3 appearance at the Abu Dhabi Grand Prix.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/bearman-in-a-nice-sandwich-as-haas-takes-on-audi-in-p5-fight.6dw4NC9ZNZFntxaFEtkYuZ",
+      "title": "Bearman assesses Haas’ chances in P7 battle with Audi",
+      "summary": "Ollie Bearman assesses Haas’ chances of retaining P7 in the Teams’ Championship after qualifying between the two Audi drivers in Abu Dhabi.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/formula-1-to-race-in-abu-dhabi-through-2040.4G9wt2dpguhRnQFW63Tn47",
+      "title": "Formula 1 to race in Abu Dhabi through 2040",
+      "summary": "Formula 1 has announced it will continue to race in Abu Dhabi through to 2040 inclusive.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/mclaren-share-latest-on-how-lambiase-will-fit-into-team-structure-as-they-dismiss-fake-news.2ENxXYpByrRQWNg8UTDSqr",
+      "title": "McLaren share latest on how Lambiase will fit into team",
+      "summary": "McLaren have provided an update on Gianpiero Lambiase’s impending arrival from Red Bull, revealing that there is “a plan amongst us” for his transition, while dismissing “fake news” swirling around in the media.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/live/2026/dec/06/newcastle-v-sunderland-premier-league-live",
+      "title": "Newcastle v Sunderland: Premier League – live",
+      "summary": "⚽️ Premier League updates from 2pm GMT ⚽️ Live scoreboard | Follow us on Instagram | Mail Daniel So where is the game? Also in this early slot we have: Everton v Fulham. I really like what Alvaro Arbeloa is looking to do with the latter, but do they have players good enough to play his ball-dominant style? Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-06T15:04:18+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/f1/news/12433/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli",
+      "title": "Verstappen wins thrilling F1 season-finale in Abu Dhabi",
+      "summary": "Max Verstappen won a thrilling season-ending Abu Dhabi Grand Prix after a penultimate lap overtake on Oscar Piastri.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-12-06T15:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/524806/roman-kopylov-wants-to-duplicate-2026-success-in-2027-potentially-fight-for-title-soon-after-beating-israel-adesanya",
+      "title": "Roman Kopylov wants to duplicate 2026 success in 2027, ‘potentially’ fight for title soon after beating Israel Adesanya",
+      "summary": "Roman Kopylov had a very good 2026 and he wants to build on that in 2027. The veteran middleweight already pulled off two wins to start the year — including his stunning knockout over highly touted prospect Ateba Gautier — but capping that off with a victory over former middleweight champion Israel Adesanya on just […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-06T15:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/06/manchester-city-al-mubarak-soriano-sham-contracts-full-judgment",
+      "title": "Al-Mubarak and Soriano knew about Manchester City sham contracts, says full judgment",
+      "summary": "Document says ‘highest level’ at club knew about the scheme City: ruling contain ‘clear material errors, of law, principle and fact’ The independent commission that found Manchester City guilty of more than 100 breaches of financial rules in September concluded that at least eight senior figures at the club were aware they were operating a disguised funding scheme – but not the owner, Sheikh Mansour. The Premier League published the commission’s full 958-page judgment on Sunday afternoon after a lengthy legal wrangle with City, who deny all charges and immediately released a statement saying the ruling contained “clear material errors, of law, principle and fact, and is unsafe”. City have launched an appeal , which will be heard over the next few weeks. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-06T14:51:44+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-race-report/10880977",
+      "title": "F1 Abu Dhabi GP: Verstappen overhauls Piastri on penultimate lap to win thriller",
+      "summary": "Max Verstappen has defeated Oscar Piastri with a penultimate-lap pass to claim his fifth win of Formula 2026 in Abu Dhabi, as McLaren beat Red Bull to third in the constructors' championship. Verstappen swept past Piastri on the 57th tour of the 58-lap race, taking not only his fifth win of the season but also ending his partnership with departing race engineer Gianpiero Lambiase on a ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-06T14:46:02+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmrlgeyjj9dro",
+      "title": "Blackpool into round three with victory over Salisbury",
+      "summary": "Blackpool are into the third round of the FA cup with a 3-0 victory over Salisbury, despite a spirited effort from the sixth-tier side.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-06T14:35:30+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/burnley-vs-preston-north-end/report/560716",
+      "title": "Controversial Preston penalty extends Burnley’s winless run at Turf Moor",
+      "summary": "The longest run without a home league win in EFL history continued as Burnley were held to a 1-1 draw by Preston at Turf Moor.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-06T14:15:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/newcastle-united-vs-sunderland/live/559581",
+      "title": "Dedic gives away penalty and shown red as Sunderland lead at Newcastle LIVE!",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-06T14:09:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/clyk6wpppxeo",
+      "title": "All you need to know about 2027 Women's World Cup",
+      "summary": "Our Ask Me Anything team take a look at everything you need to know for the 2027 Women's World Cup.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-06T14:08:57+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/524828/i-broke-my-foot-israel-adesanya-releases-first-statement-after-losing-fifth-straight-fight-at-ufc-saudi-arabia",
+      "title": "‘I broke my foot’: Israel Adesanya releases first statement after losing fifth straight fight at UFC Saudi Arabia",
+      "summary": "Israel Adesanya’s losing streak extended to an eye-opening five fights in the main event of UFC Saudi Arabia, but “The Last Stylebender” says an injury suffered in the loss played a pivotal part. Adesanya was defeated by Roman Kopylov in the headliner of Saturday’s Fight Night card in Riyadh, losing on all three judges’ scorecards. […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-06T14:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13620767/premier-league-releases-full-written-reasons-of-man-city-charges-guilty-verdict-judgement",
+      "title": "Premier League releases full judgement behind Man City guilty verdict",
+      "summary": "The Premier League has released the full written reasons behind an independent commission finding Manchester City guilty of more than 100 charges related to financial breaches across an eight-year period .",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-06T13:50:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/524742/anyone-anywhere-anytime-ian-machado-garry-is-ready-to-take-on-all-comes-after-ufc-saudi-arabia-win",
+      "title": "‘Anyone, anywhere, anytime’: Ian Machado Garry is ready to take on all comers after UFC Saudi Arabia win",
+      "summary": "Ian Machado Garry has no interest in sitting on his ranking. On Saturday night, Garry made his successful return to the octagon, stopping Yaroslav Amosov in the fourth round of their co-main event fight at UFC Saudi Arabia. It’s Garry’s first stoppage win since 2023, but despite the long stretch between finishes, “The Future” says […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-06T13:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/live-blog/11095/13593363/man-city-charges-latest-live-updates-appeal-news-and-reaction-after-guilty-verdict-from-independent-commission",
+      "title": "Written reasons of Man City charges guilty verdict published LIVE!",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-06T13:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo",
+      "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
+      "summary": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-06T12:58:27+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cky86l6qynnno",
+      "title": "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
+      "summary": "Manchester United co-chair Avi Glazer speaks about the protests that caused Saturday's Premier League clash with Coventry to be delayed by 95 minutes.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-06T11:59:19+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8n506dnegd6o",
+      "title": "What does missing World Cup mean for women's football in Scotland?",
+      "summary": "Amy Canavan explores the ramifications as a campaign full of promise ends in familiar frustration, with Scotland missing out on a place at the Women's World Cup.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-06T11:31:32+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/f1/live-blog/12433/13620187/f1-abu-dhabi-gp-live-race-updates-results-stream-and-highlights-from-final-round-of-2026-formula-1-season-at-yas-marina-circuit",
+      "title": "Abu Dhabi GP: McLaren's third place in Constructors' Championship in jeopardy LIVE!",
+      "summary": "",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-12-06T11:25:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/mclaren-details-gianpiero-lambiases-future-f1-role-and-agreement-with-red-bull/10880940",
+      "title": "McLaren details Lambiase's future F1 role and agreement with Red Bull",
+      "summary": "The Abu Dhabi Grand Prix marks the end of an era – one of the most successful driver-race engineer partnerships in Formula 1 over the past few decades. Max Verstappen has already said that he will miss Lambiase, but added that the friendship means even more to him than all their success on track, and that this friendship will remain. When Lambiase’s move was announced, it was ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-06T10:53:20+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/06/manchester-united-coventry-protest-glazer-family-jim-ratcliffe",
+      "title": "Avram Glazer concedes Manchester United protesting fans have the right to be ‘frustrated’",
+      "summary": "Coventry match kick-off was delayed by 95 minutes Co-owner refuses to say whether family will leave club Avram Glazer has said he did not blame Manchester United fans for trying to stop Saturday’s fixture against Coventry, though the co-owner was “disappointed” by the actions of more than 100 supporters. On Saturday morning, a group of disgruntled fans tried to prevent United’s team coach from leaving the club’s Carrington training base and making the 20-minute trip to Old Trafford for the 3pm kick-off. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-06T10:51:43+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/f1/news/12433/13620690/irish-driver-alex-dunne-wins-formula-2-championship-after-rival-nikola-tsolov-crashes-out-of-season-finale-in-abu-dhabi",
+      "title": "Ireland's Dunne wins F2 title as Tsolov crashes out at start",
+      "summary": "Ireland's Alex Dunne was crowned Formula 2 champion after title rival Nikola Tsolov crashed out on the opening lap of the season-ending race in Abu Dhabi.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-12-06T10:30:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/abu-dhabi-gp-lands-10-year-contract-extension-with-f1-until-2040/10880913",
+      "title": "Abu Dhabi GP lands 10-year contract extension with F1 until 2040",
+      "summary": "Formula 1 chiefs and promoters of the Abu Dhabi Grand Prix have agreed a 10-year contract extension that will see the Yas Marina Circuit host the series' season finale until 2040. Abu Dhabi first joined the calendar in 2009 as the series' second race in the Middle East, hosting the season finale every year since 2014 with a twilight race around Yas Island. With its last contract dating back ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-06T10:17:37+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/how-mercedes-abu-dhabi-puzzle-could-affect-its-2027-f1-season/10880906",
+      "title": "How Mercedes' Abu Dhabi puzzle could affect its 2027 F1 season",
+      "summary": "In Abu Dhabi this weekend the only Formula 1 championship battles left are for the minor placings, and the winner of the drivers' and constructors' trophies is well into planning its next campaign. But this makes Mercedes' form all the more intriguing, as it sacrificed performance running for testing earlier in the weekend and both its drivers were beaten to pole by Red Bull's Isack Hadjar ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-06T10:13:45+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13620661/xxxx-paper-talk",
+      "title": "Papers: Foden could leave Man City in January",
+      "summary": "The top stories and transfer rumours from Sunday's newspapers...",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-06T09:35:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq39gwd2l202o",
+      "title": "Who has qualified for 2027 Women's World Cup?",
+      "summary": "BBC Sport breaks down the teams that have made it to the 2027 Women's World Cup in Brazil.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-06T09:32:50+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm15exj9kw8wo",
+      "title": "Celtic not considering Hassan sale - gossip",
+      "summary": "Celtic are not ready to write off summer signing, while Barcelona exit for Rangers-linked teenager seems unlikely.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-06T09:11:39+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/brown-voices-stinging-criticism-of-cadillac-f1-owner-twg-isnt-great-for-the-sport/10880887",
+      "title": "Brown voices stinging criticism of Cadillac F1 owner: \"TWG isn't great for the sport\"",
+      "summary": "TWG Global's rumoured stale of a stake in the Cadillac F1 Team is continuing to ruffle feathers in the paddock. One week after Mercedes team boss Toto Wolff criticised the ownership for being \"all show, no substance\", a stance which he has subsequently nuanced, his McLaren colleague Zak Brown launched a broadside volley against the team's owners at the Abu Dhabi Grand Prix. Brown has been ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-06T08:58:08+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqj9m7zvpk2mo",
+      "title": "Plymouth Parkway - a Middle East takeover without the millions",
+      "summary": "Plymouth Parkway's Kuwaiti owner Muizz Mirza tells BBC Sport why he feels his model for the club will bring success.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-06T08:35:58+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnjvmw2r2o",
+      "title": "Wales feel the pain at someone else's party",
+      "summary": "Two years after making history in Dublin, Wales are back facing the pain of missing out after a Women's World Cup play-off thrashing in Norway.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-06T08:22:02+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/will-verstappen-help-hadjar-to-his-maiden-f1-win-beating-mclaren-is-the-main-target/10880878",
+      "title": "Will Verstappen help Hadjar to his maiden F1 win? 'Beating McLaren is the main target'",
+      "summary": "For the first time since the 2023 Miami Grand Prix, a Red Bull driver other than Max Verstappen is on pole position. Back then, the four-time Formula 1 world champion had to come through from ninth on the grid, but passed Perez for the lead on lap 48 and went on to win. Fighting through the field in Abu Dhabi, however, is no easy task. The last 11 editions of the race at Yas Marina Circuit ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-06T08:19:21+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvg25j4g0jwo",
+      "title": "How Republic of Ireland went from 'getting it wrong' to World Cup",
+      "summary": "Republic of Ireland manager Carla Ward and captain Katie McCabe reflect on leading the Irish to a second successive World Cup after a 3-0 aggregate win against Poland in their play-off.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-06T08:16:02+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/06/rodri-barcelona-manchester-city-champions-league",
+      "title": "Studious Rodri faces City reunion on road to taking final ‘small step’ with Barça",
+      "summary": "He may have won it all but – as Manchester City come to town – Barcelona have gone 12 years without tasting Champions League glory The footballer who started his senior career still a student was seduced by the idea of ending it as a teacher, a legacy left and a little of what was learned along the way given back. How closely the kids are actually listening might be a different matter but they’re happy to have him. When Rodrigo Hernández was studying business at Jaume I university, he says he was the square, sensible one and classmates didn’t even know he played . A decade on, celebrated by everyone even as he values his privacy like few in the game, he still is: it’s part of why he is here. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-06T08:00:51+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/06/lionesses-womens-world-cup-england-ukraine",
+      "title": "Lionesses face fresh cycle challenge of blending old and new in time for World Cup | Suzanne Wrack",
+      "summary": "England will have high expectations in Brazil but Sarina Wiegman needs to continue integration of younger players into the squad to excel The World Cup starts now. There may have been an inconvenient delay to England booking their place at the 2027 World Cup in Brazil, with the European champions forced to play two two-legged playoff rounds after finishing second in their qualifying group, unbeaten and with more points than two group-topping teams that secured automatic progression to next summer’s tournament, but the job was done against Ukraine at Wembley. Three goals contributed to a 7-0 win on aggregate which meant, after the USA failed to achieve a landslide win against Mexico, England will go into the World Cup draw on Friday in a favourable position as the second best team in the Fifa rankings, ensuring they are kept on the other side of the draw from the No 1 side, the holders Spain. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-06T08:00:50+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13619524/inside-the-manchester-united-protests-what-really-happened-at-carrington-training-ground-to-force-the-delay-to-the-coventry-game",
+      "title": "Inside the Man Utd protests: What happened at Carrington?",
+      "summary": "The stated aim of the protesters was to force the postponement of Manchester United's Premier League game against Coventry City . But the real motivation was to make the world take notice of their frustrations. In that sense at least, this protest worked.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-06T08:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv36g4g9r1pxo",
+      "title": "How Kinsky became Tottenham's 'warrior' goalkeeper",
+      "summary": "As he prepares to face Arsenal in the north London derby, Tottenham goalkeeper Antonin Kinsky is looking forward - not back - after putting the lowest moment of his career behind him.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-06T07:45:34+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv2d91jn5y9jo",
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-06T06:57:35+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmx27ewxx1y5o",
+      "title": "Why Euro 2028 draw is so complicated - and what it means for the co-hosts",
+      "summary": "The Euro 2028 qualifying draw takes place on Sunday - and it promises to be one of the most complicated there has ever been.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-06T06:23:39+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/crkgvy7xvxxpo",
+      "title": "Barrow through to FA Cup third round after dramatic penalty shoot-out",
+      "summary": "Innes Cameron scores the decisive penalty as Barrow become the first non-league side into the FA Cup third round after a dramatic win over National League rivals Kidderminster Harriers.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-06T00:41:29+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cjp3v223ggwxo",
+      "title": "Did protest delay help Man Utd 'play angry' against Coventry?",
+      "summary": "Match of the Day's Joe Hart and Jermain Defoe discuss how Manchester United \"played angry\" in their 3-1 win over Coventry City, delayed after a protest at United Carrington training ground.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-05T23:55:17+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cr868ye3vnqjo",
+      "title": "How Villa's young subs turned Palace game around",
+      "summary": "Match of the Day's Jermain Defoe and Joe Hart discuss the contrasting emotions for Crystal Palace and Aston Villa after their thrilling 3-3 draw at Villa Park",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-05T23:55:12+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmvg21042n2qo",
+      "title": "'Main man' Calvert-Lewin finding his 'sweet spot'",
+      "summary": "Match of the Day's Jermain Defoe discusses the resurgence of Dominic Calvert-Lewin after the Leeds United striker scored twice in his side's 2-1 win over Ipswich Town.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-05T23:54:53+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c63rgz3wpz4ro",
+      "title": "The lowest-quality title race in years? Man City and Co stumble again",
+      "summary": "Brentford 1-1 Man City: Premier League title chasing pack continue to falter",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-05T23:50:16+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
     {
       "url": "https://www.formula1.com/en/latest/article/our-final-abu-dhabi-grand-prix-betting-predictions-before-lights-out.7rpaFBHwsBpkHZgMjaMmHQ",
       "title": "Our final Abu Dhabi Grand Prix betting predictions",
@@ -1207,6 +1707,16 @@
       "published": "2026-12-05T11:07:00+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-05T15:09:43.156392+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13620190/when-is-the-euro-2028-qualification-draw-all-you-need-to-know-ahead-of-the-qualifying-campaign",
+      "title": "All you need to know about the Euro 2028 qualifying draw in Belfast",
+      "summary": "The draw for the 2028 European Championship qualifying campaign takes place at the International Convention Centre in Belfast, on December 6.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-05T11:05:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
     },
     {
       "url": "https://www.bbc.co.uk/sport/football/articles/c6742wkpj459o",
@@ -2977,6 +3487,26 @@
       "published": "2026-12-03T11:58:40+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-04T07:29:37.451014+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/tottenham-hotspur-vs-arsenal/live/559583",
+      "title": "Spurs vs Arsenal team news LIVE!",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-03T11:38:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/everton-vs-fulham/live/559578",
+      "title": "Fulham's Larsson cancels out Barry's opener for Everton LIVE!",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-03T11:21:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-06T15:09:46.189151+00:00"
     },
     {
       "url": "https://www.bbc.co.uk/sport/football/articles/c3lyl52j0vg4o",
