@@ -1,23 +1,753 @@
 {
-  "generated_at": "2026-12-06T23:52:49.377639+00:00",
+  "generated_at": "2026-12-07T18:20:47.803681+00:00",
   "stats": {
-    "total": 3002,
+    "total": 3079,
     "categories": {
-      "football": 1930,
-      "formula1": 611,
-      "ufc": 461
+      "football": 1982,
+      "formula1": 630,
+      "ufc": 467
     },
     "priorities": {
-      "HIGH": 1022,
-      "LOW": 1642,
-      "MEDIUM": 338
+      "HIGH": 1055,
+      "LOW": 1678,
+      "MEDIUM": 346
     },
     "sources": 8,
-    "last_scan": "2026-12-06T23:52:47.849347+00:00",
-    "last_scan_new": 67,
+    "last_scan": "2026-12-07T18:20:46.594561+00:00",
+    "last_scan_new": 77,
     "last_scan_errors": 0
   },
   "articles": [
+    {
+      "url": "https://www.formula1.com/en/latest/article/gasly-keen-to-make-big-jump-forward-with-alpine-after-special-200th-race.1k10Sp5EeGSwXmxTW4D4Fy",
+      "title": "Gasly keen to make ‘big jump forward’ with Alpine",
+      "summary": "Pierre Gasly finished 2026 how he started, by coming home in the points for Alpine. The Frenchman was celebrating his 200th Grand Prix start in Abu Dhabi and marked what he called a “special” weekend with a P9 finish.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/4-winners-and-5-losers-from-abu-dhabi-2026.3hgjJ5oyrTmvvMz4qJqZRK",
+      "title": "4 Winners and 5 Losers from Abu Dhabi",
+      "summary": "Mike Seymour selects his winners and losers from the final race of the season, the Abu Dhabi Grand Prix at the Yas Marina Circuit.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/too-many-issues-at-the-end-bortoleto-and-hulkenberg-review-first-season-with-audi.2tlgWuse3iiBxNGM0y2gw8",
+      "title": "'Too many issues at the end' – Audi drivers review season",
+      "summary": "Gabriel Bortoleto believes that there were \"too many issues at the end\" of Audi's first season in Formula 1, as the German manufacturer missed out on P7 in the Constructors' Championship.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/just-a-shame-lindblad-assesses-sad-ending-to-rookie-season-after-abu-dhabi-dnf.67XVMEP1VhxtLKsn3Vmwcq",
+      "title": "Lindblad assesses ‘sad ending’ to rookie season in Abu Dhabi",
+      "summary": "Arvid Lindblad suffered his fourth retirement in five races after colliding with Alpine’s Pierre Gasly during the Abu Dhabi Grand Prix.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/no-better-way-to-finish-the-season-komatsu-praises-haas-for-beating-audi-to-teams-p7-in-abu-dhabi.7AGZnvRKqCd4jC5P3gAYX1",
+      "title": "Komatsu praises Haas for beating Audi to teams’ P7",
+      "summary": "Ollie Bearman finished P10 at the Abu Dhabi Grand Prix, ensuring that Haas secured P7 in the Teams' Championship over Audi.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/analysis-why-krack-has-chosen-to-step-away-after-five-years-at-aston-martin.6Jt6u9YjNxelAIpxi0aUIp",
+      "title": "Why Krack has stepped away after five years at Aston Martin",
+      "summary": "Lawrence Barretto examines Mike Krack's departure from his role as Chief Trackside Officer at Aston Martin.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/krack-confirms-departure-from-aston-martin-ahead-of-2027.5rqSfD73TUARjk6nlUFepT",
+      "title": "Krack confirms departure from Aston Martin ahead of 2027",
+      "summary": "Mike Krack has left his role as Chief Trackside Officer at Aston Martin, having previously acted as Team Principal.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/one-that-got-away-mercedes-reflect-on-missing-out-on-victory-in-abu-dhabi-grand-prix.MFcIS1ua9SmysbrD63h5W",
+      "title": "'One that got away' – Mercedes reflect on Abu Dhabi GP",
+      "summary": "Mercedes have reflected on missing out on victory in the Abu Dhabi Grand Prix, with Kimi Antonelli only able to finish third at the season finale.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/you-need-to-have-a-review-on-the-season-vasseur-reflects-on-ferraris-2026-campaign-after-abu-dhabi-gp.4pnaYOwaTvSkXBFbBzG2vn",
+      "title": "Vasseur reflects on Ferrari's 2026 campaign after Abu Dhabi",
+      "summary": "Ferrari boss Fred Vasseur claims that \"it would be a huge mistake as a team to be focused on what's happened in Abu Dhabi\", after a difficult end to the 2026 season with drivers Lewis Hamilton and Charles Leclerc.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/did-mclaren-throw-away-a-shot-at-victory-in-abu-dhabi.6ib7FaqaHJUvQpmab96U0C",
+      "title": "Did McLaren throw away a shot at victory in Abu Dhabi?",
+      "summary": "Michael Lamonato dissects how McLaren went from a confident 1-2 lead to an agonising loss at the Abu Dhabi Grand Prix.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/live-blog/11095/13621105/fa-cup-third-round-draw-live-fixtures-dates-and-ball-numbers-as-premier-league-and-championship-teams-enter-competition",
+      "title": "FA Cup third-round draw LIVE!",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-07T18:12:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/07/vitinha-paris-saint-germain-interview-champions-league-aston-villa",
+      "title": "Vitinha: ‘At PSG you play in relation to what your teammates do. You can’t just do what you want’",
+      "summary": "In an exclusive interview, the Portuguese midfielder says having ‘intelligent players’ is key to Luis Enrique’s tactics “I’m not a No 6 in most teams,” Vitinha says. Then again Paris Saint‑Germain are not like most teams and the Portuguese midfielder is a big reason why. “In other teams, I would struggle to play as a classic No 6. I have my stronger characteristics and they are more attacking than defensive.” The system accentuates the former. “I am trying to improve [defending] as much as possible. That way I’m a more complete player, a better No 6, but that will always be a part of my game where I will be less strong than others.” Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-07T18:00:36+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/524845/on-to-the-next-one-matches-to-make-after-ufc-saudi-arabia",
+      "title": "On To the Next One: Matches to make after UFC Saudi Arabia",
+      "summary": "Roman Kopylov picked up the biggest win of his career on just three days’ notice, and handed former champion Israel Adesanya his fifth straight loss in the main event of UFC Saudi Arabia. With his 3-0 2026 under his belt, yet having fought a lot of the ranked middleweights in the UFC already, what’s next […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-07T18:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/live/2026/dec/07/fa-cup-third-round-draw-live",
+      "title": "FA Cup third-round draw – live",
+      "summary": "Draw is at 6.40pm GMT before Guiseley v Notts County Email Michael | Stevenage manager apologises after loss There are just two non-league teams in the hat . Barrow are confirmed in the third round after beating Kidderminster Harriers on penalties, while as mentioned, seventh-tier Guiseley host League One Notts County tonight after the draw. If you’re catching up , here’s our round-up of the rest of the second-round action over the weekend. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-07T17:56:01+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6792jjx47w4o",
+      "title": "Sheff Utd win appeal against Tanganga red card",
+      "summary": "Sheffield United successfully appeal against the red card shown to defender Japhet Tanganga in Friday's draw with West Ham.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-07T17:31:57+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o",
+      "title": "Former South Africa footballer found murdered in Johannesburg",
+      "summary": "Mngomeni's wife raised the alarm on his disappearance after she was unable to reach him.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-07T17:16:57+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/07/liverpool-premier-league-amazon-stake-jeff-bezos-amit-bhatia",
+      "title": "Consortium including Amazon founder Jeff Bezos approved to buy 38% stake in Liverpool",
+      "summary": "Deal gives new investors an option for full takeover Amit Bhatia: ‘We look forward to supporting FSG’ A consortium that includes the Amazon founder Jeff Bezos has been given the green light to purchase a minority stake in Liverpool, paving the way for a full takeover in 12 months’ time. The Independent Football Regulator and the Premier League confirmed the investment, which was first announced in August, had been ratified, and the move will see 1892 Holdings take a 38% share in the club. Fenway Sports Group (FSG) remains the majority shareholder, but many see this moment as the beginning of its exit strategy. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-07T17:13:32+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/07/amar-dedic-newcastle-football-daily-newsetter",
+      "title": "Football Daily | Amar Dedic loses his man, his head and place on the pitch in barmy 20 minutes",
+      "summary": "Sign up now! Sign up now! Sign up now? Sign up now! Newcastle United have a long association with eccentric characters – Laurent Robert waving goodbye to fans at St James’ Park in nothing more than a pair of briefs , Temuri Ketsbaia ( one incident springs to mind) – and the club’s two biggest mavericks of all both had a penchant for the projectile, with Gazza shooting his childhood friend, Jimmy ‘Five Bellies’ Gardner, with an air rifle during his time at Newcastle, while Tino Asprilla’s move to the north-east was nearly scuppered by a 1995 firearms conviction. When Tino finally did make it to Newcastle in 1996, he rented a house in nearby Ponteland but “couldn’t get his deposit back because there were some bullet holes in the walls”, according to teammate Robbie Elliott . Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-07T17:07:52+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60qj9pdzlqeo",
+      "title": "Norwich boss Clement to take medical leave from club",
+      "summary": "Norwich City boss Philippe Clement will take a \"period of medical leave\" from his role as head coach, the Championship club have announced.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-07T16:34:55+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/07/manchester-united-have-no-plans-to-alter-pre-match-travel-plans-after-fans-blockade",
+      "title": "Manchester United not planning to alter pre-match travel plans after fans’ blockade",
+      "summary": "Mauricio Pochettino: ‘We are going to follow our plan’ Leny Yoro sustained muscle injury against Coventry Manchester United will not alter travel plans despite their win against Coventry on Saturday being delayed by 95 minutes because of a fans’ protest. United play RB ­Leipzig at Old Trafford in the Champions League on Tuesday and Mauricio Pochettino, their head coach, said preparations will be as normal. RetroReds1878, a United fans collective involved in organising the blockade on Saturday, has stated there will be further protests. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-07T16:10:45+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm93ren7vdx4o",
+      "title": "Wales memories led Coleman to shock Lithuania role",
+      "summary": "New Lithuania boss Chris Coleman says fond memories of his Wales tenure spurred his return to international management.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-07T16:02:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/07/manchester-united-manchester-city-jonathan-wilson",
+      "title": "Two Manchester clubs and a weekend that laid bare the despoiling of soccer",
+      "summary": "In an extraordinary couple of days, we saw the full verdict against Manchester City released, and United fans blocking their own team’s bus Sign up for our free newsletter here If you grew up in the UK in the 1980s, two clips from the 1970s kept being shown on television: the Sex Pistols dropping multiple F-bombs during a live interview and Kevin Keegan falling off his bike on Superstars. It was only last Tuesday, on the 50th anniversary, that I realized those two iconic events were screened on the same night, on shows on the same channel that started 15 minutes apart. How could those two events possibly have happened in such proximity to each other? How did habitual TV watchers who’d missed that hour or so feel picking up their newspapers the next day to learn they’d missed two events that would still be discussed half a century later? This weekend, you suspect, may come to occupy a similar place in football history. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-07T16:00:34+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/07/lazio-gennaro-gattuso-atalanta-roma-seria-a",
+      "title": "Lazio prove again they are unmissable in rehearsal for pivotal Rome derby",
+      "summary": "Striking supporters returned to Stadio Olimpico to see the Serie A leaders play out an exciting draw with Sarri’s Atalanta There was half an hour till kick-off, but Lazio had already won. With a third of the season gone, they were top of Serie A: a scenario even their most optimistic fans could not have dared to predict in the summer. Now they had a chance to widen the gap at home against Atalanta. The two teams closest to them in the standings – their neighbours Roma, and the defending champions Inter – had both dropped points over the weekend. But those weren’t the reasons that Gennaro Gattuso, the manager, confessed to butterflies in his stomach, or why Gustav Isaksen told Dazn that “our changing room is on fire”. Lazio had not begun this season with any aspirations to compete for a league title. A goal they did set themselves, after opening their campaign with a Coppa Italia defeat at home against the second-tier side Mantova, was simply to win back the support of their own fans. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-07T16:00:01+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/524966/gordon-ryan-explains-how-sean-strickland-ian-machado-garry-are-frustrating-grapplers",
+      "title": "Gordon Ryan explains how Sean Strickland, Ian Machado Garry are frustrating grapplers",
+      "summary": "Sean Strickland and Ian Machado Garry both showed they can deal with some of MMA’s best grapplers and Gordon Ryan knows how. Ryan, one of the most dominant athletes in competitive grappling history, recently appeared on Georges St-Pierre’s podcast and in discussing the evolution of combat sports, explained how Strickland was able to defeat Khamzat […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-07T16:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o",
+      "title": "Pochettino criticises Premier League over Yoro injury",
+      "summary": "Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-07T15:56:57+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/07/coroner-apologises-family-maddy-cusack-sheffield-united-delay-inquest",
+      "title": "Coroner apologises to family of Maddy Cusack after further delay to inquest",
+      "summary": "Sheffield United player died in September 2023 Inquest to conclude in mid-February 2027 at earliest A coroner has apologised to the family of Maddy Cusack for a further delay to the inquest into the ­Sheffield United player’s death. The former England youth midfielder died on 20 September 2023 but, after yet another ­adjournment, the inquest will not conclude until the middle of February 2027 at the ­earliest. The case was ­scheduled to resume for five days from 7 to 11 December but news of a further delay emerged earlier this month. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-07T15:46:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/f1/news/12433/13621226/lando-norris-george-russell-incident-and-max-verstappens-emotional-win-assessed-in-martin-brundles-abu-dhabi-gp-verdict",
+      "title": "Brundle's verdict on Norris vs Russell and 'virtuoso' Verstappen",
+      "summary": "The Abu Dhabi Grand Prix was an excellent way to polish off the 2026 season. Once again, an excellent job was done all round in making the event happen at all given recent troubles in that region, and frankly the whole event was vibrant.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-12-07T15:40:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwp9dvmny2v2o",
+      "title": "Tiverton Town seek funding as fears for future grow",
+      "summary": "Two-time FA Vase winners Tiverton Town could go out of business unless they can raise £40,000 to keep going until the end of the season.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-07T15:15:18+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/07/usmnt-roster-jamaica-friendly-steve-cherundolo",
+      "title": "Cavan Sullivan and Julian Hall highlight MLS-heavy USMNT roster for Jamaica friendly",
+      "summary": "Steve Cherundolo to take charge as interim coach Match falls outside of Fifa window Only MLS and Liga MX players eligible for selection US men’s national team interim head coach Steve Cherundolo announced his 26-man roster for his side’s upcoming friendly against Jamaica in Miami next weekend, a group drawn almost entirely from Major League Soccer as Cherundolo casts an eye towards the 2028 Olympics. Included in the group are the cohort of players that so impressed during Mauricio Pochettino’s final windows in charge: 17-year-old Cavan Sullivan, 18-year-old Julian Hall, 17-year-old Adri Mehmeti, 19-year-old Justin Ellis and 19-year-old Neil Pierre among them. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-07T15:12:29+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c39w9qx4ydpzo",
+      "title": "Maresca 'did not speak' about charges when joining Man City",
+      "summary": "Manchester City manager Enzo Maresca says he \"did not speak\" to the club about its financial charges when he replaced Pep Guardiola and \"fully trusts\" those in charge.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-07T15:07:05+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13621218/man-city-charges-enzo-maresca-denies-knowledge-of-draft-guilty-verdict-in-july-after-premier-league-publish-written-reasons",
+      "title": "Maresca denies knowledge of Man City's draft guilty verdict in July",
+      "summary": "Enzo Maresca says he was not aware of the independent commission's draft guilty verdict sent to Manchester City on July 20 - weeks after he was named as the club's new manager.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-07T15:05:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/audi-to-build-new-engine-for-f1-2028-amid-plan-to-become-title-contender-in-2030/10881312",
+      "title": "Audi to build new engine for F1 2028 amid plan to become title contender in 2030",
+      "summary": "Mattia Binotto has revealed that Audi is working on building a new engine for the 2028 Formula 1 season as it aims to be a championship contender by 2030. The German marque made its F1 debut this year and finished in eighth place in the world constructors' standings with 29 points, with its factory power unit a clear weakness compared to its rivals. It was deemed over 4% down on benchmark ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-07T15:00:47+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/524921/age-beats-all-sean-omalley-reacts-to-israel-adesanyas-loss-to-roman-kopylov-at-ufc-saudi-arabia",
+      "title": "‘Age beats all’: Sean O’Malley reacts to Israel Adesanya’s loss to Roman Kopylov at UFC Saudi Arabia",
+      "summary": "Father Time remains undefeated. On Saturday, Israel Adesanya suffered his fifth consecutive loss, dropping a decision to Roman Kopylov in the main event of UFC Saudi Arabia. A legend of the sport, Adesanya stacking another loss onto his current skid left many fans sad about his decline, including former UFC bantamweight champion Sean O’Malley. On […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-07T15:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/uk-news/2026/dec/07/england-goalkeeper-jordan-pickford-fined-for-careless-driving",
+      "title": "England goalkeeper Jordan Pickford fined £87,000 for careless driving",
+      "summary": "Everton player also receives five penalty points for failing to give way in his Lamborghini supercar The England goalkeeper Jordan Pickford has been fined £87,000 for driving his Lamborghini supercar without due care and attention. The 32-year-old footballer, who plays for Everton, also received five penalty points on his licence for failing to give way to two other cars, causing them to brake hard, in Knutsford on 14 April this year. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-07T14:39:50+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/07/real-betis-atletico-madrid-6-5-la-liga",
+      "title": "Betis’ mind-bending win over Atlético was the game of any and every season",
+      "summary": "11 goals, 10 scorers, three comebacks and a 99th-minute winner, this was the most absurd end to the most absurd evening anyone ever experienced For a moment José David Martínez was the most unpopular man in all of Spain, but it turned out he was in on it too. Born in Águilas on the Murcian sea, aged 33 and a referee by trade, at 10.54pm on Sunday night he stood at the edge of the pitch at the Metropolitano where 67,006 people came but many more will one day say they had and raised the board, telling the world the time of their lives was nearly up. There was a nine on it, which was a lot but nowhere near enough. Nine? They could have carried on for 90, would have carried on for ever. Not the men out there – it was a wonder they could still walk – but everyone else, please . Instead, this proved perfect, the fourth official extending them exactly the time needed for the most absurd end to the most absurd evening anyone ever experienced, part of the plan. Only you couldn’t plan this, couldn’t make it up and if you tried no one would believe you, which is why football out-films film. The Odyssey was on Movistar on Sunday night; switch over for twice the epic, and there too was Troy. Th",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-07T14:32:15+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6y801rvn7l1o",
+      "title": "England to host Nations League finals if Three Lions beat Norway",
+      "summary": "England will host next summer's Nations League finals - but only if the Three Lions beat Norway in their quarter-final in March.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-07T14:26:13+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/07/football-regulator-to-assess-certain-named-individuals-at-manchester-city",
+      "title": "Football regulator to assess ‘certain named individuals’ at Manchester City",
+      "summary": "IFR has powers to instruct custodians to sell or leave roles Al-Mubarak and Soriano criticised in panel’s full decision Manchester City’s embattled executives are to face fresh scrutiny, and potentially be forced to give up their roles, after the independent football regulator began a formal process to assess the suitability of “certain named individuals” to lead the club. The news comes after the 958‑page “full decision” of an independent panel, published on Sunday afternoon, revealed swathes of new information about the behaviour that led to City being found guilty of all but one of more than 100 Premier League charges. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-07T14:17:58+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13621219/man-utd-boss-mauricio-pochettino-believes-premier-league-handling-of-coventry-delay-to-blame-for-leny-yoro-muscular-injury",
+      "title": "Pochettino 'disappointed with Premier League' over Yoro injury",
+      "summary": "Manchester United boss Mauricio Pochettino has criticised the Premier League for its handling of Saturday's delayed kick-off against Coventry, questioning why his players were not given additional time to prepare after protests disrupted the team's journey to Old Trafford.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-07T14:15:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/video/2026/dec/07/manchester-mayhem-north-london-stalemate-and-black-cats-get-lucky-again-football-weekly-video",
+      "title": "Manchester mayhem, north London stalemate and Black Cats get lucky again | Football Weekly – video",
+      "summary": "Max Rushden is joined by Jacob Steinberg, Lars Sivertsen and Sam Dalling as Manchester United are held hostage in their training ground before their win over Coventry and the Premier League drops its 958-page report on Manchester City Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-07T14:03:07+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/524847/ufc-335-roundtable-is-anyone-still-interested-in-the-bmf-title",
+      "title": "UFC 335 Roundtable: Is anyone still interested in the BMF title?",
+      "summary": "The final UFC event of 2026 takes place this Saturday, with UFC 335 going down in Las Vegas, headlined by a BMF title fight between Charles Oliveira and Diego Lopes. But does anyone care? Not about the fight — which, at least on paper, looks like a barnburner —but about the BMF title. Since its […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-07T14:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6pv9x1yzwlzo",
+      "title": "Who are the Man City officials in 'sham' funding 'circle of trust'?",
+      "summary": "BBC Sport looks at the nine Manchester City officials who the independent commission found played a central role in the club's financial breaches.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-07T13:57:30+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/07/le-mans-ligue-1-patrick-videira-club-france-back-to-back-promotions",
+      "title": "Le Mans were in the third tier two years ago. Now they are challenging Ligue 1’s elite",
+      "summary": "Patrick Videira delivered back-to-back promotions and now has his team competing with the best sides in France By Get French Football News Discussions around Le Mans tend to gravitate towards the club’s more gimmicky elements: the involvement of big-name investors such as Thibaut Courtois, Novak Djokovic, Felipe Massa and Kevin Magnussen, and the location of their stadium within the iconic 24-hour race circuit. But there is a lot more to the club. In 2011, just a year after they had been relegated from the top flight, Le Mans opened a brand-new 25,000-seater stadium. The ground was designed to host Ligue 1 matches but, after Le Mans had gone bankrupt, it was soon the home of a sixth-tier side. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-07T13:42:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/07/arteta-insists-arsenal-are-better-than-last-season-but-the-stats-say-different",
+      "title": "Arteta insists Arsenal are better than last season – but the stats say different",
+      "summary": "The manager is muddying the waters with his team’s numbers down in all of the main attacking metrics It is a curious feeling to listen to Mikel Arteta’s analysis of Arsenal games at the moment; something to make you question what your eyes have seen. It was certainly the case after Sunday’s 1-1 draw at Tottenham when Gabriel Magalhães’s 74th-minute headed equaliser from a Declan Rice free-kick was viewed in most quarters as a rescue act. Arteta’s opinion is that Arsenal are playing better this season than they did last time out when they won the Premier League title. He is convinced of that and he seems to want to convince everybody else of this truth. After the north London derby, he said his team were “generating more than last year, that’s for sure … there’s no question on that.” Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-07T13:29:45+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/07/how-the-guardian-ranked-the-100-best-female-footballers-in-the-world-2026",
+      "title": "How the Guardian ranked the 100 best female footballers in the world 2026",
+      "summary": "This year’s voting panel includes the Chelsea head coach, Sonia Bompastor, as well as former players such as Ellen White and Aïssatou Tounkara among many others It is time for our ninth edition of the best female footballers in the world and our biggest ever panel of judges have been tasked with deciding this year’s top 100. After 12 months of unrelenting action which saw Barcelona regain supremacy in Europe, Manchester City win their first WSL title in 10 years, Japan regain the Asia Cup and Cameroon secure a shock Africa Cup of Nations triumph, it’s been another year of standout performances across the globe. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-07T13:00:24+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/523976/morning-report-demetrious-johnson-admits-it-was-hard-to-watch-israel-adesanya-lose-but-will-support-him-if-he-keeps-fighting",
+      "title": "Morning Report: Demetrious Johnson admits it was ‘hard to watch’ Israel Adesanya lose, but will support him if he keeps fighting",
+      "summary": "Israel Adesanya doesn’t need to hang up his gloves if he doesn’t want to, says Demetrious Johnson. On Saturday, Adesanya suffered another disappointing defeat, losing a unanimous decision to Roman Kopylov in the main event of UFC Saudi Arabia. It’s Adesanya’s fifth consecutive loss, and though he made it to the judges’ scorecards, “The Last […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-07T13:00:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13621190/liverpool-key-questions-answered-as-jeff-bezos-consortium-wins-ifr-approval-to-buy-reds-stake",
+      "title": "Liverpool's Bezos deal: All the key questions answered",
+      "summary": "A consortium including the world's third richest person, Amazon founder Jeff Bezos, has been approved by regulators to buy close to 40 per cent of Liverpool from owners Fenway Sports Group [FSG] - Sky Sports News chief correspondent Kaveh Solhekol dissects the latest development.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-07T12:51:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/f1/news/12433/13621182/max-verstappen-explains-absence-from-post-season-abu-dhabi-test-and-why-he-is-not-going-to-miss-f1-2026-red-bull-car",
+      "title": "'Not touching this car again!' - Verstappen skipping post-season test",
+      "summary": "Max Verstappen says he is missing the post-season Abu Dhabi test as he is \"not touching this car ever again\" - and joked \"maybe only to clean it\".",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-12-07T12:35:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv2d98z6lr5zo",
+      "title": "Scotland start and finish qualifying against Malta",
+      "summary": "Scotland will start and finish their Euro 2028 qualifying campaign against Malta, with the other Group J minnows, Latvia, being the first of the four opponents to visit Hampden Park on Monday, 29 March.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-07T12:32:16+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/ckq5v9q8ldwvo",
+      "title": "Pickford fined £86k for careless driving in Lamborghini",
+      "summary": "The Everton and England goalkeeper admitted driving his supercar without due care and attention.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-07T12:04:07+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/07/nothing-to-shout-about-schalke-record-home-drought-revierderby-dortmund",
+      "title": "Nothing to shout about: Schalke’s record home drought runs into Revierderby",
+      "summary": "Dortmund’s Serhou Guirassy did what Schalke have not managed this season – score a goal at the Veltins Arena It nearly ended as it had been left last time. In the 1,367 long days since the last Revierderby in March 2023, suffering Schalke fans could at least partially console themselves with the knowledge that Kenan Karaman’s header that day, which prevented Borussia Dortmund leaving Gelsenkirchen with a win, contributed to their rivals’ agonising failure to get their title challenge over the line on the final day of that season. And here we were again – or nearly. This time Gregor Kobel plunged to his left to make an 89th-minute save from another Karaman header, which allowed the visitors to ultimately sneak out with a win they should have steamrollered to on the back of their first-half performance. Perhaps Dortmund’s fragility as they clung on in the final stages was a reflection of a chastening week, with a first Bundesliga defeat of the season against Bayer Leverkusen followed by their normally rock-solid defence shipping five in the DFB Pokal exit at Eintracht Frankfurt in midweek. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-07T11:51:29+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjr4g166910yo",
+      "title": "Bellamy determined to lead co-hosts Wales to Euros",
+      "summary": "Craig Bellamy says leading Wales at a major finals remains a \"driving force\" for him in his remaining time as national team head coach.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-07T11:49:36+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/f1/news/12433/13621156/mclaren-weighing-up-right-of-review-challenge-after-lando-norris-abu-dhabi-gp-penalty-cost-third-in-constructors-championship",
+      "title": "McLaren weighing up possible penalty challenge",
+      "summary": "McLaren have said they are considering the possibility of launching a right of review challenge against the decision to award Lando Norris a post-race penalty in the Abu Dhabi Grand Prix which cost them third place to Red Bull in F1's Constructors' Championship.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-12-07T11:37:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cr62pjd87gz6o",
+      "title": "Mourinho criticises VAR officials after Real red card",
+      "summary": "Real Madrid manager Jose Mourinho questions the consistency of VAR officials after they stepped in to send off Aurelien Tchouameni in his side's 1-1 draw with Atheltic Bilbao.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-07T11:31:46+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/krack-leaves-aston-martin-ahead-of-expected-f1-leadership-reshuffle/10881245",
+      "title": "Krack leaves Aston Martin ahead of expected F1 leadership reshuffle",
+      "summary": "It had been on the cards for some time, but has now been officially confirmed following the final race of the 2026 Formula 1 season: Mike Krack is leaving Aston Martin. The Luxembourger was brought in as team principal at the start of 2022, succeeding Otmar Szafnauer. In that capacity, he oversaw the progress of Lawrence Stroll’s team in 2023 – including eight podium finishes for Fernando ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-07T11:31:18+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmx2rg9dgw6wo",
+      "title": "The England World Cup winner helping Cameroon's 'hidden' conflict zone",
+      "summary": "Danny Namaso won the Under-17 World Cup with England but is now playing for Cameroon and using his profile to boost youth football in a part of the country beset by conflict.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-07T11:16:18+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmy0e1yrx3n5o",
+      "title": "Bezos consortium wins approval to buy Liverpool stake",
+      "summary": "A consortium including Amazon founder Jeff Bezos and Facebook co-founder Eduardo Saverin wins approval from regulators to buy a stake in Liverpool.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-07T11:09:03+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13621118/man-utd-protests-paul-merson-says-he-cannot-believe-frank-lampard-and-coventry-played-at-old-trafford-after-delays",
+      "title": "Merson: I can't believe Coventry played the game at Man Utd",
+      "summary": "In his latest Sky Sports column, Paul Merson dissects the dramatic Saturday at Manchester United, who beat Coventry after their fans tried to stop them turning up to Old Trafford.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-07T10:37:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/07/harry-kane-favourite-to-win-bbc-sports-personality-of-the-year-as-shortlist-revealed",
+      "title": "Harry Kane favourite to win BBC Sports Personality of the Year as shortlist revealed",
+      "summary": "Athletes Amy Hunt and Josh Kerr are Kane’s main rivals Littler, McIlroy and Matt Weston complete six contenders Harry Kane’s bid to become only the sixth male footballer to win Sports Personality of the Year will face a double challenge from track and field, after Amy Hunt and Josh Kerr were both named on the six-strong shortlist by the BBC. Kane, who led England to third place in the World Cup and won the Ballon d’Or in October, is the overwhelming favourite to join Bobby Moore, Paul Gascoigne, Michael Owen, David Beckham and Ryan Giggs on the roll call of winners. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-07T10:08:54+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cke8reg63q6qo",
+      "title": "The young Lionesses with a point to prove before Brazil 2027",
+      "summary": "BBC Sport takes a look at the young Lionesses who need to impress England boss Sarina Wiegman before the 2027 Women's World Cup kicks off in June.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-07T09:56:51+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/red-bull-and-mclaren-have-a-plan-for-gianpiero-lambiase-switch/10881197",
+      "title": "Red Bull and McLaren \"have a plan\" for Lambiase switch",
+      "summary": "McLaren CEO Zak Brown says he and Red Bull have agreed a provisional plan for the transfer of Max Verstappen's now-former race engineer Gianpiero Liambiase, who will join McLaren as chief racing officer. In April, McLaren first announced the move for Lambiase at the end of his current Red Bull contract. The British engineer, who was also Red Bull's head of racing, is free to move to McLaren in ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-07T09:26:12+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck9d79l63e0yo",
+      "title": "The no pros - the EFL managers bucking the trend",
+      "summary": "BBC Sport highlights some of the head coaches in the EFL who are having success despite not having had professional playing careers.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-07T09:13:26+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/07/womens-world-cup-2027-power-rankings-spain-england-united-states-australia-brazil",
+      "title": "Women’s World Cup 2027 power rankings: Spain lead the way, USA wobble",
+      "summary": "How the 29 qualified countries are shaping up before Friday’s draw in Rio de Janeiro An emphatic 4-0 home win over England in June ensured automatic qualification for the world champions at their opponents’ expense. The top-ranked team only lost once in 2026, 1-0 in the away game against the Lionesses, and they head to Brazil as the favourites. Scarily, according to their manager, Sonia Bermúdez, the talent-laden team still have “a huge amount of room for improvement”. Like Germany, they have taken full advantage of the opportunity to play friendlies against different styles of opposition from different continents in the past two camps. Suzanne Wrack Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-07T09:00:31+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmp3e8yvx2glo",
+      "title": "Denmark eye revenge over Scotland in Euro 2028 qualifying - Riemer",
+      "summary": "Denmark manager Brian Riemer says they will be out for revenge over Scotland, who they will face in Euro 2028 qualifying.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-07T08:26:52+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/videos/cr93071yw87jo",
+      "title": "Championship leaders Partick held - Scottish league highlights",
+      "summary": "Watch the goals as Partick Thistle and Dunfermline Athletic share the points at the top of the Scottish Championship, Ross County stretch their League 1 lead, while Stranraer and Clyde both win at the top of League 2.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-07T08:02:26+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sounds/play/p0prttyp",
+      "title": "Listen: What must Hibs do to halt Rangers' momentum?",
+      "summary": "A tactical look at Rangers, Hibs, Dundee Utd and the changing ideas of Scottish football.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-07T08:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq62pl79r08do",
+      "title": "'Barron future at Middlebrough in further doubt' - gossip",
+      "summary": "Connor Barron's future on loan to Middlesbrough from Rangers is cast in further doubt as Celtic place £25m price on Camilo Duran's head.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-07T07:41:34+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr930jd78dzeo",
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-07T06:55:24+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13572849/formula-one-story-of-the-2026-season",
+      "title": "The F1 season is over! Rewatch the defining moments of the 2026 season",
+      "summary": "With the Formula One season having come to an end, we look back at how Mercedes driver Kimi Antonelli dominated to become the youngest ever world champion.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-12-07T06:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw1mdk953ln9o",
+      "title": "Is this the end for Wales' 'golden generation'?",
+      "summary": "After the heavy defeat in the World Cup play-off final, are Wales at a changing of the guard moment with their golden generation of players?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-07T05:28:22+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/c67021pn72w8o",
+      "title": "Barnet avoid upset with extra-time victory over Plymouth Parkway",
+      "summary": "Charlie Lakin scored a 112th-minute winner for Barnet as the League Two leaders beat seventh-tier Plymouth Parkway 1-0 in the second round of the FA Cup.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-07T00:12:23+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/crvg20e9pjnzo",
+      "title": "Are we finally seeing the best of De Zerbi's Spurs?",
+      "summary": "Match of the Day's Danny Murphy speaks on how impressive Tottenham Hotspur played against Arsenal.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-07T00:03:40+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/c539g3vmpxzzo",
+      "title": "Were Sunderland 'lucky' with penalty decisions?",
+      "summary": "Danny Murphy analyses penalty major incidents during Sunderland's win over Newcastle United following protests from manager Matthias Jaissle.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-07T00:03:34+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/524462/michael-chiesa-vs-gilbert-burns-announced-for-ufc-bjj-15",
+      "title": "Michael Chiesa vs. Gilbert Burns announced for UFC BJJ 15",
+      "summary": "Michael Chiesa and Gilbert Burns competed in the same weight class for years in the UFC, calling each other out in multiple occasions, but retired without ever meeting under the bright lights. That changes Jan. 21, when “Maverick” and “Durinho” finally clash under UFC BJJ rules, with the bowl being the stage rather than the […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-07T00:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
     {
       "url": "https://www.formula1.com/en/latest/article/a-win-is-a-win-mekies-evaluates-verstappens-abu-dhabi-triumph-as-red-bull-seize-p3-in-teams-standings.5U2Y6EEm5xP1U5PdqAVNPK",
       "title": "Mekies evaluates Abu Dhabi win as Red Bull seize teams’ P3",
@@ -117,6 +847,16 @@
       "published": null,
       "priority": "HIGH",
       "first_seen": "2026-12-06T23:52:47.849347+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqx2edx53p8mo",
+      "title": "Can anyone catch Arsenal in Premier League title race?",
+      "summary": "Danny Murphy and Toby Alderweireld discuss whether the Premier League title is \"Arsenal's to lose\" this season, with other teams unable to take advantage of their slip in form.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-06T23:45:07+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
     },
     {
       "url": "https://www.theguardian.com/football/2026/dec/06/european-football-real-madrid-borussia-dortmund-lazio-juventus",
@@ -29949,6 +30689,16 @@
       "first_seen": "2026-11-09T17:27:27.016427+00:00"
     },
     {
+      "url": "https://www.bbc.co.uk/iplayer/episode/m002nnqt",
+      "title": "The magic behind your favourite Christmas music videos",
+      "summary": "Revealing the magic behind the making of the nation’s favourite Christmas music videos.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2025-12-13T20:04:39+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
       "url": "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title",
       "title": "Aitana Bonmatí makes Guardian top 100 history with third title in a row",
       "summary": "The margin may have got smaller but the brilliant Spanish midfielder makes it a hat-trick of No 1 finishes They say the best things come in threes, and Aitana Bonmatí has written herself into the Guardian’s top 100 history as the first player to finish at the top of the tree for a third consecutive year. Last year the majestic midfielder emulated her Barcelona and Spain teammate Alexia Putellas by winning for a second year running , but the 27-year-old has now gone one better, establishing herself once again at the top of the women’s game. Continue reading...",
@@ -29979,6 +30729,16 @@
       "first_seen": "2026-11-09T17:27:27.016427+00:00"
     },
     {
+      "url": "https://www.skysports.com/f1/news/12433/13308661/dhl-fastest-pit-stop-award-2025",
+      "title": "DHL Fastest Pit Stop Award 2026",
+      "summary": "Mercedes succeeded 2025 winners Ferrari to secure the DHL Fastest Pit Stop title in 2026.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2025-07-28T09:10:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
       "url": "https://www.bbc.co.uk/iplayer/episode/m00263v9",
       "title": "How Wham! turned one song into a cultural phenomenon",
       "summary": "The story of how Wham! turned one song into a cultural phenomenon.",
@@ -29997,6 +30757,16 @@
       "published": "2024-12-04T16:03:00+00:00",
       "priority": "LOW",
       "first_seen": "2026-11-23T17:16:05.128540+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/f1/news/12433/13308660/dhl-fastest-lap-award-2025",
+      "title": "DHL Fastest Lap Award 2026",
+      "summary": "The DHL Fastest Lap Award was established in 2007 to recognise the driver who most consistently demonstrates pure speed, with the fastest lap at the highest number of races each season.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2024-01-11T11:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-07T18:20:46.594561+00:00"
     },
     {
       "url": "https://www.bbc.co.uk/iplayer/episode/b03y76xl",
