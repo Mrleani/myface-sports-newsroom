@@ -1,23 +1,883 @@
 {
-  "generated_at": "2026-12-07T18:20:47.803681+00:00",
+  "generated_at": "2026-12-08T17:36:22.590566+00:00",
   "stats": {
-    "total": 3079,
+    "total": 3169,
     "categories": {
-      "football": 1982,
-      "formula1": 630,
-      "ufc": 467
+      "football": 2045,
+      "formula1": 648,
+      "ufc": 476
     },
     "priorities": {
-      "HIGH": 1055,
-      "LOW": 1678,
-      "MEDIUM": 346
+      "HIGH": 1087,
+      "LOW": 1724,
+      "MEDIUM": 358
     },
     "sources": 8,
-    "last_scan": "2026-12-07T18:20:46.594561+00:00",
-    "last_scan_new": 77,
+    "last_scan": "2026-12-08T17:36:20.608894+00:00",
+    "last_scan_new": 90,
     "last_scan_errors": 0
   },
   "articles": [
+    {
+      "url": "https://www.formula1.com/en/latest/article/power-rankings-who-impressed-our-judges-at-the-abu-dhabi-grand-prix.76Mn0CcMZFQKmHQw5qvMzA",
+      "title": "Who impressed our Power Rankings judges in Abu Dhabi?",
+      "summary": "Max Verstappen delivered one of the drives of his glittering F1 career by charging to victory at the Abu Dhabi Grand Prix, ending his working relationship with long-time race engineer Gianpiero Lambiase in style. But who else impressed our Power Rankings judges? Check out the latest scores and overall leaderboard below…",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/hadjar-fastest-for-red-bull-as-f1-season-concludes-with-abu-dhabi-test.6fp3zS6IW1BTDPc4oakenw",
+      "title": "Hadjar fastest as F1 season concludes with Abu Dhabi test",
+      "summary": "The curtain came down on the final running of the 2026 season with Isack Hadjar setting the pace in the post-season test in Abu Dhabi.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/mclaren-sign-ella-hakkinen-for-2027-f1-academy-season.5DBykucmhtpcI73dFNKKgv",
+      "title": "McLaren sign Ella Hakkinen for 2027 F1 ACADEMY season",
+      "summary": "Ella Hakkinen, daughter of two-time World Champion Mika Hakkinen, is set to join the 2027 F1 ACADEMY grid with McLaren.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/gallery-check-out-the-best-images-as-drivers-hit-the-track-for-abu-dhabi-post-season-test.01fY724VcrrZyLLXmQGfxA",
+      "title": "Check out the best images from the Abu Dhabi post-season test",
+      "summary": "The Abu Dhabi post-season test completes the 2026 campaign, with a mix of full-time drivers and fresh faces taking to the Yas Marina Circuit.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/encapsulated-everything-that-weve-been-through-lambiase-reflects-on-final-win-with-verstappen.MM8LqGVTMxn5x7LRfNKQo",
+      "title": "Win 'encapsulated everything we've been through' – Lambiase",
+      "summary": "Max Verstappen's race engineer Gianpiero Lambiase has reflected on his final race alongside the Dutchman, stating that the Abu Dhabi Grand Prix \"encapsulated everything that we've been through in the last 11 years together\".",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/f1-the-show-register-interest.7eHLOETquiwVpriVfhCEP",
+      "title": "Be first in line for F1® The Show tickets with the F1® Unlocked presale",
+      "summary": "Be first in line for F1® The Show tickets with the F1® Unlocked presale",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/f1-the-show-ticket-sale-date-confirmed-for-2027-season-launch-in-milan.70oBli3fXCMXrEFYpC2Qb8",
+      "title": "Ticket sale date confirmed for 2027 season launch in Milan",
+      "summary": "Tickets for F1 The Show, which will feature all 22 drivers and 11 teams in a Milan extravaganza, will be available to purchase later this week.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/all-the-drivers-taking-part-in-the-2026-post-season-test-in-abu-dhabi.6UMWwkeE1G8BsX8eXEfWz1",
+      "title": "All the drivers taking part in the Abu Dhabi post-season test",
+      "summary": "The Abu Dhabi Grand Prix might have been the final race of the season, but the action is not quite over in 2026 with one testing day yet to come. Who is driving in F1's post-season Abu Dhabi test?",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/manchester-united-vs-rb-leipzig/live/577691",
+      "title": "Man Utd squad arrive early at Old Trafford after tweak to pre-match plans LIVE!",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-08T17:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13621588/man-city-charges-the-emails-that-first-revealed-how-club-planned-to-falsify-their-accounts",
+      "title": "The emails that first revealed how Man City planned to falsify their accounts",
+      "summary": "Manchester City's plan to falsify their financial accounts was hatched at the start of 2010 when senior executives realised their expenditure was hugely outweighing their commercial income, according to newly published details discovered in the independent disciplinary commission report.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-08T17:00:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjg46pz317nro",
+      "title": "Man Utd fan group rules out protest before Leipzig game",
+      "summary": "Manchester United supporters' group RetroReds1878 said they will not demonstrate at the club's Carrington training ground on Tuesday evening but will continue to campaign against the club's ownership through peaceful protest.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-08T16:59:05+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr868d3qvw5xo",
+      "title": "Why is Crystal Palace v Man United at 7pm on Sunday?",
+      "summary": "Crystal Palace host Manchester United on Sunday in a meeting between the Premier League's current bottom two",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-08T16:52:06+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6vg2zm0rl4jo",
+      "title": "Swindon appoint Woodman as new manager",
+      "summary": "Swindon Town appoint former Bromley boss Andy Woodman as their new manager on a deal until 2028.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-08T16:21:08+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go",
+      "title": "Manchester City say their defence is irrefutable - this is their argument",
+      "summary": "BBC Sport looks at Manchester City's arguments as the club prepare to appeal against the Premier League's decision to charge them with breaking more than 100 financial rules.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-08T16:11:05+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/08/fa-cup-third-round-draw-football-daily-newsletter",
+      "title": "Football Daily | From the Ocado clásico to the Copa del Moyes, the FA Cup draw delivers",
+      "summary": "Sign up now! Sign up now! Sign up now? Sign up now! Thanks to a thinly-spread fixture list and a near-total lack of upsets, the weekend’s FA Cup second-round action lacked much sparkle. Wimborne Town’s run was ended in clinical fashion by Bradford City, 2-0 winners in Dorset on Friday night, which means we’re now following the Bantams into the third round. “They came out and had a go, but we were in control for the whole game,” tooted Bradford boss (and Championship Manager legend) Michael Duff, pouring cold water on the part-timers’ party. Duff’s side might find the going tougher in the next round, with Arsenal heading to Valley Parade after Monday’s blockbuster third-round draw . Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-08T16:03:23+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr782q6d955wo",
+      "title": "A Gray choice or the right tune for Bowie's Kilmarnock?",
+      "summary": "Kilmarnock took only four days to choose for David Gray as their new manager, but what does the former Hibernian head coach bring to Rugby Park and why has he been chosen?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-08T15:51:56+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/08/manchester-united-fan-group-rules-out-carrington-protest-before-leipzig-game",
+      "title": "Manchester United fan group rules out Carrington protest before Leipzig game",
+      "summary": "Pochettino says preparations will not change United face RB Leipzig in the Champions League The organisers of the protest at Manchester United’s training ground insist there are no plans for a repeat on Tuesday evening. The United head coach, Mauricio Pochettino, said his preparations to face RB Leipzig in the Champions League would not alter despite Saturday’s events, when United’s players and staff were blocked from leaving Carrington by protesters. Police helped the team bus through for the match against Coventry that began 97 minutes late. The Manchester Evening News reported that a school close to the training ground had been forced to close because of the threat of further protests on Tuesday, but the RetroReds1878 group said on X: “To be absolutely clear, there are no protests planned at Carrington today. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-08T15:28:39+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/f1/news/12433/13621550/f1-abu-dhabi-post-season-test-isack-hadjar-fastest-as-lewis-hamilton-charles-leclerc-suffer-ferrari-power-unit-issues",
+      "title": "Hadjar fastest as Ferrari suffer power unit issues in post-season F1 Test",
+      "summary": "Red Bull's Isack Hadjar was fastest in the Formula 1 Abu Dhabi post-season Test while Ferrari's Lewis Hamilton and Charles Leclerc had their running limited due to power unit issues.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-12-08T15:15:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/coach-conversation-ufc-335-charles-oliveira-vs-diego-lopes",
+      "title": "Coach Conversation | UFC 335: Charles Oliveira vs Diego Lopes",
+      "summary": "New England Cartel Head Man Tyson Chartier Drops In To Break Down Saturday’s BMF Title Fight Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-08T15:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6r7gpnkneg2o",
+      "title": "Championship refereeing standards must improve - Mousinho",
+      "summary": "Portsmouth boss John Mousinho calls for Championship refereeing standards to improve after \"wildly inconsistent\" decision-making.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-08T14:50:46+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/abu-dhabi-post-season-f1-test-red-bull-quickest-while-ferrari-suffers-engine-issue/10881568",
+      "title": "Abu Dhabi post-season F1 test: Red Bull quickest while Ferrari suffers engine issue",
+      "summary": "Although the 2026 Formula 1 season officially ended on Sunday night, teams had one additional day of track action at the Yas Marina Circuit: Isack Hadjar set the fastest time on Tuesday with a 1m24.870s, ahead of Lando Norris and Frederik Vesti. Ferrari’s regular drivers encountered technical problems, although Dino Beganovic was the most productive driver of the day in the other SF-26 ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-08T14:36:48+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/how-miami-gp-leans-into-its-identity-with-expanded-hard-rock-beach-club/10881551",
+      "title": "How the Miami GP leans into its identity with expanded Hard Rock Beach Club",
+      "summary": "As Formula 1's calendar balloons to 24 events, standing out from the crowd has become a huge priority for promoters. That's especially relevant for the Miami Grand Prix, which became the second US round alongside Austin in 2022 but has since also seen Las Vegas make a loud entrance the following year. Austin is F1's Coachella, a huge mass-attendance festival with a theme park vibe and newly-added ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-08T14:15:28+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/blog/2026/dec/08/sam-kerrs-stats-are-consistent-so-why-does-it-feel-like-her-star-power-is-fading",
+      "title": "Sam Kerr’s stats are consistent, so why does it feel like her star power is fading?",
+      "summary": "Injury, a court case and a move to the US have all impacted the striker’s visibility but she remains a key component of the Matildas set-up A few minutes before the Matildas took to the field for their second friendly against Colombia in Geelong last week, a scattering of substitutes, anonymised by their identical warm-up jackets, quietly trickled out of the tunnel and took their spots on the sideline benches. As the stadium announcer trumpeted out the names of the starting team, with increased enthusiasm for names like Mary Fowler, Ellie Carpenter and Kyra Cooney-Cross, it slowly dawned upon the rest of the stadium that Sam Kerr was not among them. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-08T14:00:41+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/fighters-on-the-rise-ufc-335-oliveira-vs-lopes-ewing-pinas-dyer",
+      "title": "Fighters On The Rise | UFC 335: Oliveira vs Lopes",
+      "summary": "Highlighting One Final Trio Of Emerging Talents For You To Pay Close Attention To This Weekend Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-08T14:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/f1-75-to-be-replicated-in-milan-for-2027/10881531",
+      "title": "F1 75 to be replicated with Milan season launch event for 2027",
+      "summary": "Formula 1 will launch its 2027 season with a ceremonial event in Milan on 18 February, as part of a wider programme of fan-focused activities planned in the Italian city. This will be the second such launch event organised by F1 owner Liberty Media, following a glittering ceremony at London’s O2 Arena in 2025. After the success of the inaugural event, F1 had already been keen to revisit ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-08T13:05:22+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/f1/news/12433/13621228/mclaren-boss-andrea-stella-reveals-how-gianpiero-lambiases-championship-experience-will-be-used-following-red-bull-exit",
+      "title": "Stella reveals how McLaren will use Lambiase's 'championship experience'",
+      "summary": "McLaren boss Andrea Stella has revealed details of the role Gianpiero Lambiase will take on when he completes his switch from Red Bull next year.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-12-08T13:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm5y182w0015o",
+      "title": "Football's hidden climate costs - could clubs go out of business?",
+      "summary": "A potential future financial threat to clubs is emerging as football grapples with rising weather-related costs, insurance pressures and the challenge of adapting to a changing climate.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-08T12:54:30+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/08/carla-ward-shapes-golden-generation-as-republic-of-ireland-head-to-world-cup",
+      "title": "Carla Ward shapes golden generation as Republic of Ireland head to World Cup",
+      "summary": "Head coach has proved to be what the team needed, helped by Irish greats Katie McCabe and Denise O’Sullivan When the final whistle blew on Saturday at a sold-out Aviva Stadium in Dublin, tears fell, voices cracked and jubilation echoed. It was the biggest crowd for a women’s football match in Ireland. Victory against Poland confirmed the Republic of Ireland’s place at the Women’s World Cup in 2027 and bookended an extraordinary 10-year journey for the team. The head coach, Carla Ward, stood on the touchline, taking it all in. It wasn’t long before she was embraced by her seven-year-old daughter, Hartley, who had surprised her by flying in from England to celebrate, despite starring in a nativity play at 10am the next day. It was scarcely believable that just 19 months earlier, Ward had stood on a touchline in Koper, Slovenia, when the final whistle blew on a 4-0 defeat for her Ireland side. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-08T12:14:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/what-ferrari-paid-the-price-for-in-f1-2026/10881516",
+      "title": "Ferrari \"paid the price\" for prioritising chassis development in F1 2026",
+      "summary": "The end of the Formula 1 season is the time to take stock. Fred Vasseur waited until now to delve into some of the decisions that shaped Ferrari's 2026 project – decisions made long before the car even took to the track. Throughout the campaign, there was much talk about the power unit's deficit to the competition, but Vasseur expanded on the issue in Abu Dhabi, questioning the evaluations ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-08T12:11:55+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/08/lionel-messi-future-inter-miami-mls-transfer",
+      "title": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027",
+      "summary": "Potential return to Argentina had been rumored Star says he struggled to find joy after father’s death MLS will play shortened ‘sprint’ season next year Refuting rumors that he could head home to play in Argentina early next year, Lionel Messi told ESPN on Monday that he ⁠will remain with Inter Miami for Major League Soccer’s “sprint season” in 2027. The league will begin a mini campaign on 19 February, with the MLS Cup championship ⁠match scheduled for ⁠Memorial Day weekend in May. ​The abbreviated, 14-match season will be a precursor to MLS switching to a European-style calendar beginning with a July 2027-to-May 2028 campaign. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-08T11:50:54+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cvglrd20x96go",
+      "title": "When is the Women's World Cup draw and how does it work?",
+      "summary": "Our Ask Me Anything team tell you all you need to know ahead of the Women's World Cup draw.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-08T11:33:47+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/mclaren-overhauls-f1-junior-programme/10881498",
+      "title": "McLaren pivots away from F2 in junior programme overhaul for 2027",
+      "summary": "McLaren has announced a revamp of its junior programme for 2027, shifting focus to drivers further down the FIA's single-seater ladder. The Woking organisation has been largely successful in snapping up and guiding young drivers in recent years. But with Lando Norris and Oscar Piastri forming a stable, long-term driver line-up in Formula 1, the team found that it was often training youngsters ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-08T11:26:51+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/picture/2026/dec/08/david-squires-on-protests-problems-manchester-united-city-mega-clubs",
+      "title": "David Squires on … protests and problems for Manchester’s mega-clubs",
+      "summary": "Our cartoonist on a fraught weekend as United fans blockaded their own team bus and the full judgment on City’s guilty verdict was published Buy a copy of a cartoon in our Print Shop David’s book, Chaos in the Box: buy it now Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-08T11:23:13+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqgm3yz212d1o",
+      "title": "'He changed everything' - the man who had Juve adopt Notts' black & white",
+      "summary": "As the man responsible for Juventus playing in their iconic black and white kit is is honoured in his home city of Nottingham, BBC Sport explores the impact Tom Gordon Savage had on the Italian club.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-08T11:01:45+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0036dhq",
+      "title": "Premier League",
+      "summary": "We examine the 958-page judgement that reveals the details behind Man City's charges.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-08T11:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/audio/2026/dec/08/england-and-republic-of-ireland-book-world-cup-spots-womens-football-weekly",
+      "title": "England and Republic of Ireland book World Cup spots – Women’s Football Weekly",
+      "summary": "Faye Carruthers is joined by Suzy Wrack , Emma Sanders and Sophie Downey to discuss World Cup qualification for England and the Republic of Ireland England are heading to Brazil! The Lionesses secured their World Cup spot with a 7-0 aggregate win over Ukraine as Lucy Bronze celebrated her 150th cap . The panel discuss Sarina Wiegman’s tactical experimentation, the emergence of young talent and whether England are genuine contenders for next summer’s tournament. Jubilant scenes erupted at a sold-out Aviva Stadium as the Republic of Ireland qualified for their second consecutive World Cup. The panel reflect on Carla Ward’s impact and what qualification could mean for the growth of women’s football in Ireland. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-08T10:58:16+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmx2rvle5nvgo",
+      "title": "Northampton name ex-York boss Maynard as manager",
+      "summary": "Northampton Town appoint former York City boss Stuart Maynard as their new manager.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-08T10:48:43+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/08/declan-rice-contract-arsenal-champions-league-real-madrid",
+      "title": "Declan Rice commits long-term future to Arsenal by signing contract to 2031",
+      "summary": "New deal worth more than £300,000 a week Rice matches Saka as Arsenal’s highest-paid player Declan Rice has committed his long-term future to Arsenal after signing a lucrative new contract that will keep him at the Emirates until 2031, with the Premier League champions holding an option for another 12 months. Securing the England international’s future has been a major priority for Arsenal; the 27-year-old has become one of the most influential figures in Mikel Arteta’s squad since arriving from West Ham United for £105m in July 2023. Rice’s new deal is understood to be worth more than £300,000 a week and will see him match Bukayo Saka as the north London club’s highest-paid player. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-08T10:25:43+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/08/east-asian-football-federations-fifa-infantino-tashima",
+      "title": "East Asian football federations back Infantino re-election in blow to Tashima",
+      "summary": "South Korea and China among eight to back Infantino Tashima planning to run against incumbent in election Eight East Asian football federations including China and North Korea said they are backing Gianni Infantino for re-election as Fifa president, in a blow to the Japanese candidate Kozo Tashima. The East Asian Football Federation, which is made up of 10 member associations, held an executive committee meeting in China on Monday attended by Infantino as he shores up support for the vote in March. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-08T10:17:31+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13621154/champions-league-talking-points-man-citys-rodri-reunion-antonio-nusas-audition-and-aston-villas-brian-madjo-misses-out-vs-psg",
+      "title": "CL talking points: Man City's Rodri reunion, Nusa's PL audition at Man Utd",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-08T10:08:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/08/abbasiyyin-stadium-damascus-syria-war",
+      "title": "‘A place of joy became a place of war’: can the Abbasiyyin Stadium in Damascus be rebuilt?",
+      "summary": "Two years after the fall of Bashar al-Assad, locals – including former referee Jamal al-Sharif – are working hard to reintroduce sport to the people in Syria The place where the referee Jamal al-Sharif celebrated his breakthrough now exists only in his memories. It was in the catacombs of the Abbasiyyin Stadium in Damascus, spring of 1983. Al-Sharif looked nervously at a door. Shortly after, the president of the Syrian Football Federation emerged and informed al-Sharif he would be refereeing the Syrian Cup final for the first time. Al-Sharif was delighted. He had grown up in Damascus and watched dozens of matches at the Abbasiyyin Stadium, Syria’s most important sporting venue. More than 43 years later, al‑Sharif opens a heavy door and finds himself back in the room where he had received the joyful news. The furniture has disappeared; the windows are shattered. A door frame is riddled with bullet holes. Soot and smoke have left black stains on the walls. There is a metallic smell. “I hope,” he says, “that we will be able to rebuild this stadium one day.” Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-08T10:00:57+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13519251/declan-rice-contract-arsenal-midfielder-extends-deal-at-premier-league-champions-until-2031-with-option-of-further-year",
+      "title": "Rice signs new Arsenal contract until 2031",
+      "summary": "Declan Rice has signed a new long-term contract at Arsenal.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-08T10:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5yw79e4zgdo",
+      "title": "How to follow the Champions League on the BBC",
+      "summary": "The Champions League returns this week, and you can listen to commentary and watch highlights of the best of the action on the BBC.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-08T09:51:36+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13621452/rangers-kris-boyd-happy-with-points-over-performance-as-derek-mcinnes-side-extend-winning-in-scottish-premiership",
+      "title": "Boyd: Points over performance for Rangers amid 'incredible run'",
+      "summary": "\"The reality is, win games of football and see where that takes you.\"",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-08T09:44:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/videos/c6gm3pg2n80ro",
+      "title": "Watch: Rangers go top by beating Hibs amid controversy",
+      "summary": "Watch highlights and analysis on Sportscene as Rangers go back to the top of the Scottish Premiership with a controversial 2-1 win away to Hibernian.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-08T09:04:50+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqzjrgnevpy0o",
+      "title": "'I learned from Ronaldo and Nani' - now Nusa takes on Man Utd",
+      "summary": "Antonio Nusa is flying as RB Leipzig prepare to face Manchester United in the Champions League - the winger tells BBC Sport how he took his game to a new level.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-08T08:59:42+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm20vddz7qp8o",
+      "title": "Is Rodri Barca's missing piece of Champions League jigsaw?",
+      "summary": "Rodri's Barcelona take on his former club Manchester City as the La Liga leaders aim to translate their domestic promise into European success.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-08T08:46:12+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c68x0711jdylo",
+      "title": "Speed merchant Mbaye only getting started at Villa",
+      "summary": "Ibrahim Mbaye has given Aston Villa a tantalising glimpse into the future, but will he be the difference against his former club Paris St-Germain in the Champions League on Tuesday?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-08T08:22:28+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmd71jwdjrnro",
+      "title": "Arsenal midfielder Rice commits to new long-term contract",
+      "summary": "Arsenal midfielder Declan Rice signs a new long-term contract which commits him to the club until 2031.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-08T08:11:06+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/08/marseille-ultras-anti-racism-violence-levski-sofia",
+      "title": "‘Defending our city’: Marseille fans in focus amid horrendous violence and anti-racism march",
+      "summary": "Recent attack on Levski Sofia fans has shone spotlight on the club’s 7,000-strong ultra group South Winners It was about five minutes before Pierre-Emile Højbjerg’s dramatic late winner for Marseille in the Derby de la Mediterranée when the South Winners made their point. “ Bibi on est tous avec toi [Bibi we are all with you]” read the message among the blanket of orange in the upper section of State Vélodrome’s Virage Sud stand behind the goal being defended by Nice. A few days earlier, a 27‑year‑old man, apparently a member of the group, was formally placed under investigation for aggravated violence before the Europa League game against Levski Sofia . He has reportedly admitted to using a belt and a stick to attack supporters of the Bulgarian club after they were seen performing Nazi salutes. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-08T08:00:55+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/08/the-100-best-female-footballers-in-the-world-2026",
+      "title": "The 100 best female footballers in the world 2026 – Nos 100-71",
+      "summary": "Signe Gaupset, Sofia Cantore and Bernadette Kakounan are three of the players among the first 30 in our countdown 2025 list | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 Subscribe to Moving the Goalposts, our free newsletter Meet the judges Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-08T08:00:54+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/08/defiant-manchester-city-defence-financial-charges-crown-prince-abu-dhabi",
+      "title": "A damning body of evidence, a ruling without precedent, yet City fight to the death | David Conn",
+      "summary": "Club are expected to stick to an argument about funding via a rarefied royal body at the imminent appeal hearing There is, of course, still the appeal to come. In that process, it appears Manchester City’s executives and their cadre of lawyers will argue that the three senior professionals on the disciplinary commission just got it all wrong in their eye‑watering 958-page ruling of mountainous wrongdoing. That Graeme McPherson KC, another very experienced commercial lawyer, Raj Parker, and a forensic accountant David Stern, who ploughed through “many tens of thousands of pages” of evidence, considered 42 days of hearings, then took almost two years over publishing their decision, mistook the “irrefutable evidence” City had presented of their innocence. The commission addressed City’s defence squarely within the staggering ruling and findings, that the club financially cheated for nine seasons, from 2009-10 to 2017-18, serially breaching the duty to act in “utmost good faith” towards the league and its other clubs, then obstructed the Premier League’s investigation into this wrongdoing for years. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-08T08:00:54+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sounds/play/p0ps1wjw",
+      "title": "Listen: Rangers win, Hibs rage while Scotland have mountain to climb",
+      "summary": "Penalty controversy, David Gray's Killie appointment and Scotland's Euro 2028 hopes.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-08T08:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13621258/arsenals-attack-doesnt-scare-you-and-mikel-arteta-should-be-knighted-for-winning-premier-league-with-it-says-paul-merson",
+      "title": "Merson: Arsenal attack isn't scary - even Man Utd's is more ruthless!",
+      "summary": "In his latest Sky Sports column, Paul Merson has his say on Arsenal's misfiring attack after five consecutive draws across all competitions.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-08T08:00:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqd01rx1er2zo",
+      "title": "'Celtic eye £6m-rated Hacken teen Doumbia' - gossip",
+      "summary": "Celtic are reportedly interested in Hacken midfielder Abdoulaye Doumbia, while Rangers' Oscar Cortes is linked with a number of clubs in South America and Europe.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-08T07:23:40+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6rrgpldlqk9o",
+      "title": "Messi considering future 'year by year'",
+      "summary": "Lionel Messi says he will make a decision on his retirement on a \"year by year\" basis as he seeks to rediscover his love of the game following \"six very difficult months\".",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-08T07:22:25+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13621144/west-ham-hopes-dwindle-while-west-brom-surge-championship-catch-up",
+      "title": "West Ham hopes dwindle while West Brom surge - Championship Catch-up",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-08T07:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwj3k78d4pepo",
+      "title": "Pochettino's attacking tactics need time but early signs impressive",
+      "summary": "Manchester United's Premier League win against Coventry was their best performance under Mauricio Pochettino - so what did he do differently?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-08T06:50:32+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwx2egldd042o",
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-08T06:35:17+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm0l3ej0g6jko",
+      "title": "Rooney's brand could 'skyrocket' after I'm a Celebrity",
+      "summary": "Former Manchester United and England captain Wayne Rooney has enjoyed a renaissance this year - including a successful appearance on I'm a Celebrity... Get Me Out of Here!",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-08T06:21:47+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/f1/news/12433/13621217/mclaren-chief-zak-brown-says-cadillac-owners-should-put-money-back-into-f1-if-they-make-quick-sale",
+      "title": "Brown: Cadillac owners should put some money back into F1 if they sell",
+      "summary": "McLaren chief Zak Brown says the majority shareholders of rival Formula 1 team Cadillac should return some money to the sport in the event they sell their stake for a sizeable profit.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-12-08T06:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/f1/news/12433/13621257/london-marathon-f1s-11-teams-joining-forces-to-all-enter-runners-in-2027-race-in-charity-fundraising-initiative",
+      "title": "All 11 F1 teams join forces for major London Marathon entry",
+      "summary": "Runners from all 11 Formula 1 teams, plus F1 and the FIA, will take part in the 2027 London Marathon in April to raise money for two charities close to the sport's heart, the Grand Prix Trust and The Brain & Spine Foundation.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-12-08T06:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13620883/sky-sports-f1s-funniest-moments-of-2026",
+      "title": "Sky Sports F1's funniest moments of 2026!",
+      "summary": "Watch Sky Sports F1's funniest moments of 2026!",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-12-08T06:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/525016/chris-weidman-vs-brendan-allen-booked-for-raf-17-in-charlotte",
+      "title": "Chris Weidman vs. Brendan Allen booked for RAF 17 in Charlotte",
+      "summary": "Former UFC middleweight champion Chris Weidman seeks his first win back on the wrestling mats when he faces current 185-pound contender Brendan Allen at RAF 17 in Charlotte on Jan. 23. Promotion officials announced the matchup on Monday with Weidman vs. Allen joining a lineup that includes a main event with Olympic gold medalist Henry […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-08T00:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cw0740zv05x4o",
+      "title": "The best goals from round two of the FA Cup",
+      "summary": "Watch the best goals from round two of the FA Cup.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-07T23:59:39+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwj3k76xrgzno",
+      "title": "VAR dominates narrative in cup final dress rehearsal",
+      "summary": "All eyes were on the big calls at Easter Road as Rangers edged Hibernian in the Scottish League Cup final dry run.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-07T23:37:34+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cr742vw2j3lko",
+      "title": "Notts County hold off Guiseley fightback to reach FA Cup third round",
+      "summary": "Seventh-tier Guiseley score two second-half penalties in five minutes but were unable to overturn a 3-0 deficit as League One Notts County win 4-2 to reach the FA Cup third round.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-07T23:21:30+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmx2x612pjx2o",
+      "title": "Somali ref denied World Cup duty is given Conference League game",
+      "summary": "Somali referee Omar Artan is appointed to officiate in the Conference League in a historic moment for European club football.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-07T23:04:37+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/gear-ufc-337-ufc-store-all-new-vice-vibes-collection",
+      "title": "Gear Up for UFC 337 At UFC Store with the All-New Vice Vibes Collection",
+      "summary": "Bring the Florida Energy Home Ahead of UFC’s Return to Orlando Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-07T22:28:15+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/524802/road-house-2-release-date-revealed-for-2027",
+      "title": "‘Road House 2’ release date revealed for 2027",
+      "summary": "Dalton is set to return in Road House 2 with the sequel coming to Amazon Prime video in 2027. On Saturday, the release date for the film was revealed with the Jake Gyllenhaal-led film set to begin streaming on March 31, 2027. The sequel picks up after the original film pulled around 80 million viewers […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-07T22:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/hibernian-vs-rangers/report/558432",
+      "title": "Penalties, retakes, red cards and VAR drama as Rangers go top at Hibs",
+      "summary": "Rangers returned to the top of the Scottish Premiership after a chaotic encounter with Hibernian, with Ryan Naderi scoring twice from the penalty spot in a 2-1 win.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-07T21:50:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13621349/hibernian-vs-rangers-carnage-rangers-gifted-double-shot-at-penalty-while-sallingers-red-is-rescinded",
+      "title": "The most chaotic penalty (and red card) EVER?!",
+      "summary": "Ryan Naderi scored for Rangers vs Hibs in a chaotic sequence where a controversial penalty was given, the spot-kick was retaken and the goalkeeper was sent off before VAR overturned the decision.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-07T21:44:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/07/fa-cup-third-round-draw-barrow-coventry-exeter-manchester-city-united-chelsea",
+      "title": "Barrow and Exeter get chance to slay Premier League giants in FA Cup third-round draw",
+      "summary": "Non-league side face Coventry, Manchester City visit Devon Pochettino returns to Chelsea as they draw United The FA Cup third-round draw has served up a number of possible giantkilling ties, with non-league Barrow drawn away at Coventry and Manchester City facing a trip to Devon to take on League Two Exeter . There is also a succession of all‑Premier League ties in prospect, with Chelsea against Manchester United at Stamford Bridge the pick of the bunch. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-07T21:30:02+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sounds/play/p0ps06jc",
+      "title": "Football Daily",
+      "summary": "Joe Hart, Andros Townsend, Rory Smith & Alistair Bruce Ball reflect on the weekend.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-07T21:20:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm8945q31ed1o",
+      "title": "Haaland wants to join Barcelona - Tuesday's gossip",
+      "summary": "Erling Haaland has his heart set on a move to Barcelona, Arsenal and Brighton eye AC Milan's Alphadjo Cisse, plus more.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-07T21:16:15+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/525008/eddie-hearn-calls-zuffa-boxings-current-state-one-of-the-most-catastrophic-implosions-ive-ever-seen",
+      "title": "Eddie Hearn calls Zuffa Boxing’s current state ‘one of the most catastrophic implosions I’ve ever seen’",
+      "summary": "Eddie Hearn believes the battle against Zuffa Boxing has already been won. UFC CEO Dana White launched his highly anticipated foray into the boxing world in September 2025, serving as the lead promoter for a blockbuster matchup between Canelo Alvarez and Terence Crawford. The fight drew massive interest, setting the stage for smaller Zuffa Boxing […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-07T21:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/07/manchester-city-findings-weak-point-football-regulator-powers",
+      "title": "Manchester City findings have exposed a weak point in football regulator’s powers | Barney Ronay",
+      "summary": "There was no evidence Sheikh Mansour was aware of the club’s misdeeds, but does this remote and unknowable person sound like a fit owner of a football club? Wake up babe. New Manchester City 958-page judgment just dropped. How are you enjoying it so far? Does this new gatefold double album (Unredacted’s Version) hit the spot? Is the content as crisp and moreish as the last? Perhaps not. There is a strong sense of old material being remastered and repackaged. As ever, in the current in-between days, perhaps the most interesting aspect is the public response to the publication of the independent panel’s written reasons for its guilty verdict on Manchester City’s financial charges. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-07T20:00:39+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/524905/video-ufc-335-countdown-full-episode",
+      "title": "Video: ‘UFC 335 Countdown’ full episode",
+      "summary": "The final UFC event of the year is upon us. On Saturday, at the T-Mobile Arena in Las Vegas, UFC 335 takes place, headlined by a BMF title fight between reigning champion Charles Oliveira and fan-favorite Diego Lopes. It’s a matchup of two action fighters that will hopefully bring some of the luster back to […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-07T20:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/07/philippe-diallo-faces-battle-late-entrance-race-against-gianni-infantino-fifa-presidency",
+      "title": "Diallo faces battle to convince doubters after late entrance to race against Infantino | Nick Ames",
+      "summary": "The French FA chief made a positive impression in his first full address, but he will need support from outside Uefa if he is to oust the Fifa president Philippe Diallo was making his first full address to Uefa’s 55 national associations, outlining the broad strokes of a manifesto to a bloc whose backing he will sorely need. The French Football Federation president will run against Gianni Infantino in the Fifa election next March and one of the key pillars, he explained, was that the governing body should use its resources more smartly. “I don’t believe in a one-size-fits-all approach,” he said. “I come from the land of fashion, and my approach to our collaboration will be haute couture, not ready to wear.” Time is scarce and Diallo must dress for the job he wants. There was quiet satisfaction among his peers at a speech, given just before the Euro 2028 qualifying draw in Belfast, that rounded on football’s “moral crisis” and spelt out steps to clean up the opaque windows to Fifa’s inner dealings. But there is no sugar-coating the fact he was a late and unexpected choice to be put forward, through his allies at Uefa, as a candidate to challenge Infantino’s scandal-ridden tenure. It",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-07T19:45:39+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm792j5y2vdvo",
+      "title": "Man Utd drawn away to Chelsea in FA Cup third round",
+      "summary": "Manchester United drawn away to Chelsea in the third round of the FA Cup - one of six all-Premier League ties.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-07T19:31:34+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13621093/fa-cup-third-round-draw-man-utd-face-chelsea-liverpool-go-to-nottingham-forest-and-non-league-barrow-get-premier-league-opponents",
+      "title": "Man Utd face trip to Chelsea in FA Cup third round",
+      "summary": "Manchester United have been drawn against Chelsea in the FA Cup third round.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-07T19:10:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/524998/tko-executive-mark-shapiro-defends-ufc-event-in-saudi-arabia-amid-ongoing-conflict",
+      "title": "TKO executive Mark Shapiro defends UFC event in Saudi Arabia amid ongoing conflict",
+      "summary": "The UFC pulled off its latest event in Saudi Arabia this past Saturday despite an ongoing conflict with missiles being fired at the country. The card headlined by Israel Adesanya vs. Roman Kopylov was actually time delayed for the broadcast just in case there was an incident that required the UFC to act decisively in […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-07T19:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/fight-fight-preview-ufc-335-oliveira-vs-lopes",
+      "title": "Fight By Fight Preview | UFC 335: Oliveira vs Lopes",
+      "summary": "Detailing All The Action Set To Hit T-Mobile Arena On Saturday As UFC Wraps Up Another Year Of Action Inside The Octagon Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-07T18:53:41+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckvg241m46y5o",
+      "title": "The unexpected and surprising details in the 958-page Man City document",
+      "summary": "The independent commission's report into Manchester City's financial breaches stretched over 958 pages - and hidden within it are some startling details.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-07T18:37:10+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckdd1qp7q23jo",
+      "title": "Kilmarnock appoint ex-Hibs boss Gray as manager",
+      "summary": "Kilmarnock appoint David Gray as their new manager, three months on from his sacking as Hibernian head coach.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-07T18:23:54+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sounds/play/p0przmj5",
+      "title": "BBC Women's Football Weekly",
+      "summary": "What changes are we seeing in the Lionesses squad as the 2027 World Cup approaches?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-07T18:22:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
     {
       "url": "https://www.formula1.com/en/latest/article/gasly-keen-to-make-big-jump-forward-with-alpine-after-special-200th-race.1k10Sp5EeGSwXmxTW4D4Fy",
       "title": "Gasly keen to make ‘big jump forward’ with Alpine",
@@ -197,6 +1057,16 @@
       "published": "2026-12-07T17:07:52+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/07/enzo-maresca-manchester-city-hierarchy-financial-rule-breach-publication-premier-league",
+      "title": "Enzo Maresca ‘fully trusts’ Manchester City hierarchy despite rule breach publication",
+      "summary": "Independent commission releases 958-page document on breaches Maresca: ‘Nothing has changed from my point of view’ The Manchester City manager, Enzo Maresca, insisted that he “fully trusts” the club hierarchy despite the Premier League’s publication of a 958-page document from an independent commission that found the club guilty of more than 100 charges for breaching financial rules. The “full decision”, released on Sunday , concluded that at least nine senior figures at City – although that did not include the owner, Sheikh Mansour – were aware that the club were operating what was described as a “disguised funding scheme” designed to hide the source of more than £900m in revenue purportedly from sponsors. City have launched an appeal, that is due to be heard before Christmas. The club deny wrongdoing. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-07T16:55:52+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
     },
     {
       "url": "https://www.bbc.co.uk/sport/football/articles/c60qj9pdzlqeo",
@@ -429,6 +1299,16 @@
       "first_seen": "2026-12-07T18:20:46.594561+00:00"
     },
     {
+      "url": "https://www.theguardian.com/football/audio/2026/dec/07/manchester-mayhem-stalemate-in-north-london-and-black-cats-get-lucky-again-football-weekly",
+      "title": "Manchester mayhem, stalemate in north London and Black Cats get lucky again – Football Weekly",
+      "summary": "Max Rushden is joined by Jacob Steinberg, Lars Sivertsen and Sam Dalling as Manchester United are held hostage in their training ground before their win over Coventry and the Premier League releases its 958-page report on Manchester City Rate, review, share on Apple Podcasts and join the conversation on email . On the podcast today; the only place for the show to start is watching an entire football squad get on a bus, get off a bus, get in a minibus, get off a minibus, get back on a bus, and eventually go to Old Trafford and win a game quite comfortably. For a protest to work it has to disrupt, and this one really did. The question after a protest is will it have an impact, will Manchester United fans do it again? And how will the club try and stop it from happening. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-07T13:48:54+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
       "url": "https://www.theguardian.com/football/2026/dec/07/le-mans-ligue-1-patrick-videira-club-france-back-to-back-promotions",
       "title": "Le Mans were in the third tier two years ago. Now they are challenging Ligue 1’s elite",
       "summary": "Patrick Videira delivered back-to-back promotions and now has his team competing with the best sides in France By Get French Football News Discussions around Le Mans tend to gravitate towards the club’s more gimmicky elements: the involvement of big-name investors such as Thibaut Courtois, Novak Djokovic, Felipe Massa and Kevin Magnussen, and the location of their stadium within the iconic 24-hour race circuit. But there is a lot more to the club. In 2011, just a year after they had been relegated from the top flight, Le Mans opened a brand-new 25,000-seater stadium. The ground was designed to host Ligue 1 matches but, after Le Mans had gone bankrupt, it was soon the home of a sixth-tier side. Continue reading...",
@@ -657,6 +1537,16 @@
       "published": "2026-12-07T08:02:26+00:00",
       "priority": "HIGH",
       "first_seen": "2026-12-07T18:20:46.594561+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/07/premier-league-10-talking-points-from-the-weekends-action",
+      "title": "Premier League: 10 talking points from the weekend’s action",
+      "summary": "Manchester United win after standoff with fans, City stay stuck in purgatory and Sunderland fans’ derby joy is soured Premier League table | Top scorers | Get Football Daily Mauricio Pochettino showed fine leadership on Saturday by talking to one Manchester United fan at the club’s training base in an attempt to defuse the situation after more than 100 protesters blockaded the team coach in a tense standoff with police. Of this, he said: “Everyone saw the video. We wanted to arrive on time, also to respect the opponents. We feel so bad about Coventry waiting. I was talking with respect and they were very respectful.” After the win against Coventry, this correspondent wanted to ask the head coach what his message to supporters was if they planned more direct action, but no question was granted. In the media conference to preview Tuesday’s Champions League match against RB Leipzig there may be a chance, because further attempts to stop a game will place Pochettino in a pickle. He comprehends the feeling among fans but cannot, surely, voice support for this method. How he might answer will, again, show the range of his diplomacy and management skill-set. Jamie Jackson Match report: Ma",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-07T08:00:19+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
     },
     {
       "url": "https://www.bbc.co.uk/sounds/play/p0prttyp",
@@ -30717,6 +31607,16 @@
       "published": "2025-12-04T10:00:22+00:00",
       "priority": "LOW",
       "first_seen": "2026-11-09T17:27:27.016427+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13456530/wayne-rooney-turns-40-watch-his-greatest-manchester-united-moments",
+      "title": "King of the jungle...king of Old Trafford? - Relive Rooney's best Man Utd moments",
+      "summary": "After being recently crowned king of the jungle, we take a look at some of Wayne Rooney's greatest moments for Manchester United.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2025-10-24T12:11:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-08T17:36:20.608894+00:00"
     },
     {
       "url": "https://www.theguardian.com/sport/2025/oct/01/sign-up-to-the-sport-in-focus-newsletter-the-sporting-week-in-photos",
