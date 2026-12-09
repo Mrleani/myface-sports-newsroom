@@ -1,23 +1,363 @@
 {
-  "generated_at": "2026-12-08T17:36:22.590566+00:00",
+  "generated_at": "2026-12-09T03:10:23.834815+00:00",
   "stats": {
-    "total": 3169,
+    "total": 3208,
     "categories": {
-      "football": 2045,
-      "formula1": 648,
-      "ufc": 476
+      "football": 2069,
+      "formula1": 652,
+      "ufc": 487
     },
     "priorities": {
-      "HIGH": 1087,
-      "LOW": 1724,
-      "MEDIUM": 358
+      "HIGH": 1110,
+      "LOW": 1737,
+      "MEDIUM": 361
     },
     "sources": 8,
-    "last_scan": "2026-12-08T17:36:20.608894+00:00",
-    "last_scan_new": 90,
+    "last_scan": "2026-12-09T03:10:22.062754+00:00",
+    "last_scan_new": 39,
     "last_scan_errors": 0
   },
   "articles": [
+    {
+      "url": "https://www.formula1.com/en/latest/article/mclaren-lodge-petition-against-norris-abu-dhabi-penalty.3aV6ewbzlCR1oqwJTaPZOK",
+      "title": "McLaren lodge petition against Norris’ Abu Dhabi penalty",
+      "summary": "",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-12-09T03:10:22.062754+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6j9mpvgwd9eo",
+      "title": "Loss to Barca shows how Man City have fallen behind - and they could fall further",
+      "summary": "Manchester City's Champions League defeat at Barcelona highlights how they have fallen behind Europe's elite and that gap could widen depending on the outcome of their financial breaches appeal.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-09T00:07:34+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-09T03:10:22.062754+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sounds/play/p0ps6r8z",
+      "title": "Football Daily",
+      "summary": "Kelly Cates hosts reaction to Tuesday’s Champions League games.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-08T23:56:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-09T03:10:22.062754+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo",
+      "title": "No protests, but no win - Man Utd continue with baby steps",
+      "summary": "Manchester United's Champions League game passes off without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-08T23:51:39+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-09T03:10:22.062754+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13621591/man-utd-1-1-rb-leipzig-alarming-defensive-stats-highlight-mauricio-pochettinos-need-for-signings-in-january-transfer-window",
+      "title": "Alarming stats highlight Man Utd's need for defensive signings in January",
+      "summary": "Manchester United's urgent need for defensive reinforcements in the January transfer window was laid bare in the 1-1 Champions League draw with RB Leipzig.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-08T23:51:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-09T03:10:22.062754+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/08/champions-league-bayern-munich-stunned-in-eight-goal-slavia-prague-thriller",
+      "title": "Champions League: Bayern Munich stunned in eight-goal Slavia Prague thriller",
+      "summary": "Czech side win first game in competition for 19 years AEK Athens and Galatasaray players clash in 3-3 draw Bayern Munich ’s hopes of booking a top-eight place in the Champions League are all but over after the injury-hit Bundesliga champions crashed to a 5-3 home defeat to Slavia Prague – a result Vincent Kompany described as “a blow to the head”. Bayern, missing stars including Harry Kane, Jamal Musiala and Serge Gnabry, grabbed a fifth-minute lead through Hiroki Ito before a spectacular collapse saw them trail 3-1 at the break. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-08T23:04:22+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-09T03:10:22.062754+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/525099/khamzat-chimaev-reveals-extent-of-injuries-before-fighting-sean-strickland",
+      "title": "Khamzat Chimaev reveals extent of injuries before fighting Sean Strickland",
+      "summary": "Khamzat Chimaev says he was severely compromised heading into his fight with Sean Strickland. In May, Chimaev dropped his middleweight title against Strickland in the main event of UFC 328, falling by split decision. And Chimaev apparently has no one but himself to blame, because he revealed to Magomed Ismailov that he was seriously compromised […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-08T23:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-09T03:10:22.062754+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/sergei-pavlovich-aims-to-keep-train-moving-on-title-track-ufc-335",
+      "title": "Sergei Pavlovich Aims To Keep Train Moving On Title Track",
+      "summary": "Russian Heavyweight Sergei Pavlovich Talks Recent First-Round Win, Lessons Learned Ahead Of Critical Matchup With Alex Pereira Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-08T22:48:08+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-09T03:10:22.062754+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqe9kpx151djo",
+      "title": "Greedy Wrexham take nothing for granted amid upturn",
+      "summary": "\"Greedy\" Wrexham are taking nothing for granted amid their resurgence in the Championship, according to first team coach David Jones.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-08T22:48:02+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-09T03:10:22.062754+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13621710/liverpool-transfer-news-reds-increasingly-likely-to-re-sign-jarell-quansah-from-bayer-leverkusen-paper-talk",
+      "title": "Papers: Liverpool 'increasingly likely' to re-sign defender",
+      "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-08T22:30:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-09T03:10:22.062754+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13621706/west-brom-vs-cardiff-city-west-brom-given-stoppage-time-penalty-before-ref-overturns-decision",
+      "title": "LATE DRAMA! West Brom given stoppage-time penalty... but ref overturns decision!",
+      "summary": "Referee Ed Duckworth initially awarded West Brom a stoppage-time penalty against Cardiff City before overturning the decision after consulting his assistant.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-08T22:12:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-09T03:10:22.062754+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/08/manchester-united-rb-leipzig-champions-league-match-report",
+      "title": "Ayden Heaven rues late miss but United show renewed spirit in RB Leipzig draw",
+      "summary": "Mauricio Pochettino is bringing ­optimism back to Old Trafford, ­showing that his team can grind out results where previously they would have lost. A draw at home to RB Leipzig may not suggest a rebirth, but the hard-fought nature of it will please the fans, who want a team that deserves their support. Mason Mount and Ridle Baku exchanged goals in an even and entertaining game. United had to ­battle through for long ­periods where they were overawed by ­Leipzig, but showed they are once again willing to put in the fight for the cause, although they have to improve defensively. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-08T22:11:21+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-09T03:10:22.062754+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/08/barcelona-manchester-city-champions-league-match-report",
+      "title": "Raphinha sinks Manchester City after Haaland makes impression at Barcelona",
+      "summary": "The best striker in the world isn’t even a striker, or so it goes, but there is still no stopping him. On the night when Erling Haaland made his Camp Nou debut and did what he does everywhere, scoring his 63rd Champions League goal in 63 games, it was not enough for Manchester City to beat Barcelona for the first time. The Norwegian’s header gave them hope with 18 minutes left, ­confirmation of a second-half revival, but five minutes later Raphinha took it away again. It was his 26th goal this season and December has only just begun. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-08T22:05:59+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-09T03:10:22.062754+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/08/aston-villa-paris-saint-germain-psg-champions-league-match-report",
+      "title": "Willan Pacho rescues European champions PSG to force Aston Villa draw",
+      "summary": "In the claret-and-blue corner, Prince William was on his feet applauding in the directors’ box when Leon ­Goretzka was withdrawn to a near-universal standing ovation on 79 minutes. At that point, the much-­decorated former Bayern Munich midfielder looked likely to be the match-winner on another supercharged night under the lights and the ­reigning champions hunting a three-peat destined for disappointment. In the end, though, it was the hosts left kicking themselves, ­Willian Pacho heading in Vitinha’s ­devilish cross from a training-ground free-kick routine with two minutes remaining to preserve Paris Saint-Germain’s unbeaten run. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-08T22:02:13+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-09T03:10:22.062754+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/08/victor-montagliani-reelected-concacaf-president",
+      "title": "Victor Montagliani to be re-elected unopposed as Concacaf president",
+      "summary": "Mexico is lone holdout of 41 federations to endorse Canadian opted not to challenge Infantino for Fifa job Victor Montagliani will be re-elected unopposed as president of Concacaf next year. The Guardian has learned that the Canadian businessman has secured letters of endorsement from 40 of the 41 Concacaf federations, while no other candidates have put themselves forward for election before Wednesday’s nomination deadline. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-08T22:00:49+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-09T03:10:22.062754+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/08/west-ham-middlesbrough-championship-match-report",
+      "title": "Lankshear and Joseph strike to reward slick Middlesbrough and deepen West Ham’s woes",
+      "summary": "Never let it be forgotten that Karren Brady reckoned West Ham would have a “world-class stadium with a world-class team” when they left Upton Park. Ten years on, they are making a pig’s ear of their attempts to return to the Premier League, play in a soulless athletics bowl and are in danger of making a lot of loyal fans switch off. It is easy to see why Hammers with long memories are ­struggling to remember a worse West Ham team than the one sitting 12th in the ­Championship after their shortcomings were exposed by ­Middlesbrough’s potent attack. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-08T22:00:45+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-09T03:10:22.062754+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/manchester-united-vs-rb-leipzig/report/577691",
+      "title": "Man Utd battle to valiant draw with RB Leipzig despite conceding 28 shots",
+      "summary": "Manchester United battled to a valiant 1-1 draw with RB Leipzig in the Champions League despite spending the majority of the game under immense pressure and conceding a total of 28 shots.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-08T22:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-09T03:10:22.062754+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/barcelona-vs-manchester-city/report/577689",
+      "title": "Raphinha fires Barcelona to statement victory over Man City",
+      "summary": "Barcelona delivered a statement of their Champions League credentials as Raphinha's winner secured a 2-1 victory over Manchester City.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-08T22:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-09T03:10:22.062754+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/aston-villa-vs-paris-saint-germain/report/577688",
+      "title": "Late PSG leveller denies Villa memorable win",
+      "summary": "Aston Villa were cruelly denied a memorable Champions League win over Paris Saint-Germain as Willian Pacho's late goal earned the holders a 1-1 draw.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-08T22:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-09T03:10:22.062754+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/west-ham-united-vs-middlesbrough/report/560732",
+      "title": "Lankshear nets free-kick as Boro win at struggling West Ham",
+      "summary": "Will Lankshear's delightful free-kick helped to lift Middlesbrough into second place in the Championship table with a 2-0 victory over West Ham which deepened the growing dissatisfaction at the London Stadium.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-08T21:30:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-09T03:10:22.062754+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13621684/man-city-verdicts-jose-mourinho-jokes-bernardo-silva-can-give-me-his-medal-if-club-stripped-of-2018-premier-league-title",
+      "title": "Jose's medal joke with Bernardo Silva over 2018 Premier League title",
+      "summary": "Jose Mourinho has told Bernardo Silva that \"he can give me his medal in the dressing room\" if Manchester City are stripped of their 2018 Premier League title.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-08T21:10:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-09T03:10:22.062754+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6879qd1vz1eo",
+      "title": "Man Utd keen on Spurs' Udogie - Wednesday's gossip",
+      "summary": "Destiny Udogie is on Man Utd's radar, Brighton's hopes of landing Alphadjo Cisse look doomed, Enzo Maresca's contract does not contain any clauses about Man City sanctions, plus more.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-08T21:06:21+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-09T03:10:22.062754+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/boxing/525071/dana-white-to-reportedly-skip-final-fury-vs-joshua-press-conference-in-favor-of-white-house-visit",
+      "title": "Dana White to skip final Fury vs. Joshua press conference in favor of White House visit",
+      "summary": "For those hoping to see Dana White and Eddie Hearn go toe-to-toe on the mic, you’ll be disappointed this week, because White won’t be in attendance for the final press conference ahead of the Tyson Fury vs. Anthony Joshua fight. This Friday, Fury and Joshua finally face off against each other in a blockbuster fight […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-08T21:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-09T03:10:22.062754+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/08/jose-mourinho-claims-2018-title-should-go-to-his-manchester-united-side-after-city-verdict",
+      "title": "José Mourinho claims 2018 title should go to his Manchester United side after City verdict",
+      "summary": "‘I joke with Bernardo … he can give me his medal’ Madrid manager rails at ‘corruption’ favouring Barcelona José Mourinho believes the ­Premier League ought to consider ­retrospectively awarding the 2017-18 title to his Manchester United team, who finished second to ­Manchester City, as he reflected on the scandal that has cast a lengthy shadow over the English game. The Real Madrid manager, who is preparing for Wednesday night’s Champions League tie against Arsenal at the Emirates Stadium, even joked that his midfielder Bernardo Silva – formerly of City – could simply hand over his medal to him in a dressing room ceremony. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-08T20:56:34+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-09T03:10:22.062754+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/mclaren-launches-bid-to-overturn-abu-dhabi-gp-result-and-reclaim-third-in-f1-standings/10881654",
+      "title": "McLaren launches bid to overturn F1 Abu Dhabi GP result",
+      "summary": "McLaren has formally requested a right of review of the stewards' decision to hand Lando Norris a five-second time penalty at the Abu Dhabi Grand Prix, which cost the team third place in the Formula 1 constructors' championship. The team had indicated on Sunday evening that it was considering challenging the decision and has now confirmed its request. A statement read: \"McLaren Racing ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-08T20:18:25+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-09T03:10:22.062754+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/f1/news/12433/13621651/mclaren-submit-right-of-review-over-lando-norris-penalty-that-lost-third-in-constructors-championship-to-red-bull-in-abu-dhabi-gp",
+      "title": "McLaren launch bid to overturn Norris penalty that cost them $10m",
+      "summary": "McLaren have confirmed they have submitted a right of review to challenge Lando Norris' time penalty in the season-ending Abu Dhabi Grand Prix that cost them third place in this year's Constructors' Championship to Red Bull.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-12-08T20:11:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-09T03:10:22.062754+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/quentin-pasley-debut-to-watch-ufc-335",
+      "title": "Quentin Pasley | Debut To Watch",
+      "summary": "Dana White’s Contender Series Grad Makes UFC Debut This Saturday Against Junior Tafa At UFC 335: Oliveira vs Lopes Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-08T20:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-09T03:10:22.062754+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/525118/joe-rogan-set-to-call-final-ufc-event-of-2026-with-ufc-335-broadcast-team-set",
+      "title": "Joe Rogan set to call final UFC event of 2026 with UFC 335 broadcast team set",
+      "summary": "Joe Rogan will call the final fights of 2026 with the podcaster and comedian as part of the commentary team for UFC 335 in Las Vegas on Saturday at the T-Mobile Arena. On Tuesday, UFC officials confirmed broadcast plans to MMA Fighting with Rogan providing color commentary alongside UFC Hall of Famer Daniel Cormier and […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-08T20:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-09T03:10:22.062754+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/boxing/525065/eddie-hearn-pledges-5-million-charity-donation-for-dana-white-match-i-want-someone-to-be-humiliated-in-front-of-the-world",
+      "title": "Eddie Hearn pledges $5 million charity donation for Dana White match: ‘I want someone to be humiliated in front of the world’",
+      "summary": "Matchroom Boxing’s Eddie Hearn continues to campaign for a moment in the ring with Dana White, and now he’s promising a big donation to charity if the UFC CEO is down to trading punches with him. Hearn and White have gone back and forth over the media for the past months in the lead up […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-08T19:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-09T03:10:22.062754+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/08/we-need-to-always-remember-diogo-alissons-jota-pledge-before-anfield-tribute",
+      "title": "‘We need to always remember Diogo’: Alisson’s Jota pledge before Anfield tribute",
+      "summary": "Liverpool and Porto to pay tribute before Champions League match Forward, who died in 2025, played for both clubs Alisson Becker has said football should always remember Diogo Jota’s contribution to the game before a tribute to the former Liverpool and Porto forward at Anfield. Two of Jota’s clubs meet in the Champions League on Wednesday when the team captains, Virgil van Dijk and Diogo Costa, will hold commemorative Jota shirts signed by the respective squads. The shirts will be presented to Jota’s wife, Rute, before kick-off. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-08T18:53:13+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-09T03:10:22.062754+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/live-blog/11095/13621602/west-ham-vs-middlesbrough-live-championship-match-updates-score-stream-and-free-highlights",
+      "title": "Leaders Wolves win; Boro win at West Ham - Championship highlights",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-08T18:50:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-09T03:10:22.062754+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmwy827d61yvo",
+      "title": "Keane in talks over New York City FC head coach job",
+      "summary": "Robbie Keane is in talks with Major League Soccer side New York City FC over their vacant head coach's position.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-08T18:38:32+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-09T03:10:22.062754+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/f1/news/12433/13621619/lewis-hamilton-vows-to-keep-speaking-up-after-elon-musk-hypocrite-criticism-during-abu-dhabi-gp-weekend",
+      "title": "Hamilton vows to keep speaking up after Musk's 'hypocrite' claim",
+      "summary": "Lewis Hamilton has vowed to \"keep speaking up\" on humanitarian issues after Elon Musk called the Ferrari driver a \"hypocrite\".",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-12-08T18:10:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-09T03:10:22.062754+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/boxing/525090/jake-paul-vs-cedric-doumbe-full-fight-card-announced",
+      "title": "Jake Paul vs. Cedric Doumbe full fight card announced",
+      "summary": "The Jake Paul vs. Cedric Doumbe undercard has plenty of gold up for grabs. In an announcement Tuesday, MVP has added four more world titles to make six gold belts on the line for the 14-fight card on Dec. 24 at the Coca-Cola Arena in Dubai. The event airs on pay-per-view on Prime Video and […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-08T18:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-09T03:10:22.062754+00:00"
+    },
     {
       "url": "https://www.formula1.com/en/latest/article/power-rankings-who-impressed-our-judges-at-the-abu-dhabi-grand-prix.76Mn0CcMZFQKmHQw5qvMzA",
       "title": "Who impressed our Power Rankings judges in Abu Dhabi?",
@@ -99,6 +439,16 @@
       "first_seen": "2026-12-08T17:36:20.608894+00:00"
     },
     {
+      "url": "https://www.skysports.com/football/news/11095/13621616/man-city-findings-premier-league-club-set-to-argue-they-should-be-cleared-of-all-financial-charges",
+      "title": "How Man City plan to appeal verdicts",
+      "summary": "Manchester City's appeal will be heard before Christmas and during the hearing their lawyers will argue that the club should be cleared of all charges.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-08T17:11:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-09T03:10:22.062754+00:00"
+    },
+    {
       "url": "https://www.skysports.com/football/manchester-united-vs-rb-leipzig/live/577691",
       "title": "Man Utd squad arrive early at Old Trafford after tweak to pre-match plans LIVE!",
       "summary": "",
@@ -117,6 +467,16 @@
       "published": "2026-12-08T17:00:00+00:00",
       "priority": "MEDIUM",
       "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/525078/dana-white-reveals-he-called-barack-obama-to-apologize-for-josh-hokits-comments-at-ufc-white-house",
+      "title": "Dana White reveals he called Barack Obama to apologize for Josh Hokit’s comments at UFC White House",
+      "summary": "Dana White knows Josh Hokit stepped over the line. This past summer, at UFC White House, heavyweight contender Josh Hokit made headlines for bigoted comments calling former First Lady Michelle Obama a man. White immediately disavowed Hokit’s comments, and on Tuesday, the UFC CEO revealed he also reached out to former President Barack Obama to […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-08T17:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-09T03:10:22.062754+00:00"
     },
     {
       "url": "https://www.bbc.co.uk/sport/football/articles/cjg46pz317nro",
@@ -167,6 +527,16 @@
       "published": "2026-12-08T16:03:23+00:00",
       "priority": "HIGH",
       "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/525020/ian-machado-garry-hopes-ufc-saudi-arabia-knockout-win-impressed-dana-white-but-he-controls-the-narrative",
+      "title": "Ian Machado Garry hopes UFC Saudi Arabia knockout win impressed Dana White, but ‘he controls the narrative’",
+      "summary": "Ian Machado Garry made his own statement at UFC Saudi Arabia after recently being criticized by Dana White. The UFC CEO had harsh words for Garry following the Irishman’s title fight loss to Islam Makhachev at UFC 330, criticizing him for not showing a “killer instinct,” and Garry has now responded with emphatic knockout victory […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-08T16:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-09T03:10:22.062754+00:00"
     },
     {
       "url": "https://www.bbc.co.uk/sport/football/articles/cr782q6d955wo",
@@ -259,6 +629,16 @@
       "first_seen": "2026-12-08T17:36:20.608894+00:00"
     },
     {
+      "url": "https://www.mmafighting.com/ufc/525013/matt-brown-wont-tell-israel-adesanya-to-retire-but-maybe-eugene-bareman-was-right-saying-he-should-walk-away",
+      "title": "Matt Brown won’t tell Israel Adesanya to retire but maybe Eugene Bareman was right saying ‘he should walk away’",
+      "summary": "Israel Adesanya suffered a fifth straight loss this past Saturday at UFC Saudi Arabia after dropping a decision to Roman Kopylov, who took the fight on just three days’ notice. The performance, coupled with his recent losing streak, has more than a few fighters and pundits calling for the former UFC middleweight champion to call […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-08T14:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-09T03:10:22.062754+00:00"
+    },
+    {
       "url": "https://www.autosport.com/f1/news/f1-75-to-be-replicated-in-milan-for-2027/10881531",
       "title": "F1 75 to be replicated with Milan season launch event for 2027",
       "summary": "Formula 1 will launch its 2027 season with a ceremonial event in Milan on 18 February, as part of a wider programme of fan-focused activities planned in the Italian city. This will be the second such launch event organised by F1 owner Liberty Media, following a glittering ceremony at London’s O2 Arena in 2025. After the success of the inaugural event, F1 had already been keen to revisit ... Keep reading",
@@ -277,6 +657,16 @@
       "published": "2026-12-08T13:00:00+00:00",
       "priority": "HIGH",
       "first_seen": "2026-12-08T17:36:20.608894+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/524984/morning-report-henry-cejudo-pushes-for-kamaru-usman-to-campaign-for-title-run-biggest-kryptonite-to-a-guy-like-islam-makhachev",
+      "title": "Morning Report | Henry Cejudo pushes for Kamaru Usman to campaign for title run: ‘Biggest kryptonite to a guy like Islam Makhachev’",
+      "summary": "Henry Cejudo would love to see his pal Kamaru Usman get one more shot at UFC gold. “Triple C” used a segment of the pair’s latest Pound 4 Pound podcast episode to pump the tires of a final Usman welterweight title run, suggesting that the 39-year-old Usman capitalize on the result of Saturday’s UFC Saudi […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-08T13:00:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-09T03:10:22.062754+00:00"
     },
     {
       "url": "https://www.bbc.co.uk/sport/football/articles/cm5y182w0015o",
