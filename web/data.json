@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-11T22:49:17.120598+00:00",
+  "generated_at": "2026-12-12T21:30:08.509845+00:00",
   "stats": {
-    "total": 3462,
+    "total": 3527,
     "categories": {
-      "football": 2241,
-      "formula1": 678,
-      "ufc": 543
+      "football": 2286,
+      "formula1": 687,
+      "ufc": 554
     },
     "priorities": {
-      "HIGH": 1208,
-      "LOW": 1861,
-      "MEDIUM": 393
+      "HIGH": 1228,
+      "LOW": 1896,
+      "MEDIUM": 403
     },
     "sources": 8,
-    "last_scan": "2026-12-11T22:49:15.389837+00:00",
-    "last_scan_new": 90,
+    "last_scan": "2026-12-12T21:30:06.505292+00:00",
+    "last_scan_new": 65,
     "last_scan_errors": 0
   },
   "articles": [
@@ -59,6 +59,636 @@
       "first_seen": "2026-12-11T22:49:15.389837+00:00"
     },
     {
+      "url": "https://www.formula1.com/en/latest/article/what-struck-me-most-about-antonelli-just-hours-after-his-title-win.3PwmGB6DhR6u66YYzB1gjf",
+      "title": "What struck me most about Antonelli just hours after his title win",
+      "summary": "F1 TV analyst and IndyCar race winner James Hinchcliffe sat down to interview Kimi Antonelli just a few hours after he clinched the World Championship in Mexico City.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/verdict-delivered-in-mclarens-abu-dhabi-gp-right-of-review-appeal.6r0ThGGpqTxJRqON9i8biD",
+      "title": "Verdict delivered in McLaren’s Abu Dhabi Right of Review bid",
+      "summary": "The stewards have reached their decision over McLaren’s Right of Review petition from the 2026 Abu Dhabi Grand Prix",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm93r5x3r766o",
+      "title": "No Lankshear, no problem for Boro - Sam Parkin's EFL takeaways",
+      "summary": "Final score pundit and former Swindon, Luton and Northampton striker Sam Parkin selects his takeaways from the Championship, League One and League Two.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-12T21:04:19+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/ck1ewq93n71zo",
+      "title": "Man City draw with Chelsea in six-goal thriller after late own goal",
+      "summary": "An own goal from Levi Colwill six minutes from time helps Manchester City secure a 3-3 draw against Chelsea in the Premier League, in an eventful and contentious match at Etihad Stadium.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-12T21:01:48+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/c38x0n7d09glo",
+      "title": "Jesus scores double as Barcelona put six past Malaga",
+      "summary": "Fermin Lopez and Gabriel Jesus both score twice as Barcelona demolish bottom club Malaga to go 11 points clear at the top of La Liga.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-12T20:42:26+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqkgm3z54dg1o",
+      "title": "Verbruggen on Man Utd radar - Sunday's gossip",
+      "summary": "Brighton goalkeeper Bart Verbruggen is a target for Manchester United, Juventus are eyeing Nottingham Forest's Liam Delap, plus more.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-12T20:33:13+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/12/european-football-borussia-dortmund-barcelona-psg",
+      "title": "European football: López and Jesus star as Barcelona hit Malaga for six",
+      "summary": "Dortmund’s Veerman sets up four in win over Augsburg PSG win Paris derby 2-0 to extend Ligue 1 lead Fermín López and Gabriel Jesus struck twice each as Barcelona thrashed Málaga 6-0 to move 11 points clear at the top of La Liga. Raphinha and Karim Adeyemi were also on target for Hansi Flick’s dominant side as they stretched their lead on second-placed Real Madrid, who host Osasuna on Sunday. Barça claimed a 10th consecutive victory across all competitions at La Rosaleda stadium, where they never looked like slipping up. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-12T20:11:47+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13623201/manchester-city-3-3-chelsea-premier-league-highlights",
+      "title": "Six-goal thriller! Man City and Chelsea settle for point in chaotic draw",
+      "summary": "Highlights from the Premier League match between Manchester City and Chelsea.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-12T20:02:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/12/ghosts-of-1972-are-knocking-as-spooked-united-face-a-palace-side-showing-signs-of-life",
+      "title": "Ghosts of 1972 are knocking as spooked United face a Palace side showing signs of life | Jonathan Wilson",
+      "summary": "Just like the 5-0 drubbing by Crystal Palace 54 years ago, Sunday is a pivotal moment for the top flight’s bottom two clubs It was 54 years ago next Wednesday that Manchester United went to Crystal Palace and hit what remains their postwar nadir. As it will be when they meet at Selhurst Park on Sunday, United were second-bottom and Palace bottom. “Palace were awful and they won 5-0,” said Denis Law, forced by injuries into a midfield role that afternoon. “What does that say about us?” Decline had set in quickly at United after winning the European Cup in 1968, as though that emotional triumph, 10 years after the Munich air crash , had been almost too big for the club to process. An exhausted Matt Busby retired, at the age of 59, the following season, but remained in a general manager role, undermining his successors. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-12T20:00:43+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/525610/roque-conceicao-ufc-335-opponent-looking-for-revenge-after-i-beat-his-friend-on-contender-series",
+      "title": "Roque Conceicao: UFC 335 opponent ‘looking for revenge’ after I beat his friend on Contender Series",
+      "summary": "Roque Conceicao tapped out Alexander Chavez in less than four minutes at Dana White’s Contender Series to earn a deal with the UFC. Two months later, he gets to do his debut Dec. 12 against another Peruvian talent in Nilson Rojas in Las Vegas. For the 27-year-old Brazilian flyweight, the memories of watching a friend […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-12T20:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/manchester-city-vs-chelsea/report/559592",
+      "title": "Man City and Chelsea share dramatic draw as VAR takes centre stage again",
+      "summary": "Manchester City and Chelsea shared a remarkable 3-3 draw at the Etihad as Enzo Maresca was denied victory over the side he left just under a year ago.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-12T20:00:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cvx2x6drwgd4o",
+      "title": "Ipswich drop into relegation zone as Newcastle ease to victory",
+      "summary": "Matias Fernandez-Pardo scores his first Premier League goals for Newcastle as the away side ease past Ipswich Town 3-0 at Portman Road - a defeat which sees Ipswich drop into the Premier League relegation zone.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-12T19:59:32+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/c3n0lwzrze90o",
+      "title": "Brentford move into top four after comfortable win against Fulham",
+      "summary": "Jaidon Anthony and Keane Lewis-Potter score early to guide Brentford to a comfortable 2-0 win at local rivals Fulham - a victory which moves the away side into the top four of the Premier League.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-12T19:59:28+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/c9gkl02n066zo",
+      "title": "Liverpool frustrated by Leeds in goalless draw at Anfield",
+      "summary": "Liverpool's indifferent form continues as they're held to a goalless draw by Leeds United at Anfield in the Premier League.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-12T19:59:25+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3qj5x9r1w2yo",
+      "title": "Lewis-Potter catches the eye in front of Tuchel",
+      "summary": "Brentford defender Keane Lewis-Potter caps an eye-catching display against Fulham with a goal in front of England boss Thomas Tuchel.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-12T19:54:58+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/12/manchester-city-chelsea-premier-league-match-report",
+      "title": "Rogers and Palmer earn Chelsea chaotic draw at Manchester City amid VAR drama",
+      "summary": "Enzo Maresca spent the first Christmas after his “divorce” from Chelsea by inviting his former family to a pantomime with his Manchester City stepkids. It was a ludicrous production full of comedy, drama and bizarre use of technology to keep everyone on the edge of their seats to the end. Keeping up with the jokes was the hardest bit. City’s first-half performance was laughable and they went in dejected at the interval after Levi Colwill’s opener, only to come roaring back with some stunning one-liners. Erling Haaland and Iliman Ndiaye turned it around, only for Morgan Rogers and Cole Palmer to get off the naughty step to shift the narrative. It ended level thanks to a ludicrous own goal as two characters collided to leave custard pie on their faces, and even the video assistant could not spare their embarrassment. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-12T19:54:16+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cme394w56vr9o",
+      "title": "Rogers and Palmer shine against former club - Man City v Chelsea player ratings",
+      "summary": "How Manchester City and Chelsea players rated in their thrilling 3-3 Premier League match.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-12T19:34:49+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck0jx5ejden8o",
+      "title": "What does league meeting tell us about Hibs v Rangers final?",
+      "summary": "Away from the VAR controversies, Hibs and Rangers' league meeting poses questions for Sunday's repeat contest in the League Cup final.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-12T19:16:03+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmwy02rdk5n0o",
+      "title": "What would a trophy mean for McInnes' Rangers?",
+      "summary": "What would a trophy mean for Derek McInnes' Rangers, as they prepare to take on Hibernian in the Scottish League Cup final?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-12T19:04:12+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx5y102nv08ro",
+      "title": "Liverpool's goalscoring problems prove costly for Iraola",
+      "summary": "Liverpool failed to score at Anfield for the fourth time in the Premier League this season in the draw with Leeds. Do they have a goal problem?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-12T19:03:24+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx7v2g0p706zo",
+      "title": "'Pathetic' and 'humiliating' - pressure increases on O'Neil after loss",
+      "summary": "Ipswich's defending against Newcastle is described as \"pathetic\" and \"humiliating\" as pressure increases on boss Gary O'Neil following their latest loss.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-12T18:51:30+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/12/championship-roundup-middlesbrough-beat-preston-galbraith-scores-stoke-beat-west-brom",
+      "title": "Championship roundup: Boro go top with win at Preston; Wolves held by Millwall",
+      "summary": "Preston 1-3 Middlesbrough; Wolves 1-1 Millwall Stoke edge West Brom; West Ham earn welcome win Amario Cozier-Duberry inspired Middlesbrough to a 3-1 victory over Preston at Deepdale, putting Boro top of the Championship. Leo Castledine had put themahead after 23 minutes from close range before Cozier-Duberry, on loan from Brighton, scored their second from just outside the area in the 52nd minute. Thierry Small gave Preston hope with a well-taken finish just before the hour, but Cozier-Duberry then teed up Ashley Phillips, who came off the bench in the second half, for a clinical 80th-minute third. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-12T18:43:44+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/525748/jorge-masvidal-defends-charles-oliveiras-style-in-bmf-title-fight-against-max-holloway",
+      "title": "Jorge Masvidal defends Charles Oliveira’s style in ‘BMF’ title fight against Max Holloway",
+      "summary": "Charles Oliveira is about to defend the “BMF” title for the first time at UFC 335 but he faced a massive amount of criticism for the way he won the belt with a grappling heavy style to defeat Max Holloway. But as he prepares to face Diego Lopes on Saturday, the first ever “BMF” champion […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-12T18:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/liverpool-vs-leeds-united/report/559591",
+      "title": "Boos heard at Anfield as Liverpool held to goalless draw by Leeds",
+      "summary": "There were boos from sections of the Anfield crowd as Liverpool drew 0-0 with Leeds and extended their winless streak in all competitions to three matches.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-12T17:25:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13623090/fulham-0-2-brentford-premier-league-highlights",
+      "title": "Early goals see Brentford beat persistent Fulham",
+      "summary": "Highlights from the Premier League match between Fulham and Brentford.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-12T17:15:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/west-ham-united-vs-bristol-city/report/560748",
+      "title": "Mukasa and Pablo see West Ham past Bristol City",
+      "summary": "West Ham finally found a way through Bristol City's stubborn defence to claim a 2-0 victory at the London Stadium.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-12T17:15:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13623103/liverpool-0-0-leeds-united-premier-league-highlights",
+      "title": "Liverpool and Leeds play out entertaining goalless draw",
+      "summary": "Highlights from the Premier League match between Liverpool and Leeds United.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-12T17:14:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13623100/ipswich-0-3-newcastle-premier-league-highlights",
+      "title": "Newcastle hit three inside TEN minutes to claim victory over Ipswich",
+      "summary": "Highlights from the Premier League match between Ipswich and Newcastle.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-12T17:12:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/12/liverpool-leeds-premier-league-match-report",
+      "title": "Liverpool and Leeds go toe-to-toe but miss late chances to land winning blow",
+      "summary": "Daniel Farke usually reserves his fist-pump celebrations for a Leeds win. A battling point at Liverpool proved worthy of a repeat performance from a delighted, but struggling Leeds manager. “I was so happy with our performance and the fans were asking for it [the fist-pumps] so I’ll put it down to the flu I’ve had this week and all the painkillers the medical department have given me,” said Farke of his post-match jubilance. “We wanted to win but this is a terrific result for us at Anfield, one of the toughest places in Europe you can go.” But not this season. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-12T17:11:12+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/12/fulham-brentford-premier-league-match-report",
+      "title": "Anthony and Lewis-Potter catch Fulham cold to fire Brentford dreams",
+      "summary": "Brentford’s climb continues. Exponential growth via practical problem solving is proving highly effective while soap operas and dysfunction are played out elsewhere. Keith Andrews’ team ended Saturday down the District line in a Champions League position. Early goals from Jaidon Anthony and Keane Lewis-Potter were thereafter protected with the doggedness that defines Brentford. “The plan for building from last year was to get better,” Andrews said after a derby win where post-match celebrations were shared with fans in the Putney End. Brentford missed out on Europe last season by a hair’s breadth. “We’re in a good place,” Andrews said. “It’s important to understand the fabric of the football club. Our owner, the people that are fans, the emotional attachment they have and the journey that we’re on.” Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-12T17:10:08+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/early-race-debut-for-haas-f1-upside-down-rear-wing/10882488",
+      "title": "Early race debut made for upside-down rear wing prototype on Haas F1 car",
+      "summary": "Oliver Bearman’s 10th-place finish in Abu Dhabi wrapped up Haas’s 2026 Formula 1 season on a positive note and proved enough to fend off Audi for seventh in the constructors' championship. What went largely unnoticed, however, is that Bearman did it with a prototype of the team’s new upside-down rear wing that wasn’t initially meant to be raced. It is a curious detail because the wing ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-12T17:04:09+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/12/ipswich-newcastle-premier-league-match-report",
+      "title": "Newcastle’s lightning start piles pressure on O’Neil after Fernandez-Pardo double",
+      "summary": "It’s never a great sign when your own fans start singing, “You’re getting sacked in the morning”, and there’s an even greater sense of foreboding when they’re doing so in the seventh minute of the game. Two years to the week since Gary O’Neil was sacked as manager of Wolves – after a defeat by Ipswich – it feels as though he is teetering on the brink at Ipswich. They hadn’t won any of their previous eight games, and by the ninth minute, by which point they were three down, it was clear that run would be extended to nine and they would end the day in the relegation zone. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-12T17:01:25+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/525031/ufc-335-charles-oliveira-vs-diego-lopes-live-stream-watch-party",
+      "title": "UFC 335: Charles Oliveira vs. Diego Lopes LIVE stream watch party",
+      "summary": "MMA Fighting has a live stream watch party for UFC 335, the promotion’s final event of 2026 this Saturday at T-Mobile Arena in Las Vegas. In the main event, Charles Oliveira puts the BMF title on the line against Diego Lopes — who makes the move up to lightweight after a long run at featherweight. […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-12T17:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/fulham-vs-brentford/report/559588",
+      "title": "Lewis-Potter shines as Brentford cruise to win at Fulham",
+      "summary": "Keane Lewis-Potter impressed in front of watching England boss Thomas Tuchel as Brentford secured a comfortable 2-0 victory over Fulham.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-12T17:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/ipswich-town-vs-newcastle-united/report/559590",
+      "title": "Ipswich blown away inside 10 minutes by Newcastle",
+      "summary": "Abysmal defending inside the opening 10 minutes was all it took for Ipswich to fall to a 3-0 defeat to Newcastle as they dropped into the Premier League relegation zone.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-12T17:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo",
+      "title": "Chelsea ensure London remains royal blue",
+      "summary": "Chelsea teach London City Lionesses a bruising lesson about the top of the Women's Super League to keep bragging rights in the capital.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-12T16:36:17+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/12/sarina-wiegman-england-follow-thomas-tuchel-template-womens-world-cup-base-brazil",
+      "title": "England to follow Tuchel template at Women’s World Cup base in Brazil",
+      "summary": "Lionessess squad will fly out to games from single venue Camp close to Rio de Janeiro identified as first preference England Women will follow the travel blueprint of Thomas Tuchel’s 2026 World Cup campaign by basing themselves at a single venue throughout the World Cup and flying to their matches next summer. A delegation of Football Association staff stayed in Brazil after Friday’s draw to conduct visits of hotels and training facilities, with their initial preference understood to be for a base camp close to Rio de Janeiro. England were handed group games in the Maracanã, São Paulo and Belo Horizonte when the match schedule was confirmed on Saturday. All three cities are in the south-east of Brazil with flight times between them about one hour and a maximum distance of 400 miles. England will return to São Paulo for the last 16 if they win Group B. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-12T16:23:43+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/12/manchester-city-may-have-avoided-paying-up-to-58m-tax-analysis-suggests",
+      "title": "Manchester City may have avoided paying up to £58m tax, analysis suggests",
+      "summary": "Thinktank claims club’s £10m-a-year payments to players for ‘image rights’ were largely disguised wages Manchester City may have avoided paying as much as £58m of tax in just eight seasons, according to expert analysis. The club is facing investigations into its finances, and Andy Burnham has faced questions for the number of meetings he had with officials while he was the mayor of Greater Manchester. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-12T16:17:01+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/525656/anything-but-fighting-taco-padilla-loves-anime",
+      "title": "Anything but fighting: Taco Padilla loves anime",
+      "summary": "LAS VEGAS — UFC lightweight Chris Padilla joins José Youngs on Anything But Fighting to open up about his undying love for all things anime. Padilla (18-6-1) will look to continue his winning ways against Chase Hooper at UFC 335 in the T-Mobile Arena. In his most recent outing, ‘Taco’ choked out Nasrat Haqparast in […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-12T16:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/crwy8jl20zj1o",
+      "title": "'Every team wants to beat us' - Bronze praises Chelsea spirit",
+      "summary": "Lucy Bronze says Chelsea must maintain high standards as a 5-1 win against London City Lionesses puts them five points clear in the Women's Super League.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-12T15:45:29+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13623021/kimi-antonelli-lifts-2026-f1-drivers-championship-trophy-at-fia-awards",
+      "title": "'This is just the beginning' - Antonelli receives his Drivers' Championship trophy",
+      "summary": "Kimi Antonelli collects his 2026 F1 Drivers' Championship trophy at the FIA Awards, declaring 'this is just the beginning' as he pays tribute to the Mercedes team.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-12-12T15:36:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/ck3wg07le58do",
+      "title": "Chelsea's five-star statement win against London City",
+      "summary": "Chelsea tighten their grip on top spot in the Women's Super League with a statement victory over high-flying London City Lionesses at Stamford Bridge.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-12T15:28:40+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/f1/news/12433/13622686/kimi-antonelli-collects-drivers-championship-trophy-for-2026-f1-title-win-at-fia-awards-with-mercedes-also-crowned",
+      "title": "Antonelli collects F1 championship trophy",
+      "summary": "Kimi Antonelli was formally crowned as the 2026 world champion and collected the Drivers' Championship trophy at the end-of-year FIA Awards in Shanghai.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-12-12T15:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/525733/arman-tsarukyan-thought-ufc-was-going-to-cut-me-after-pulling-out-of-islam-makhachev-title-fight",
+      "title": "Arman Tsarukyan thought UFC was ‘going to cut me’ after pulling out of Islam Makhachev title fight",
+      "summary": "Arman Tsaryukan is confident the UFC has big plans for him, but he didn’t always feel like he had the strongest job security. Back in January 2025, Tsarukyan was a day away from stepping into the octagon to fight Islam Makhachev in the main event of UFC 311 for the lightweight title. Makhachev had previously […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-12T15:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/chelsea-women-vs-london-city-lionesses/report/575834",
+      "title": "Chelsea thrash London City to go five points clear at top of WSL",
+      "summary": "Unbeaten Chelsea thrashed London City Lionesses 5-1 in a dominant display at Stamford Bridge to move five points clear at the top of the WSL.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-12T15:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/12/chelsea-london-city-lionesses-wsl-match-report",
+      "title": "Ruthless Chelsea thrash London City 5-1 and pull clear at top of WSL table",
+      "summary": "Rivalry? What rivalry? There had been a huge buildup to the meeting of the league leaders, Chelsea, the WSL old guard, and the new pretenders to the throne, third-placed London City Lionesses. It had been heavily marketed as the big new London rivalry; we were told that the capital isn’t big enough for the both of them. That was perhaps premature. London City Lionesses have had a hugely impressive start to their second season in the top flight and their squad boasts some of the world’s best talent, not least the three-time Ballon d’Or winner Alexia Putellas, who was this week named as No 1 on the Guardian’s top 100 female footballers list , but they were blown away here. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-12T14:55:38+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/hamilton-rules-out-following-alonso-and-verstappen-into-non-f1-competition/10882449",
+      "title": "Hamilton rules out following Alonso and Verstappen into non-F1 competition - for now",
+      "summary": "The Formula 1 season is particularly long these days – far too long according to many drivers – but that does not stop some of them from venturing outside the pinnacle of motorsport. Fernando Alonso will contest the Dakar Rally for the second time in his career in January, while Max Verstappen will compete in the Rolex 24 at Daytona, which, following the Nurburgring 24 Hours, will mark his ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-12T14:00:02+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/boxing/525920/eddie-hearn-rips-dana-whites-early-fury-vs-joshua-exit-the-arrogance-is-unbelievable",
+      "title": "Eddie Hearn rips Dana White’s early Fury vs. Joshua exit: ‘The arrogance is unbelievable’",
+      "summary": "Eddie Hearn got the last word in his Dana White feud Friday night. After Anthony Joshua won a majority decision against Tyson Fury to win the WBA super heavyweight title, Hearn offered his opinion on White’s early exit from his front row seats at the Principality Stadium in Cardiff, Wales. “I think the jet had […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-12T14:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/525638/ufc-335-predictions",
+      "title": "UFC 335 predictions",
+      "summary": "Can Charles Oliveira and Diego Lopes close out the UFC’s year with a bang? The UFC 335 main event sees Oliveira defend his “BMF” belt against Lopes in a matchup that feels more like a contractual obligation than a highly anticipated grudge match. Nevertheless, Oliveira remains one of MMA’s all-time great finishers—even coming off of […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-12T13:00:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/live-blog/11095/13622874/stoke-vs-west-brom-live-championship-match-updates-score-stream-and-free-highlights",
+      "title": "Boro go top after Wolves held; Cardiff thrash Southampton - EFL highlights",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-12T12:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13622700/man-utd-director-of-football-mauricio-pochettino-willing-to-help-as-paul-mitchell-and-dougie-freedman-emerge-as-frontrunners",
+      "title": "Pochettino 'open to helping' with Man Utd director of football search",
+      "summary": "Manchester United head coach Mauricio Pochettino says he is open to having an input in the club's search for a new director of football, insisting his role extends beyond coaching the first team.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-12T12:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/mclaren-questions-consistency-in-right-of-review-rejection/10882429",
+      "title": "McLaren questions consistency in response to rejected right of review",
+      "summary": "McLaren has acknowledged the FIA rejecting its right of review of Lando Norris's five-second penalty at the Formula 1 Abu Dhabi Grand Prix - but has raised two lingering questions on stewarding consistency. On Friday, the FIA stewards handled McLaren's right of review petition against the Briton’s penalty, which lost him fourth to George Russell and cost McLaren enough points to slip behind ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-12T11:40:02+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/f1/news/12433/13622908/mclaren-unsuccessful-in-bid-to-overturn-lando-norris-abu-dhabi-grand-prix-penalty",
+      "title": "McLaren bemoan 'unanswered questions' as Norris penalty review rejected",
+      "summary": "McLaren's bid to overturn Lando Norris' time penalty at the season-ending Abu Dhabi Grand Prix has been unsuccessful.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-12-12T09:06:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/red-bull-retains-third-in-f1-standings-as-mclaren-right-of-review-is-rejected/10882392",
+      "title": "Red Bull retains third in F1 standings as McLaren's right of review is rejected",
+      "summary": "McLaren has lost its bid to overturn a five-second penalty for Lando Norris at the Abu Dhabi Grand Prix - so Red Bull has retained third in the 2026 Formula 1 constructors' championship. Norris finished fourth at Yas Marina last Sunday but was penalised for cutting the Turn 6-7 chicane, while defending from George Russell on the inside late on. The Mercedes driver therefore jumped up to ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-12T09:03:53+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw33gygd82nyo",
+      "title": "Is teenage superstar Lamine Yamal at risk of burnout?",
+      "summary": "Barcelona and Spain have a generational talent in Lamine Yamal, but a growing list of fitness problems and a huge workload are raising questions about how carefully his career is being managed.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-12T08:31:45+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqgm3kgm4vxko",
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-12T07:01:02+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmwy8j40x5ljo",
+      "title": "Tottenham boost European hopes with narrow win over Charlton",
+      "summary": "Tottenham moved level on points with London City Lionesses in the Champions League qualification spots with a needlessly narrow home win over Women's Super League bottom side Charlton.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-12T06:21:26+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/crjeqj0plw9qo",
+      "title": "Arsenal hit four in win over Everton",
+      "summary": "Taylor Hinds scored a stunning individual goal before Alessia Russo hit a double as Arsenal began life after Renee Slegers with an impressive Women's Super League victory at Everton.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-12T06:18:26+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/12/saudi-arabia-2034-world-cup-climate-crisis",
+      "title": "Saudi Arabia 2034 will be the Climate World Cup, and the heat is already rising | Barney Ronay",
+      "summary": "The first of 14 new venues has been completed this week – and it is a telling irony that it is called the Aramco Stadium Have you noticed the way language becomes more clinical and obscure when things are, for want of a better phrase, turning to crap? Suddenly you’re being called “sir”. My advice is try not to be called “sir” ever, particularly in the US, where this basically means you’re about to be Tasered in the head while someone films you and puts it on YouTube. You might be in a hospital bed and suddenly a strangely formal language is being used. The doctor is explaining in a soft voice that you’re getting tired now, and you think, yeah, fine, I can just have a nap and watch Super Sunday, until slowly you start to realise he’s just told you you’re going to die, that the figure at the back of the room isn’t here to give you a blancmange, he’s holding a scythe and doing the “cut” gesture with his horrible bony hand. You know those times? Great times. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-12T06:00:33+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/525699/ufc-335-results-oliveira-vs-lopes",
+      "title": "UFC 335 Results: Oliveira vs. Lopes",
+      "summary": "MMA Fighting has UFC 335 results for the Oliveira vs. Lopes fight card, live blogs for the entire main card, from T-Mobile Arena in Las Vegas on Saturday night. In the main event, BMF champion Charles Oliveira puts his belt on the line against Diego Lopes in a lightweight contest. Oliveira and Lopes have both […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-12T05:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/boxing/525887/200-million-hugging-contest-pros-react-to-anthony-joshua-decision-over-tyson-fury",
+      "title": "‘$200 million hugging contest’: Pros condemn Anthony Joshua’s decision over Tyson Fury",
+      "summary": "Anthony Joshua and Tyson Fury finally get into the ring together, and a lot of fans feel that it wasn’t worth the wait. For over a decade, Fury and Joshua circled each other as potential opponents. Both were British heavyweight boxing champions, and perfect foils to one another, but somehow the bout never materialized. That […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-12T03:36:24+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/boxing/525799/anthony-joshua-dominates-tyson-fury-over-12-rounds-in-lackluster-fight",
+      "title": "Anthony Joshua dominates Tyson Fury over 12 rounds in lackluster fight",
+      "summary": "Anthony Joshua settled his rivalry with Tyson Fury in a fight that looked like it happened a decade too late. After years of anticipation, the British heavyweights failed to deliver an exciting fight with the Cardiff crowd letting them hearing numerous times during the 12 round affair. Joshua was far more active and Fury was […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-12T03:06:11+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/live-results-scorecards-fury-vs-joshua",
+      "title": "Final Results & Scorecards | Fury vs Joshua",
+      "summary": "Results, Scorecards, Highlights, And More From Fury vs Joshua, From Principality Stadium In Cardiff, Wales On Friday, December 11. Live Only On Netflix. Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-12T01:59:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
       "url": "https://www.formula1.com/en/latest/article/the-most-expensive-f1-cars-ever-sold-at-auction-as-mclarens-2027-challenger-fetches-over-9m.2ticQwHBEha3sE4AfNJFgy",
       "title": "McLaren sells future 2027 Formula 1 car at auction for over $9m",
       "summary": "McLaren have sold one of their 2027 Formula 1 cars for more than $9m at auction, despite the car not yet being built. We look back at some of the most expensive F1 cars ever sold.",
@@ -99,6 +729,16 @@
       "first_seen": "2026-12-11T22:49:15.389837+00:00"
     },
     {
+      "url": "https://www.theguardian.com/football/2026/dec/11/womens-world-cup-2027-draw-group-by-group-analysis",
+      "title": "Women’s World Cup draw: group-by-group analysis for the 2027 tournament",
+      "summary": "How each team qualified, who will be favourites to progress to the knockout stage and which games to look out for Brazil begin their World Cup campaign at the Maracanã against 2023 co-hosts New Zealand and the draw has been kind to the host nation. North Korea present a bit of an unknown challenge. They did not enter the 2023 edition of the tournament, failed to qualify for the 2019 World Cup and were denied entry to qualifying for the 2015 World Cup after several players failed doping tests. However, after a 2-1 loss to Australia in the quarter-finals of the Asian Cup they beat Chinese Taipei in a play-in match to earn their place in Brazil. Austria and El Salvador will contest an intercontinental playoff to complete Group A. Brazil’s prospect of progression is strong and will hopefully convince Marta to head to her seventh World Cup at 41. Can Brazil go all the way? They have a talented squad and if they can feed off the likely big and vocal home support then anything is possible. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-11T22:42:40+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
       "url": "https://www.bbc.co.uk/sport/football/articles/cwly4e4zn48yo",
       "title": "Man City & Liverpool eye Kayode - Saturday's gossip",
       "summary": "Brentford defender Michael Kayode a target for Liverpool and Manchester City, Barcelona are getting cold feet over a move for City striker Erling Haaland, Newcastle ready to offload forward Yoane Wissa, plus more.",
@@ -107,6 +747,16 @@
       "published": "2026-12-11T22:11:22+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-11T22:49:15.389837+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sounds/play/p0pstq9r",
+      "title": "BBC Women's Football Weekly",
+      "summary": "Ellen White and Ben Haines react to the Brazil 2027 World Cup draw!",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-11T22:08:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-12T21:30:06.505292+00:00"
     },
     {
       "url": "https://www.bbc.co.uk/sport/football/articles/cq9vw4n2g01po",
