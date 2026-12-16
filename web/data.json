@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-16T16:39:38.495597+00:00",
+  "generated_at": "2026-12-16T23:44:07.295242+00:00",
   "stats": {
-    "total": 3797,
+    "total": 3833,
     "categories": {
-      "football": 2471,
-      "formula1": 728,
-      "ufc": 598
+      "football": 2493,
+      "formula1": 734,
+      "ufc": 606
     },
     "priorities": {
-      "HIGH": 1310,
-      "LOW": 2060,
-      "MEDIUM": 427
+      "HIGH": 1324,
+      "LOW": 2078,
+      "MEDIUM": 431
     },
     "sources": 8,
-    "last_scan": "2026-12-16T16:39:36.663733+00:00",
-    "last_scan_new": 47,
+    "last_scan": "2026-12-16T23:44:05.745504+00:00",
+    "last_scan_new": 36,
     "last_scan_errors": 0
   },
   "articles": [
@@ -27,6 +27,356 @@
       "published": "2026-12-25T15:36:25+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-09T19:54:10.868461+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/ferrari-ceo-benedetto-vigna-reveals-launch-date-and-name-of-2027-challenger.1NgILRLBj14c3CQuhAiMQk",
+      "title": "Ferrari reveal launch date and name of 2027 challenger",
+      "summary": "The launch date and name for Ferrari's 2027 challenger has been revealed.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-12-16T23:44:05.745504+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/ferrari-name-key-qualities-required-for-new-team-principal.3em0QYxwGAoJ9fRkTkANBe",
+      "title": "Ferrari name key qualities required for new Team Principal",
+      "summary": "Ferrari’s CEO and interim Team Principal Benedetto Vigna has addressed the media for the first time since the shock departure of Fred Vasseur on Monday.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-12-16T23:44:05.745504+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/the-ultimate-f1-gift-guide-for-2026-the-best-christmas-presents-for-every-type-of-fan.2KNzqLefQm5nd2cpS1SFUD",
+      "title": "The ultimate F1 Christmas gift guide for 2026",
+      "summary": "From official teamwear and LEGO sets to replica helmets, racing games and unforgettable Grand Prix experiences, we've rounded up a selection of gifts for the F1 fans in your life.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-16T23:44:05.745504+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o",
+      "title": "Man Utd target Schlotterbeck move - Thursday's gossip",
+      "summary": "Manchester United targeting move for Borussia Dortmund defender Nico Schlotterbeck, Arsenal yet to start contract talks with Kai Havertz and Martin Odegaard, plus more.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-16T23:24:15+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-16T23:44:05.745504+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13624655/trey-nyoni-could-be-liverpools-no-6-for-next-decade-after-outstanding-performance-vs-bournemouth-says-jamie-redknapp",
+      "title": "Redknapp: Nyoni could be Liverpool's No 6 for next decade",
+      "summary": "Jamie Redknapp believes Trey Nyoni is already making himself \"almost indispensable\" in the Liverpool midfield and has tipped the teenager to establish himself as the club's No 6 for the next decade.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-16T23:11:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-16T23:44:05.745504+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/526762/ufc-337-adds-slew-of-new-fights-to-sean-strickland-vs-nassourdine-imavov-2-card",
+      "title": "UFC 337 adds slew of new fights to Sean Strickland vs. Nassourdine Imavov 2 card",
+      "summary": "UFC 337 is rounding into shape. In February, the world’s leading MMA promotion returns to Orlando for UFC 337 at the Kia Center, headlined by a middleweight title fight between Sean Strickland and Nassourdine Imavov. And on Wednesday, the promotion announced a slew of new fights for the undercard. A previously reported middleweight fight between […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-16T23:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-16T23:44:05.745504+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13624651/xxxx-paper-talk",
+      "title": "Papers: Man Utd make Dortmund defender prime January target",
+      "summary": "The top stories and transfer rumours from Thursday's newspapers...",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-16T23:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-16T23:44:05.745504+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/16/manchester-city-austria-vienna-womens-champions-league-match-report",
+      "title": "Shaw helps see off Austria Vienna but Manchester City must settle for WCL playoffs",
+      "summary": "Manchester City had to settle for a playoff spot despite concluding the league phase in the Women’s Champions League with a solid victory over Austria Vienna, as wins for Bayern Munich and Chelsea ensured that City narrowly missed out on a top-four finish and automatic progression to the quarter-finals. Goals from Khadija Shaw and Carlotta Wamser either side of half-time were enough to put Manchester City in control and Mary Fowler’s late third sealed the win and a sixth-placed finish, just one point off the top four, and they will contest a playoff in February against one of the two lowest-ranked qualifiers. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-16T22:02:35+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-16T23:44:05.745504+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/oud-heverlee-leuven-ladies-vs-chelsea-women/report/578281",
+      "title": "Chelsea emphatically secure WCL quarters spot with big win in Belgium",
+      "summary": "Chelsea sealed an automatic spot in the Women's Champions League quarter-finals with an emphatic 4-0 win at OH Leuven to finish third in the league phase standings.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-16T22:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-16T23:44:05.745504+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/inter-milan-women-vs-arsenal-women/report/578279",
+      "title": "Russo nets hat-trick as Arsenal secure spot in WCL knockout play-offs",
+      "summary": "Alessia Russo scored a hat-trick as Arsenal ended the league phase of the Women's Champions League in style with a 6-1 win at Inter Milan.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-16T22:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-16T23:44:05.745504+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/manchester-city-women-vs-austria-wien-women/report/578280",
+      "title": "Man City drop into WCL play-offs despite Austria Wien victory",
+      "summary": "Man City dropped into the Women's Champions League play-offs for a place in the quarter-finals despite a 3-0 win over Austria Wien at the Joie Stadium.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-16T22:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-16T23:44:05.745504+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/16/liverpool-bournemouth-carabao-cup-quarter-final-match-report",
+      "title": "Muñoz at the double as Liverpool sweep aside Bournemouth to reach Carabao Cup semis",
+      "summary": "Frustrations that had built up over several weeks were vented in 22 ­minutes at Anfield as Liverpool reached the League Cup semi-finals for a 21st time. Andoni Iraola’s former club Bournemouth picked the wrong night for a reunion and were picked apart by an opponent rediscovering their scoring touch. Liverpool plundered as many goals in one vibrant display – in the space of 22 minutes either side of the interval, to be exact – as in their previous five matches combined to deny Bournemouth a place in the last four for the first time. James McConnell opened his Liverpool account with an excellent finish and Trey Nyoni produced an even better one to sandwich two goals by Víctor Muñoz. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-16T21:58:46+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-16T23:44:05.745504+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/liverpool-vs-bournemouth/report/579050",
+      "title": "Munoz scores twice to help Liverpool into Carabao Cup semi-finals",
+      "summary": "Victor Munoz scored twice as Liverpool’s young guns delivered in an entertaining 4-2 win over Bournemouth in the quarter-final of the Carabao Cup at Anfield.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-16T21:57:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-16T23:44:05.745504+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/16/crystal-palace-sunderland-carabao-cup-quarter-final-match-report",
+      "title": "Crystal Palace’s Quinten Timber fells Sunderland to book Carabao Cup semi-final",
+      "summary": "This was billed as the game that neither side really wanted to win. Crystal Palace’s reward for doing so is a place in the last four of the League Cup for the first time in 15 years and the opportunity to dream of winning yet another piece of silverware to go with their FA Cup and Conference League triumphs in the last two seasons. But, as Thomas Frank had pointed out beforehand, it also means the Premier League’s bottom side now face what the Palace manager described as the “horrendous” prospect of adding another two games to their already hectic schedule. His counterpart, Régis Le Bris, will not mind that Sunderland failed to reach the semi-finals for the first time since losing to Manchester City in the 2014 final if his side can overcome Palace in Sunday’s relegation six-pointer at the Stadium of Light. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-16T21:41:46+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-16T23:44:05.745504+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/crystal-palace-vs-sunderland/report/579048",
+      "title": "Timber stunner sends Palace past Sunderland into Carabao Cup semis",
+      "summary": "Crystal Palace secured back-to-back victories for the first time since September as Quinten Timber's stunning strike sealed a 1-0 win over Sunderland and a place in the Carabao Cup semi-finals.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-16T21:36:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-16T23:44:05.745504+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/ufc-brings-sports-diplomacy-military-engagement-and-youth-outreach-bahrain",
+      "title": "UFC Brings Sports Diplomacy, Military Engagement And Youth Outreach To Bahrain",
+      "summary": "Sean Sharaf and Eryk Anders joined U.S. Marines, Bahrain’s Royal Guard and local youth as part of a historic partnership with the U.S. Department of State’s Sports Envoy Program Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-16T21:17:21+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-16T23:44:05.745504+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/526735/maycee-barber-takes-on-carli-judice-at-ufc-337",
+      "title": "Maycee Barber takes on Carli Judice at UFC 337",
+      "summary": "UFC 337 continues to add fights. On Wednesday, the UFC announced that a women’s flyweight matchup between Maycee Barber and Carli Judice is joining the slate for the second numbered event of 2027, which takes place on Feb. 20 at Kia Center in Orlando, Fla. A previously reported middleweight matchup between Caio Borralho and Gregory […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-16T21:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-16T23:44:05.745504+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13624564/cristiano-ronaldo-al-nassr-forward-reaches-990-career-goals-with-saudi-pro-league-double-or-is-it-991",
+      "title": "Ronaldo reaches 990 career goals in Al Nassr win – or is it 991?",
+      "summary": "Cristiano Ronaldo is edging closer and closer to hitting the incredible 1,000-goal milestone - but there's now uncertainty over how many he has scored.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-16T21:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-16T23:44:05.745504+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/526750/dana-white-not-sold-conor-mcgregor-actually-comes-back-for-another-fight",
+      "title": "Dana White not sold Conor McGregor actually comes back for another fight",
+      "summary": "Conor McGregor’s comeback in July was ruined just seconds into his fight against Max Holloway after the Irish superstar suffered a freak knee injury that tore his ACL and forced him into surgery. Since that time, McGregor is adamant that he’s recovering with plans to return to the UFC in 2027 and he’s already aiming […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-16T20:01:12+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-16T23:44:05.745504+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/16/intercontinental-cup-football-powerbrokers-doha-paris-saint-germain-psg-mamelodi-sundowns",
+      "title": "Intercontinental Cup masks real game played by football’s powerbrokers in Doha",
+      "summary": "Paris Saint-Germain beat Mamelodi Sundowns 2-0 to end a week that gave glimpses of football’s past and future On a stage in the outer reaches of Doha, Gianni Infantino handed over a gold‑finished trophy. If that rings a bell, the throwbacks largely ended there. This time there was no Salt Bae to defile the party , no Lionel Messi to crown a lifetime’s work . Instead Marquinhos did a moderate impression of somebody thrilled to lift the Intercontinental Cup and Paris Saint-Germain, snug in their home from home, could add volume to the bulk of evidence that they sit supreme in this curious chapter of football history. They had beaten Mamelodi Sundowns , the African champions, 2-0 thanks to slickly worked goals from Ferran Torres and Quentin Ndjantou. Behind the north end a bank of PSG ultras celebrated going global, just as they had in the same place 12 months ago. Villa Park last week , Qatar’s fifth-largest venue the next. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-16T20:00:11+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-16T23:44:05.745504+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/ufc-returns-orlando-action-packed-card",
+      "title": "UFC RETURNS TO ORLANDO WITH ACTION-PACKED CARD",
+      "summary": "FEATURED BOUTS: UFC MIDDLEWEIGHT CHAMPIONSHIP (#C) SEAN STRICKLAND vs (#3) NASSOURDINE IMAVOV | WELTERWEIGHT JORGE MASVIDAL vs MIKE PERRY Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-16T20:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-16T23:44:05.745504+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq772p22dlkgo",
+      "title": "Vrancken demands 'top level' as Hearts enter defining four days",
+      "summary": "Wouter Vrancken urges Hearts to deliver their best performance of the season in their must-win Conference League decider against Pafos as they enter a potentially season-defining four-day spell.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-16T19:54:15+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-16T23:44:05.745504+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/ufc-partners-brands-and-nonprofit-organizations-support-youth-and-veterans-part-ufc-334-fight",
+      "title": "UFC Partners With Brands And Nonprofit Organizations To Support Youth And Veterans As Part Of UFC 334 Fight Week",
+      "summary": "",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-16T19:30:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-16T23:44:05.745504+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/526730/ufc-returns-to-london-for-fight-night-event-in-march",
+      "title": "UFC returns to London for Fight Night event in March",
+      "summary": "Once again, the UFC is headed back to London. On Wednesday, the world’s leading MMA promotion announced its return to London for a Fight Night event on March 20 at the O2 Arena. The March trip to London has become a promotional staple for the UFC, with the 2027 fight card marking the third consecutive […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-16T18:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-16T23:44:05.745504+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmz6q559xn6xo",
+      "title": "Watford owner Pozzo in talks to sell Championship club",
+      "summary": "Watford owner Gino Pozzo is in advanced talks over a takeover that would see his family's 14-year ownership come to an end.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-16T17:59:05+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-16T23:44:05.745504+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c962pyy8rz3ko",
+      "title": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
+      "summary": "Former Senegal boss Pape Thiaw says a sense of \"injustice\" and safety concerns for his players were the reasons he called his side off the pitch in the Afcon 2025 final.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-16T17:57:44+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-16T23:44:05.745504+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/16/some-football-clubs-have-looked-to-profit-from-associated-charities-report-claims",
+      "title": "Some football clubs have looked to profit from associated charities, report claims",
+      "summary": "Concerns over charges to charities and transparency Calls for independent regulator to become involved Some clubs have been seeking to make money from their associated charities, a report has claimed, prompting calls for the independent football regulator to bring the charity sector under its supervision. The vital role that football club charities (FCCs) play in England and Wales is outlined in a report by a team of sports lecturers at Liverpool John Moores University published on Wednesday. It shows how, amid the cost of living crisis and cuts to social care, local communities have become increasingly reliant on FCCs for public services such as dementia care, dental care, homelessness, cancer aftercare, food banks, social isolation and crime reduction programmes. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-16T17:56:32+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-16T23:44:05.745504+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cx7v2p2zj851o",
+      "title": "Clubs set to agree £220m Scottish Premiership TV rights deal",
+      "summary": "Clubs could agree to the proposed six-year agreement with Sky Sports and Premier Sports in the coming days.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-16T17:52:08+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-16T23:44:05.745504+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/16/arsenal-women-nick-cushing-head-coach-denver-summit",
+      "title": "Arsenal Women agree deal to take Nick Cushing from Denver Summit as head coach",
+      "summary": "Cushing poised to take charge after winter break He won WSL with Manchester City in 2016 Arsenal Women have agreed a deal with ­Denver Summit that will allow Nick Cushing to become their head coach. The Englishman has a contract until 2028 with the NWSL side but it is understood that Arsenal have agreed to pay the release clause, which sources have described as a “very substantial fee” for the ­women’s game, and the 42-year-old coach is poised to take over after the winter break in the Women’s Super League. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-16T17:17:47+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-16T23:44:05.745504+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/16/mauricio-pochettino-horse-racing-bug-rock-of-gibraltar-manchester-united-fans",
+      "title": "Pochettino’s horse racing venture revives Manchester United’s Rock Of Gibraltar ghosts",
+      "summary": "Old Trafford head coach becomes a racehorse part-owner Ferguson fallout over horse began club’s precipitous slide Manchester United managers and high-end racehorses have proved to be a volatile mix in the past, so as the club’s fans face up to the possibility that they will prop up the Premier League at Christmas, there may be mixed feelings about the news that Mauricio Pochettino, United’s head coach, has taken his first steps into horse racing. The Argentinian has agreed to head a racing and breeding syndicate but it is the toxic fallout from Sir Alex Ferguson’s co-ownership of Rock Of Gibraltar, a multiple Group One and Classic winner in 2002, that still haunts the memories of many of the team’s fans. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-16T17:11:03+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-16T23:44:05.745504+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/5pm-gmt-what-ferrari-wants-in-its-next-team-principal-we-need-leadership-not-big-names/10883324",
+      "title": "What Ferrari wants in its next team principal: \"We need leadership, not big names\"",
+      "summary": "Benedetto Vigna may only be the interim boss of the Ferrari Formula 1 outfit, but he looked very much at home in the seat Fred Vasseur occupied until last Monday. At Ferrari's traditional Christmas media lunch in Maranello, Vigna wanted to express his gratitude to the Frenchman before settling into a long media session. A new team principal will be named, but the impression is that Vigna, who ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-16T17:03:19+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-16T23:44:05.745504+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/5pm-gmt-ferrari-reveals-name-and-launch-date-for-2027-f1-car/10883314",
+      "title": "Ferrari reveals name and launch date for 2027 F1 car",
+      "summary": "Ferrari has christened its 2027 Formula 1 challenger the SF-27, following the naming tradition of this year's car, with a launch set for 17 February in Maranello. The Italian marque’s CEO Benedetto Vigna revealed the name and launch date at Ferrari's annual Christmas lunch with select media, including Autosport, at the Scuderia's headquarters in Maranello. F1 is holding its second mass ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-16T17:00:02+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-16T23:44:05.745504+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/526700/jacqueline-cavalcanti-avoids-injury-in-ufc-335-loss-blasts-kayla-harrison-michelle-montague-for-absolutely-ridiculous-post-fight-mocking",
+      "title": "Jacqueline Cavalcanti avoids injury in UFC 335 loss, blasts Kayla Harrison, Michelle Montague for ‘absolutely ridiculous’ post-fight mocking",
+      "summary": "Jacqueline Cavalcanti left the octagon at UFC 335 thinking she had a broken arm or torn ligament after Michelle Montague finished her with a kimura on Dec. 12, but further exams showed no actual damage to her right arm. Cavalcanti had a doctor appointment Monday in Las Vegas and test results came back Tuesday night, […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-16T17:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-16T23:44:05.745504+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/cadillac-f1-owners-cleared-from-criminal-investigation-in-united-states/10883315",
+      "title": "Cadillac F1 owners cleared from criminal investigation in United States",
+      "summary": "Cadillac Formula 1 shareholder Mark Walter is no longer the subject of an investigation into potential fraud between his insurance companies. The 66-year-old American faced a class-action lawsuit filed in the U.S. District Court for the Southern District of Florida in September. Said complaint alleged that Walter used his organisations - TWG Global, alongside Delaware Life Insurance and ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-16T16:49:01+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-16T23:44:05.745504+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwr5gy9ne006o",
+      "title": "Does being bottom of Premiership at Christmas mean you're doomed?",
+      "summary": "Three quarters of the Scottish Premiership are in the fight for Europe and the one to avoid relegation. But how do they stand as Christmas looms?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-16T16:40:52+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-16T23:44:05.745504+00:00"
     },
     {
       "url": "https://www.formula1.com/en/latest/article/it-was-a-big-relief-why-antonelli-felt-his-first-win-was-like-unlocking-a-new-video-game-level.3Q2AYUIWDAmXXuRTp3f8M2",
@@ -97,6 +447,16 @@
       "published": null,
       "priority": "LOW",
       "first_seen": "2026-12-16T16:39:36.663733+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13624523/matheus-cunha-confidence-issues-behind-man-utds-nightmare-season-but-we-can-win-at-arsenal",
+      "title": "Cunha: Mindset is holding Man Utd back - but we can beat Arsenal",
+      "summary": "Manchester United forward Matheus Cunha believes self-doubt is behind the club's nightmare season but insists they are \"completely capable\" of upsetting Premier League leaders Arsenal at the Emirates on Sunday.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-16T16:20:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-16T23:44:05.745504+00:00"
     },
     {
       "url": "https://www.bbc.co.uk/sport/football/articles/cm0ev00gwz47o",
