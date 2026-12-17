@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-17T12:17:58.170221+00:00",
+  "generated_at": "2026-12-17T21:44:57.615956+00:00",
   "stats": {
-    "total": 3873,
+    "total": 3921,
     "categories": {
-      "football": 2518,
-      "formula1": 748,
-      "ufc": 607
+      "football": 2554,
+      "formula1": 751,
+      "ufc": 616
     },
     "priorities": {
-      "HIGH": 1337,
-      "LOW": 2102,
-      "MEDIUM": 434
+      "HIGH": 1346,
+      "LOW": 2138,
+      "MEDIUM": 437
     },
     "sources": 8,
-    "last_scan": "2026-12-17T12:17:56.816331+00:00",
-    "last_scan_new": 40,
+    "last_scan": "2026-12-17T21:44:56.232887+00:00",
+    "last_scan_new": 48,
     "last_scan_errors": 0
   },
   "articles": [
@@ -27,6 +27,436 @@
       "published": "2026-12-25T15:36:25+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-09T19:54:10.868461+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/behind-the-scenes-of-the-ferrari-media-summit-that-came-days-after-vasseurs-departure.5tzRAftMbNnAGiBueUe6Et",
+      "title": "Inside the Ferrari media summit days after Vasseur’s departure",
+      "summary": "F1.com takes you behind the scenes of Ferrari’s annual media lunch, which in 2026 came just days after Team Principal Fred Vasseur’s resignation.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/live/2026/dec/17/fleetwood-town-v-everton-carabao-cup-quarter-final-live",
+      "title": "Fleetwood Town v Everton: Carabao Cup quarter-final – live",
+      "summary": "⚽ Carabao Cup updates from the 8pm GMT kick-off ⚽ Fleetwood hunt another giantkilling | Email Michael ⚽ Follow it live – Panathinaikos v Brighton, Ajax v Getafe Here come the teams! The two teams emerge out of a very narrow tunnel – reminiscent of Arsenal’s Highbury – to a flurry of pyrotechnics. It’s Fleetwood v Everton, red versus blue, and it’s coming next. I’m sure David Moyes would have liked to have rested Thierno Barry, given he is the only first-team striker at the club. But standing at 6ft5in, he is an ideal target man for the visitors. Surely Everton will sign another forward in January, even if it’s just as a back up to Barry, who has been excellent this season. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-17T21:39:26+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/live/2026/dec/17/conference-league-phase-finale-clockwatch-live-updates",
+      "title": "Panathinaikos v Brighton, Ajax v Getafe: Conference League: league phase finale – live",
+      "summary": "⚽ Updates from the 18-game finale (8pm GMT kick-offs) ⚽ Live scores | The Football Daily awards | Email Sarah ⚽ Fleetwood v Everton: Carabao Cup quarter-final – live The Conference League is not the only bit of football happening this evening, Fleetwood Town are taking on Everton in an EFL Cup quarter-final. You can keep up to date: Kuopion Palloseura (KuPS) are the only club who have already been knocked out of the Conference League as they have just one point, making it mathematically impossible for them to reach the playoff spots. Others will be fighting for their survival today and those clubs currently in the elimination spots are: Getafe CSKA Sofia Saburtalo Hearts Pafos Borac Thun Inter Club d’Escaldes Riga Lincoln Red Imps Kaunas Žalgiris Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-17T21:38:14+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cmewvv8eq9w7o",
+      "title": "Former Spartans manager charged over alleged sexual offences",
+      "summary": "Dougie Samuel left his role at Edinburgh-based club Spartans in September following \"allegations of misconduct\".",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-17T21:29:23+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm9d77xzz644o",
+      "title": "Man Utd target defender Simakan - Friday's gossip",
+      "summary": "Manchester United target defender Mohamed Simakan, but are likely to miss out on Jean-Philippe Mateta, while Juventus are also keen on Mateta, and Mateo Kovacic is on AC Milan's radar.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-17T21:24:52+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/526867/khamzat-chimaev-not-interested-in-ufc-337-backup-role-for-strickland-vs-imavov-2-thats-my-belt",
+      "title": "Khamzat Chimaev not interested in UFC 337 backup role for Strickland vs. Imavov 2: ‘That’s my belt’",
+      "summary": "LONG ISLAND, N.Y—Khamzat Chimaev has no plans to be at UFC 337 because he expects Sean Strickland or Nassourdine Imavov to come to him. Strickland defeated Chimaev via split decision this past May to not only claim the UFC middleweight title, but also hand “Borz” his first loss. Though Chimaev expressed interest in an immediate […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-17T21:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa",
+      "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
+      "summary": "Mikel Arteta would like to add another attacker Leipzig ‘will keep Antonio beyond winter window’ Arsenal face a significant obstacle in their pursuit of the RB Leipzig winger Antonio Nusa, with the German club making it clear the Norway international will not leave during the January transfer window. Mikel Arteta would like to add another attacker to his squad as the club attempt to win back-to-back league titles for the first time since the 1930s. Arsenal have identified Nusa, who has scored 10 goals and provided nine assists for Leipzig this season in all competitions, as a target due to his creativity and pace after allowing Gabriel Martinelli to leave for Saudi Arabia in the summer and not replacing the Brazilian. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-17T20:14:44+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13625052/paul-ince-former-england-midfielder-charged-with-assaulting-police-officer-and-motoring-offences",
+      "title": "Ince charged with assaulting police officer and motoring offences",
+      "summary": "Former footballer Paul Ince has been charged with assaulting a police officer and motoring offences.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-17T20:08:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/526826/video-israel-adesanya-shares-emotional-reaction-after-5th-straight-loss-at-ufc-saudi-arabia-eyes-next-opponent",
+      "title": "Video: Israel Adesanya shares emotional reaction after 5th straight loss at UFC Saudi Arabia, eyes next opponent",
+      "summary": "Israel Adesanya made up his mind quickly that his latest loss would not mark the end of his storied career. The main event of UFC Saudi Arabia saw Adesanya suffer a fifth consecutive defeat as he dropped a decision to short-notice replacement Roman Kopylov. Adesanya hasn’t won a fight since April 2023, though he managed […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-17T20:00:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/17/matt-turner-interview-mls-cup-usmnt-new-england-revolution",
+      "title": "‘Decisions were made’: Matt Turner on the dream of winning MLS Cup and his USMNT snubs",
+      "summary": "The New England Revolution goalkeeper is back at the club where he made his name, playing better than ever even with his international career in limbo New England Revolution goalkeeper Matt Turner sat alone in a cramped, subterranean office at BC Place in Vancouver, dutifully meeting a procession of media members. It’s the kind of car-wash-style setup common to big events – Turner and his Revs will seek their first MLS Cup on Friday as they meet the Whitecaps, who will be doing the same. In conversation as on the field, Turner uses his hands. As he offered his thoughts on the task ahead, the ring finger on one of those hands seemed to stand out. It was emblazoned with – a little crudely – a blue-and-white soccer ball. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-17T19:41:44+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo",
+      "title": "Two men charged as Spurs' Udogie allegedly threatened with gun",
+      "summary": "A football agent is one of two men to be charged by police after Tottenham defender Destiny Udogie is allegedly threatened with an imitation gun.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-17T19:24:16+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/panathinaikos-vs-brighton-and-hove-albion/live/577989",
+      "title": "Panathinaikos peg back Brighton as Pellistri nets LIVE!",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-17T18:51:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/17/police-called-after-masked-man-invades-bayern-munichs-training-ground",
+      "title": "Police called after masked man invades Bayern Munich’s training ground",
+      "summary": "He is barefoot and demands to speak to Joshua Kimmich He ‘had a firelighter in his hand’ according to reports Police, fire services and an ambulance were at Bayern Munich’s training ground on Thursday after a masked man climbed a floodlight and reportedly demanded to speak to Joshua Kimmich. Sky Sport News in Germany broadcast footage showing a masked man with no shoes at least 10 metres up the floodlight overlooking the field where the Bayern players had been training. The reporter Torben Hoffmann said the man “absolutely wanted to speak to Joshua Kimmich”, and that the midfielder and the Bayern head coach, Vincent Kompany, had attempted to talk him down. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-17T18:33:56+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/fleetwood-town-vs-everton/live/579049",
+      "title": "Barry gets his second to put Everton in control at Fleetwood LIVE!",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-17T18:30:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/526767/malcolm-wellmaker-hopeful-ufc-gives-him-one-more-shot-after-fight-of-the-night-performance-on-short-notice",
+      "title": "Malcolm Wellmaker hopeful UFC gives him one more shot after Fight of the Night performance on short notice",
+      "summary": "Malcolm Wellmaker didn’t get the result he wanted at UFC 335 as he dropped a split decision to John Yannis after accepting the fight on just a week’s notice. Unfortunately that served as his fourth loss in a row following a blistering start to his UFC career with back-to-back knockouts. But as disappointing as the […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-17T18:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o",
+      "title": "Sutton's predictions v Mr Blobby & The Wild Things",
+      "summary": "BBC Sport football expert Chris Sutton takes on Mr Blobby and rock band The Wild Things, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-17T17:35:39+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13624811/bruno-fernandes-sums-up-man-utds-shooting-problem-as-ben-whites-overlaps-unlock-arsenals-attack-the-radar",
+      "title": "Fernandes sums up Man Utd's shot problem as White unlocks Arsenal",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-17T17:25:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/17/willie-johnston-obituary",
+      "title": "Willie Johnston obituary",
+      "summary": "Fast and skilful Rangers and West Bromwich footballer sent home from the 1978 World Cup for failing a drugs test Willie Johnston had a fine career as a footballer with Rangers, West Bromwich Albion and Scotland, but will be remembered by many for failing a drugs test at the 1978 World Cup finals in Argentina, a transgression that led to a lifetime ban from the international game. During the formative days of world sport’s battle against underhand performance enhancement, Johnston tested positive for the banned stimulant fencamfamin following Scotland’s 3–1 defeat in their opening group game against Peru. He was then sent home in disgrace by the Scottish FA, which ignored the world governing body’s private suggestion of a one-year suspension and instead prevented Johnston from playing for his country ever again. While the Scottish authorities maintained they had to take an unbending line against drug offences, Johnston, who has died aged 79, felt they had hung him out to dry, partly to deflect attention from Scotland’s generally shambolic failure at the World Cup, from which they were dispatched in short order. He claimed the fencamfamin had got into his system via medicine he had t",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-17T17:19:43+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/17/brad-friedel-shrewsbury-career-interview",
+      "title": "‘Football was the one that I was willing to take all the risks for’: Brad Friedel on his long path to Shrewsbury",
+      "summary": "Former USA goalkeeper on a rich and varied career, internal politics at Spurs and his new sporting director role And you’ve confirmed you’re happy to stay here for 30 years, right? The one-liner is intended as a comedic callback to earlier in an engaging conversation with Shrewsbury’s recently appointed sporting director, Brad Friedel. However, his response offers insight into his commitment to the League Two club. “Yeah, why not?” he says deadpan, albeit with glistening eyes. “Perfect. I have a British passport. I can stay.” Friedel is six weeks into the gig, having arrived as part of Biscayne ST LLC’s acquisition of an 87.4% shareholding from the 85-year-old Roland Wycherley. “Hopefully, we are lucky enough to be here 30 years and things are successful,” Friedel had said 20 minutes earlier in reference to Wycherley’s 30 years as owner and chair. “It would be wonderful to have that long a tenure.” Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-17T17:00:43+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/mercedes-highlighted-f1-2026-as-our-year-during-ground-effect-struggles/10883503",
+      "title": "Mercedes highlighted F1 2026 as \"our year\" during ground-effect struggles",
+      "summary": "Toto Wolff has revealed that Mercedes pinpointed the 2026 Formula 1 campaign as “our year” during its title drought in the ground effect era. The Silver Arrows dominated its way to a ninth constructors’ title and 10th drivers’ crown via Kimi Antonelli this season to end a barren championship run that stretched back to 2021. That is because Mercedes failed to master the switch to ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-17T17:00:03+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/526710/new-bmf-champ-diego-lopes-receives-heros-welcome-home-after-ufc-335-knockout-win-over-charles-oliveira",
+      "title": "New BMF champ Diego Lopes receives hero’s welcome home after UFC 335 knockout win over Charles Oliveira",
+      "summary": "Diego Lopes was welcomed as a hero by hundreds of fans in his native Manaus, Brazil, after returning home with the BMF belt won with a 58-second knockout over Charles Oliveira at UFC 335. Lopes arrived in Manaus at 2:30 a.m. local time, which didn’t stops fans from being at the airport to welcome him […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-17T17:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/heavyweight-sensation-martin-bakole-signs-zuffa-boxing",
+      "title": "HEAVYWEIGHT SENSATION MARTIN BAKOLE SIGNS WITH ZUFFA BOXING",
+      "summary": "Bakole's Ring Return Will Be Announced Shortly Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-17T16:54:59+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/uk-news/2026/dec/17/paul-ince-charged-with-assaulting-a-police-officer-and-motoring-offences",
+      "title": "Paul Ince charged with assaulting a police officer and motoring offences",
+      "summary": "Former England captain arrested early on Wednesday 59-year-old bailed to appear in court on 15 February The former England captain Paul Ince has been charged with assaulting a police officer and motoring offences. Ince is due to appear in court in February after officers stopped a car in the early hours of Wednesday, a spokesperson for Merseyside police said. Ince, 59, is charged with failing to provide a specimen, failing to stop, exceeding a 30mph speed limit, assaulting a police constable and resisting arrest. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-17T16:47:36+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sounds/play/m00361tt",
+      "title": "Football Daily",
+      "summary": "This window could be chaotic. Miguel Delaney & Tom Allnutt join Rick & Lloyd to explain.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-17T16:37:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko",
+      "title": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
+      "summary": "With the fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-17T16:29:22+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/526753/dana-white-im-anti-everything-josh-hokit-does-except-for-the-way-he-fights",
+      "title": "Dana White: ‘I’m anti-everything’ Josh Hokit does ‘except for the way he fights’",
+      "summary": "Josh Hokit is becoming one of the UFC’s newest superstars, but he still has some work to do if he’s ever going to make Dana White a fan of his persona inside and outside the octagon. Over the past year, Hokit has exploded in popularity with his performance at the UFC White House card as […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-17T16:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cm78224qvzq5o",
+      "title": "Ex-England star Ince charged with assaulting police officer",
+      "summary": "The ex-Manchester United and Liverpool star was allegedly seen driving above the speed limit.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-17T15:31:35+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjvg22q3g543o",
+      "title": "Moore not concerned by Wrexham goal drought",
+      "summary": "Wrexham striker Kieffer Moore says he is not overly concerned by his recent lack of goals and insists he will continue working hard for the team.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-17T15:29:02+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/526810/ilia-topuria-admits-he-was-throwing-punches-blind-during-ufc-white-house-loss-to-justin-gaethje",
+      "title": "Ilia Topuria admits he was ‘throwing punches blind’ during UFC White House loss to Justin Gaethje",
+      "summary": "Ilia Topuria is still in disbelief at how badly he was beaten by Justin Gaethje at UFC White House. The former two-division champion battled Gaethje this past June in one of the best fights of the year, with Gaethje triumphing via knockout and claiming the UFC lightweight title when Topuria’s corner called for the fight […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-17T15:03:54+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq2d9ywegdedo",
+      "title": "Edwards in Norwich frame as Canaries assess options",
+      "summary": "Former Wolves boss Rob Edwards is an option to become interim Norwich City head coach following Philippe Clement's cancer diagnosis.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-17T14:54:53+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/boxing/526786/alistair-overeem-gets-new-opponent-for-jake-paul-vs-cedric-doumbe-card",
+      "title": "Alistair Overeem gets new opponent for Jake Paul vs. Cedric Doumbe card",
+      "summary": "Ex-UFC fighter Jimi Manuwa has been forced out of his upcoming fight against Alistair Overeem that was scheduled as part of the Jake Paul vs. Cedric Doumbe card in Dubai on Dec. 24. Most Valuable Promotions announced the news on Thursday. With Manuwa out, Overeem is now expected to face veteran kickboxer Errol Zimmerman on […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-17T14:30:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c94gnn5jg4x1o",
+      "title": "Rangers' Neil out for two months after operation",
+      "summary": "Rangers vice-captain Dan Neil faces around eight weeks after having an operation on a broken collarbone.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-17T14:20:42+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13624917/chelsea-transfer-news-xabi-alonso-insists-the-blues-do-not-need-a-new-striker-in-january-and-he-does-not-regret-letting-nicolas-jackson-leave",
+      "title": "Alonso: Chelsea don't need a new striker - and I don't regret selling Jackson",
+      "summary": "Chelsea manager Xabi Alonso has said he does not regret selling Nicolas Jackson to Aston Villa last summer - and is adamant that he does not need to sign a striker in January despite injury issues up front.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-17T14:14:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/522048/anything-but-fighting-brandon-moreno-loves-pokemon-cards-lego-mcu-movies-more",
+      "title": "Anything but fighting: Brandon Moreno loves Pokemon cards, LEGO, MCU movies, more",
+      "summary": "LAS VEGAS — Former two-time UFC flyweight champion Brandon Moreno joins José Youngs on Anything But Fighting to open up about his love for Pokémon cards, the MCU movies, collecting LEGO, and his wish to dive into comic books. Moreno (25-10-2) was last seen defeating Charles Johnson at UFC 335 earlier this month. This performance […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-17T14:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13624095/premier-league-predictions-jones-knows-best-bets-liverpool-vs-tottenham-arsenal-vs-manchester-united-and-more",
+      "title": "PL Predictions: How will your team fare this weekend?",
+      "summary": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League .",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-17T14:00:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/video/2026/dec/17/league-cup-quarter-finals-and-newcastles-grand-plans-football-weekly-video",
+      "title": "League Cup quarter-finals and Newcastle’s grand plans | Football Weekly – video",
+      "summary": "Max Rushden is joined by Barry Glendenning , Jonathan Liew and Will Unwin to recap the League Cup quarter-finals and look ahead to the weekend’s Premier League action, including Arsenal v Manchester United Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-17T13:50:56+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13624899/mohamed-simakan-manchester-united-make-contact-with-al-nassr-over-french-defender",
+      "title": "Man Utd make contact with Al Nassr over defender Simakan",
+      "summary": "Manchester United have made initial contact with Saudi Arabian club Al Nassr regarding centre-back Mohamed Simakan.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-17T13:42:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13624807/nick-cushing-to-arsenal-women-who-is-the-former-man-city-women-head-coach-and-why-do-the-gunners-want-him",
+      "title": "Who is Nick Cushing and why do Arsenal want him?",
+      "summary": "You will struggle to find a more respected coach in the English women's game than Nick Cushing. Now, he is set to return to the WSL as Arsenal's new head coach - and the Gunners have finally got the man they have targeted for more than two years.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-17T13:15:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/17/manchester-united-premier-league-christmas-bottom-table-mauricio-pochettino",
+      "title": "Manchester United playing the right tune to be the Premier League’s Christmas No 20 | Max Rushden",
+      "summary": "Bottom at Christmas has become something of an obsession of late but in a division without a dud side Mauricio Pochettino’s men are frontrunners The last 10 minutes of the game at Selhurst Park between Crystal Palace and Manchester United were some of the greatest entertainment Sunday night TV has delivered in the UK. Who needs Antiques Roadshow or Ski Sunday (RIP) when you’re offered a variety of Palace players kicking the ball as far as they can in no particular direction? At how much will one of those nice old men with a moustache value this Jacobean armoire belonging to a middle-aged couple from Pontefract? I would normally care, but I want to see if Jefferson Lerma can leather a Puma Stellar Nitro Acceleration into Whitehorse Meadow. There’s an apocryphal story that the former Cambridge manager John Beck gave bonuses to the players who could kick it the furthest in training – simpler times, the best of times maybe. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-17T13:00:38+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnnez1928o",
+      "title": "England's World Cup group stage TV picks revealed",
+      "summary": "The BBC will show England's final two group-stage matches at next summer's Women's World Cup in Brazil.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-17T13:00:10+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13624521/were-liverpool-too-quick-moving-andy-robertson-on-with-milos-kerkez-still-struggling-to-convince-at-anfield",
+      "title": "Should Liverpool have kept Robertson with Kerkez still struggling?",
+      "summary": "Andy Robertson's return to Anfield with Tottenham Hotspur on Saturday may only reinforce the nagging feeling that Liverpool made a mistake in offloading the experienced left-back last summer.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-17T13:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sounds/play/p0ptrhsn",
+      "title": "Euro Leagues",
+      "summary": "The first red card of Scott McTominay’s career - plus can Lazio stay on top in Serie A?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-17T12:56:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko",
+      "title": "Ipswich boss O'Neil's future uncertain before Brighton match",
+      "summary": "Sources tell BBC Sport that Ipswich Town boss Gary O'Neil's future is under substantial scrutiny heading into the weekend.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-17T12:50:33+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
     },
     {
       "url": "https://www.formula1.com/en/latest/article/two-is-important-but-1-600-is-more-important-vigna-on-achieving-greater-harmony-between-ferrari-drivers.pFhnFioC2g1kbZvTsgRDO",
@@ -59,6 +489,36 @@
       "first_seen": "2026-12-17T12:17:56.816331+00:00"
     },
     {
+      "url": "https://www.theguardian.com/football/2026/dec/17/lenna-gunning-williams-interview-moving-the-goalposts",
+      "title": "From brain surgery to WSL comeback: Lenna Gunning-Williams’s rapid return for Spurs",
+      "summary": "The England Under-23 forward opens up on the aftermath of her operation and the journey back to the pitch Stubborn. That is the word used by Lenna Gunning-Williams when asked what she learned about herself while recovering from brain surgery this year. Stubborn, but in the best way. It is a good trait to have as a footballer, especially when returning from such a significant setback, even more so when that setback is so unexpected. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-17T12:10:37+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqevrr0mgnj7o",
+      "title": "Fletcher has 'lot of potential' despite lack of Man Utd minutes",
+      "summary": "Tyler Fletcher has potential but must keep pushing to impress new manager Mauricio Pochettino after a frustrating few months since travelling with Scotland to the World Cup, Manchester United Under-21 coach Adam Lawrence has stated.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-17T12:03:43+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/17/mls-cup-three-factors",
+      "title": "How young defenders and wide areas will define MLS Cup for the Whitecaps and Revolution",
+      "summary": "Battles all over the pitch at BC Place will go a long way toward determining who will take home the season’s biggest prize At last, after an unusually stop/start season, MLS wraps up its 2026 action with its main event. Vancouver is a fascinating site for MLS Cup, the fourth time the title game has come to Canada after three previous dates in Toronto. The Whitecaps’ occupancy of BC Place has grown precarious, only certain to return to the site of several World Cup games for next spring’s sprint seasons. Those are problems for other days, past and present. For now, all focus is on a matchup between the Whitecaps in their second straight trip to MLS Cup, and the New England Revolution, returning to the main event for the first time since 2014. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-17T12:00:38+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
+    },
+    {
       "url": "https://www.skysports.com/football/news/11095/13624379/rio-ngumoha-and-luca-williams-barnett-to-showcase-talent-of-englands-next-generation-when-liverpool-host-spurs",
       "title": "Believe the hype: Ngumoha and Williams-Barnett shining ahead of Anfield clash",
       "summary": "Two of England's most exciting young talents will be on show when Liverpool's Rio Ngumoha and Tottenham Hotspur's Luca Williams-Barnett face off on Saturday, live on Sky.",
@@ -77,6 +537,16 @@
       "published": "2026-12-17T11:53:02+00:00",
       "priority": "HIGH",
       "first_seen": "2026-12-17T12:17:56.816331+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/17/the-football-daily-christmas-awards-2026",
+      "title": "The Football Daily Christmas Awards 2026",
+      "summary": "Give the one you love something special: a free Football Daily subscription. The gift that never starts giving Welcome to the fifth Football Daily Christmas Awards. This is the bit where, in our old guise, we would bang on about becoming so jaded that we’d lost count of how many years we’d been churning out this old tat. But we’ve not done that this time, have we? No. We’ve counted them all up. Five. Now, as part of an annual running joke so arch it’s in danger of popping bolt upright like the Skylon , our performative lack of enthusiasm can be measured by the number of lines from last year’s introduction that we’ve simply copy and pasted here, because you’re not going to remember. (Full disclosure: it’s about five lines, which we’ve repurposed at the top and tail of this paragraph. This bit’s new, though.) So anyway, OK, here we are, refreshed and ready to go! Pour yourself a pint of wine-flavoured turps, throw both boots up on your desk, decompress, de-depress, and d’enjoy! Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-17T11:30:40+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
     },
     {
       "url": "https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o",
@@ -647,6 +1117,16 @@
       "published": "2026-12-16T19:30:00+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-16T23:44:05.745504+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/f1/news/12433/13624554/ferrari-receive-lots-of-approaches-to-succeed-frederic-vasseur-as-team-boss-as-benedetto-vigna-details-what-they-are-looking-for",
+      "title": "Ferrari receive 'lots of approaches' to replace Vasseur",
+      "summary": "Ferrari have already received a lot of interest in becoming their next team principal after Frederic Vasseur's resignation, according to chief executive Benedetto Vigna, who detailed the qualities they will be looking for.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-12-16T18:15:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T21:44:56.232887+00:00"
     },
     {
       "url": "https://www.mmafighting.com/ufc/526730/ufc-returns-to-london-for-fight-night-event-in-march",
