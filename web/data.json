@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-16T23:44:07.295242+00:00",
+  "generated_at": "2026-12-17T12:17:58.170221+00:00",
   "stats": {
-    "total": 3833,
+    "total": 3873,
     "categories": {
-      "football": 2493,
-      "formula1": 734,
-      "ufc": 606
+      "football": 2518,
+      "formula1": 748,
+      "ufc": 607
     },
     "priorities": {
-      "HIGH": 1324,
-      "LOW": 2078,
-      "MEDIUM": 431
+      "HIGH": 1337,
+      "LOW": 2102,
+      "MEDIUM": 434
     },
     "sources": 8,
-    "last_scan": "2026-12-16T23:44:05.745504+00:00",
-    "last_scan_new": 36,
+    "last_scan": "2026-12-17T12:17:56.816331+00:00",
+    "last_scan_new": 40,
     "last_scan_errors": 0
   },
   "articles": [
@@ -27,6 +27,396 @@
       "published": "2026-12-25T15:36:25+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-09T19:54:10.868461+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/two-is-important-but-1-600-is-more-important-vigna-on-achieving-greater-harmony-between-ferrari-drivers.pFhnFioC2g1kbZvTsgRDO",
+      "title": "Vigna outlines Ferrari’s plan for greater harmony",
+      "summary": "Ferrari’s CEO and interim Team Principal Benedetto Vigna has reflected on how to move forward in the intra-team battle between Lewis Hamilton and Charles Leclerc.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-12-17T12:17:56.816331+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/haas-recruit-kokoro-sato-for-2027-f1-academy-season.1g8zOf17gIuZDCIOOGp8ZB",
+      "title": "Haas recruit Kokoro Sato for 2027 F1 ACADEMY season",
+      "summary": "Haas have signed Toyota-supported Kokoro Sato for the next F1 ACADEMY campaign.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-17T12:17:56.816331+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/the-biggest-formula-1-betting-upsets-in-2026-and-which-races-could-provide-a-shock-in-2027.6TXNVFlWqaRb1hNU2ZdouY",
+      "title": "The biggest F1 betting upsets in 2026",
+      "summary": "We look at the stunning drives that defied bookmakers' odds last season.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-12-17T12:17:56.816331+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13624379/rio-ngumoha-and-luca-williams-barnett-to-showcase-talent-of-englands-next-generation-when-liverpool-host-spurs",
+      "title": "Believe the hype: Ngumoha and Williams-Barnett shining ahead of Anfield clash",
+      "summary": "Two of England's most exciting young talents will be on show when Liverpool's Rio Ngumoha and Tottenham Hotspur's Luca Williams-Barnett face off on Saturday, live on Sky.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-17T12:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T12:17:56.816331+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/articles/ck7822nvnxq8o",
+      "title": "Russo scores hat-trick as Arsenal thrash Inter",
+      "summary": "Alessia Russo scores a hat-trick as Arsenal thrash Inter Milan in Italy - but they still have to settle for a place in the Women's Champions League knockout play-offs.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-17T11:53:02+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-17T12:17:56.816331+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o",
+      "title": "Belgian FA considers legal action against Fifa over Balogun",
+      "summary": "The Belgian FA says it will \"seek external legal expertise\" after failing to receive answers over the suspended ban for US striker Folarin Balogun at the World Cup.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-17T11:05:43+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-17T12:17:56.816331+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/17/arsene-wenger-to-stay-at-fifa-break-clause-contract-gianni-infantino",
+      "title": "Wenger to ignore break clause and stay at Fifa after criticising Infantino plan",
+      "summary": "Chief of global development may reassess after election Wenger condemned World Cup sell-off project Arsène Wenger has agreed to stay on as Fifa’s chief of global development, despite a break clause in his contract at the end of this month, after making strong criticisms of Gianni Infantino’s World Cup sell-off plan last summer. The Frenchman was targeted by Uefa as a potential candidate to challenge Infantino in March for the presidency after condemning the Fifa Forward Enterprise scheme but declined their invitation and has yet to comment on the election or Infantino’s future. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-17T11:00:40+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-17T12:17:56.816331+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq62pp835rr9o",
+      "title": "Hake hopes Hearts and Aberdeen interviews aid Pafos",
+      "summary": "Rene Hake reveals he was interviewed for the recent vacancies with Heart of Midlothian and Aberdeen - and hopes inside knowledge will help his Pafos side defeat the Edinburgh visitors on Thursday.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-17T10:51:38+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-17T12:17:56.816331+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13624532/fran-kirby-brighton-women-midfielder-on-chelsea-women-career-and-seagulls-progress-ahead-of-wsl-clash",
+      "title": "Kirby: Would I celebrate against Chelsea? We've got to get past them first!",
+      "summary": "Back in October 2015, when a 22-year-old new Chelsea signing by the name Fran Kirby took to the pitch and scored twice to help secure her side a first WSL title, you had an inkling something special was beginning.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-17T10:30:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T12:17:56.816331+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/17/manchester-united-target-al-nassr-mohamed-simakan-transfer",
+      "title": "Manchester United target Al-Nassr’s £45m centre-back Mohamed Simakan",
+      "summary": "Pacy Frenchman open to initial loan move United blocked in bid to sign Jean-Philippe Mateta Manchester United are targeting Al-Nassr’s Mohamed Simakan as Mauricio Pochettino steps up attempts to strengthen his defence. However, United look set to be thwarted in their attempt to persuade Crystal Palace to sell Jean-Philippe Mateta next month. It is understood that United’s director of recruitment, Christopher Vivell, has held talks with Al-Nassr and Simakan’s representatives in recent days to discuss a potential loan deal that would also include an option to make his move from the Saudi Pro League permanent at the end of the season. The fee for the former France Under-21 defender is expected to be around £45m. Simakan has been identified as having the pace that is currently lacking in United’s backline, which has conceded 32 goals in 15 Premier League games so far. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-17T10:25:31+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T12:17:56.816331+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c623jjm2lgy8o",
+      "title": "Earps saves five penalties in London City shootout win",
+      "summary": "Former England goalkeeper Mary Earps saves five penalties in a shootout to help London City Lionesses beat Bristol City in the Women's Players Cup.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-17T10:06:15+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T12:17:56.816331+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6pqrrevpzw1o",
+      "title": "Man City put three past Austria Vienna but miss out on top four",
+      "summary": "Manchester City beat Austria Vienna 3-0 in their final fixture of the league phase, but results elsewhere mean they fail to reach the Champions League quarter-finals automatically, instead now facing a two-legged play-off to reach the last eight.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-17T10:02:11+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-17T12:17:56.816331+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13623798/nahki-wells-exclusive-lutons-36-year-old-striker-is-in-hot-form-and-just-one-away-from-200-goals-in-english-football",
+      "title": "Wells: I hit rock bottom last season - now I'm as good as ever",
+      "summary": "By traditional footballing standards, Nahki Wells should be starting to wind down his career.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-17T10:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T12:17:56.816331+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm20qyn31l4zo",
+      "title": "Will Sheikh Mansour be forced to sell Man City?",
+      "summary": "One name was conspicuous by its absence in the so-called 'circle of trust' for Manchester City's financial wrong-doing - that of owner Sheikh Mansour. Could the IFR still force a sale?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-17T09:55:54+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T12:17:56.816331+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/crn800443g1yo",
+      "title": "Chelsea ease past OH Leuven to reach Champions League quarter-finals",
+      "summary": "Goals from teenagers Nelly Las and Lola Brown help Chelsea beat Belgian champions OH Leuven 4-0 to secure their place in the quarter-finals of the Women's Champions League.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-17T09:49:31+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-17T12:17:56.816331+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqvg2jnmw42no",
+      "title": "The evolution of Arsenal - what is the next step for Arteta?",
+      "summary": "Arsenal are six points clear in the Premier League, but what is the next phase of Mikel Arteta's tactical evolution?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-17T08:43:19+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T12:17:56.816331+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-49-nico-hulkenberg/10882836",
+      "title": "Autosport Top 50 of 2026: #49 Nico Hulkenberg",
+      "summary": "He’d been seemingly forever on the cusp of the points without crossing into the top 10, and the German finally broke his duck for the year at the Hungarian Grand Prix – round 11 – after the early season was undone by iffy reliability and slow starts to races. Once Audi began to dial out those issues, he finally began to claim his just rewards for his usual brand of canny ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-17T08:30:27+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-17T12:17:56.816331+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-40-gabriel-bortoleto/10883170",
+      "title": "Autosport Top 50 of 2026: #40 Gabriel Bortoleto",
+      "summary": "Opened Audi’s season with a ninth-place finish in Melbourne but spent much of the season frustratingly on the outside of the top 10 as Audi faced a tough fight against its midfield adversaries. His run to two consecutive eighth-place finishes at Silverstone and Spa demonstrated his abilities at two real ‘driver’ circuits, having won out in a race-long battle with Arvid Lindblad in the ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-17T08:27:32+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T12:17:56.816331+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-31-rafael-camara/10883192",
+      "title": "Autosport Top 50 of 2026: #31 Rafael Camara",
+      "summary": "Following Gabriel Bortoleto and Leonardo Fornaroli on the successful Trident-to-Invicta, F3-to-F2 pipeline, Camara showed his pure talent with five pole positions; he never qualified outside the top six. Mistakes in wheel-to-wheel combat were costly in the Montreal, Monaco and Madring feature races, but he was otherwise a consistent frontrunner; his Spa win was a standout performance with ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-17T08:23:16+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T12:17:56.816331+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-29-oscar-piastri/10883196",
+      "title": "Autosport Top 50 of 2026: #29 Oscar Piastri",
+      "summary": "Had a curiously anonymous season, as if what happened in Australia was a portent: an unexpected torque surge caught him out on the lap to the grid, rotating him into the barrier so he didn’t even start his home race. His cause wasn’t aided by the McLaren’s tetchy handling. The MCL40’s slow start to the season was partially a result of the team having to redirect resource to car ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-17T08:22:21+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T12:17:56.816331+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-25-ollie-bearman/10883228",
+      "title": "Autosport Top 50 of 2026: #25 Ollie Bearman",
+      "summary": "When the F1 field was struggling to find its feet at the start of 2026, Bearman revelled in the chaos and was one of the brightest lights in the opening races. His run to seventh in the Albert Park opener preceded a scintillating fifth in Shanghai, where the Briton beat Pierre Gasly in a straight fight. As the season progressed, Haas took a couple of wrong turns with development and battled ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-17T08:20:12+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T12:17:56.816331+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-24-arvid-lindblad/10883231",
+      "title": "Autosport Top 50 of 2026: #24 Arvid Lindblad",
+      "summary": "s F1’s sole rookie at the start of the year, the Briton made an immediate impact with his first-lap heroics in Australia, where he briefly worked his way up to third – later finishing eighth as the first race under the 2026 rules eventually normalised. On qualifying pace, he was an immediate match for Liam Lawson and was a consistent points scorer across the middle part of the season, yet ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-17T08:20:02+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-17T12:17:56.816331+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-22-pierre-gasly/10883239",
+      "title": "Autosport Top 50 of 2026: #22 Pierre Gasly",
+      "summary": "Saddled with a car that generally qualified better than it raced, Gasly had a roller-coaster season. One thing that could be said of the A526 was that it had remarkable straightline efficiency, and yet one of his best early-season finishes was at Suzuka, that great test of a driver’s fluency. To watch Gasly go through the Esses there is to watch an artist at work. There’s a quick and astute ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-17T08:19:11+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T12:17:56.816331+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-19-isack-hadjar/10883250",
+      "title": "Autosport Top 50 of 2026: #19 Isack Hadjar",
+      "summary": "After being elevated to the Red Bull line-up in his sophomore year, the Frenchman has perhaps been more of a match for Max Verstappen than most of his team-mates across the past few seasons. Underpinned by exceptional qualifying pace, Hadjar enjoyed a strong first year with Red Bull despite missing three races due to injury. A podium in Monaco – albeit one taken away and then re-awarded ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-17T08:18:08+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-17T12:17:56.816331+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-13-george-russell/10883279",
+      "title": "Autosport Top 50 of 2026: #13 George Russell",
+      "summary": "Russell began 2026 as favourite to win the drivers’ championship but the season soon unravelled. Some of it was bad luck – a safety car deployment just after he pitted in Japan, engine failures at Barcelona and Sepang, opening-lap deployment glitches in Belgium and Mexico. With a ruleset that appeared not to suit his style, Russell was sometimes able to pull something out of the bag on ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-17T08:16:35+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-17T12:17:56.816331+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-11-liam-lawson/10883283",
+      "title": "Autosport Top 50 of 2026: #11 Liam Lawson",
+      "summary": "This has been a true career renaissance. Seemingly down and out after being bumped out of Red Bull last year just two races in, Lawson dug deep to become one of 2026’s top performers. Frequently the gatekeeper between the frontrunners and the midfield, Lawson was consistently excellent through the season – to the point where he successfully forced Racing Bulls to reconsider putting Nikola ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-17T08:15:52+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T12:17:56.816331+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-10-charles-leclerc/10883286",
+      "title": "Autosport Top 50 of 2026: #10 Charles Leclerc",
+      "summary": "Ferrari’s poster boy saw off Lewis Hamilton in the final season of ground-effect machinery but the tables turned in 2026 as Hamilton found the latest cars more to his liking. Leclerc struggled with braking early on but returned to form after adopting Carbone Industrie components. He remains a spectacular driver who gives it his all during qualifying and races. Some aspects of his ability to play ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-17T08:15:33+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-17T12:17:56.816331+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx5y1nl0439lo",
+      "title": "Le Tissier dreaming of World Cup with England",
+      "summary": "Manchester United captain Maya Le Tissier says she is dreaming about playing at a Women's World Cup with England.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-17T08:14:46+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T12:17:56.816331+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/17/fleetwood-hunt-another-carabao-cup-giantkilling-everton",
+      "title": "‘It’s chalk and cheese … David v Goliath’: Fleetwood hunt another Carabao Cup giantkilling",
+      "summary": "Cod Army roared side on to conquer Arsenal but on Thursday comes another big fish: Everton in the last eight Training is winding down at Poolfoot Farm, the shooting drills are over, so Fleetwood’s head coach, Matt Lawlor, has turned the mobile disco back on. An Olivia Dean remix blurts out while half the balls are collected and the rest thrashed towards an empty net. It is a relaxed atmosphere after an intense session amid preparations for arguably the biggest game in the club’s history. Arsenal were beaten on penalties in the last round, and on Thursday it is the turn of Everton to visit Highbury Stadium, with a place in the Carabao Cup semi-finals at stake. The Cod Army are seeking to roar their side on to become only the third fourth-tier side to reach the last four. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-17T08:00:08+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T12:17:56.816331+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/17/brighton-charalampos-kostoulas-interview-panathinaikos",
+      "title": "‘My confidence comes from me’: Charalampos Kostoulas on Brighton teething troubles and Batistuta comparisons",
+      "summary": "Greece striker has overcome disciplinary issues to help side to third in the Premier League – and on Thursday he takes on his boyhood club’s bitter rivals Panathinaikos Adapting to life in a new country is never easy, especially when you are a teenage striker who has arrived in the Premier League with the expectation of a nation on your shoulders. Charalampos Kostoulas is the first to admit it has been a steep learning curve since he joined Brighton for an initial £30m last summer. “Many things have changed from last season,” the Greece international says at the club’s plush training centre in Lancing. Despite a bad case of flu, Kostoulas scored his seventh goal of the season against Everton last Sunday as Fabian Hürzeler’s side finally ended their December hoodoo – they had not won a December game since the head coach’s arrival in 2024 – to go third in the Premier League. Next up is a return to Athens on Thursday for the Conference League tie against Panathinaikos – the bitter rivals of Kostoulas’s boyhood club, Olympiakos – when all the attention will be on the 19-year-old known as “Babis”. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-17T08:00:07+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T12:17:56.816331+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sounds/play/p0ptpx4k",
+      "title": "Listen: Edinburgh special - European nights and relegation fears",
+      "summary": "Hearts chase European glory as Hibs face a relegation battle.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-17T08:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T12:17:56.816331+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo",
+      "title": "The Spurs player who returned four months after brain surgery",
+      "summary": "Lenna Gunning-Williams had major surgery to remove part of her skull - but recovered within four months to play for Tottenham.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-17T07:59:07+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T12:17:56.816331+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr8688q9yxleo",
+      "title": "Tahirovic 'rejected Old Firm' to join Genk - gossip",
+      "summary": "Genk's Benjamin Tahirovic says he turned down Celtic and Rangers this summer, while the Ibrox club are linked with Lech Poznan's Terry Yegbe.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-17T07:32:19+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T12:17:56.816331+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm702pze6r5no",
+      "title": "Can Palmer salvage his season with Chelsea?",
+      "summary": "Can Chelsea's Cole Palmer salvage his disappointing season after showing signs of a return to form, asks chief football writer Phil McNulty?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-17T07:13:29+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-17T12:17:56.816331+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9vg2251rgpjo",
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-17T06:28:04+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T12:17:56.816331+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/articles/cm93rvwpg4r4o",
+      "title": "'We moved our Christmas do' - now Cod Army aim to spoil Everton's party",
+      "summary": "Fleetwood have never reached the Carabao Cup quarter-finals before.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-17T06:24:11+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T12:17:56.816331+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo",
+      "title": "Why Arsenal & Man City enter play-offs without fear",
+      "summary": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-17T00:20:59+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-17T12:17:56.816331+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/raf-wrestling/526520/raf-16-match-card-start-time-for-khamzat-chimaev-vs-rashad-evans",
+      "title": "RAF 16 match card, start time for Khamzat Chimaev vs. Rashad Evans",
+      "summary": "At RAF 16, a number of ranked UFC fighters will be trading in the four-ounce gloves for a singlets on Saturday night. Former UFC middleweight champion and current RAF crossover light heavyweight titleholder Khamzat Chimaev continues to stay busy on the wrestling mats as he defends his title for the first time against another former […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-17T00:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-17T12:17:56.816331+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo",
+      "title": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
+      "summary": "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-16T23:56:54+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-17T12:17:56.816331+00:00"
     },
     {
       "url": "https://www.formula1.com/en/latest/article/ferrari-ceo-benedetto-vigna-reveals-launch-date-and-name-of-2027-challenger.1NgILRLBj14c3CQuhAiMQk",
@@ -727,6 +1117,16 @@
       "published": "2026-12-16T11:15:09+00:00",
       "priority": "HIGH",
       "first_seen": "2026-12-16T16:39:36.663733+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13624416/man-utd-transfer-news-january-window-plans-bruno-fernandes-future-and-potential-outgoings-analysed",
+      "title": "Man Utd transfer Q&A: January ins, outs and Fernandes' future analysed",
+      "summary": "Manchester United face a crucial January transfer window - which could define their Premier League survival.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-16T11:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-17T12:17:56.816331+00:00"
     },
     {
       "url": "https://www.theguardian.com/football/2026/dec/16/demise-of-oakland-roots-speaks-to-us-soccers-lack-of-concern-for-community",
