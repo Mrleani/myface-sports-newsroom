@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-18T17:24:59.012767+00:00",
+  "generated_at": "2026-12-18T21:33:09.398139+00:00",
   "stats": {
-    "total": 3987,
+    "total": 4006,
     "categories": {
-      "football": 2606,
+      "football": 2618,
       "formula1": 757,
-      "ufc": 624
+      "ufc": 631
     },
     "priorities": {
-      "HIGH": 1367,
-      "LOW": 2175,
-      "MEDIUM": 445
+      "HIGH": 1371,
+      "LOW": 2189,
+      "MEDIUM": 446
     },
     "sources": 8,
-    "last_scan": "2026-12-18T17:24:57.882042+00:00",
-    "last_scan_new": 31,
+    "last_scan": "2026-12-18T21:33:08.737259+00:00",
+    "last_scan_new": 19,
     "last_scan_errors": 0
   },
   "articles": [
@@ -27,6 +27,166 @@
       "published": "2026-12-25T15:36:25+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-09T19:54:10.868461+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo",
+      "title": "Plymouth boss Cleverley on brink of leaving for Rosenborg",
+      "summary": "Plymouth Argyle boss Tom Cleverley on brink of joining Norwegian club Rosenborg.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-18T21:17:26+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T21:33:08.737259+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo",
+      "title": "Chiesa seeking Liverpool exit - Saturday's gossip",
+      "summary": "Federico Chiesa wants Serie A return, Real Madrid hope to complete JJ Gabriel signing, and Bruno Fernandes is wanted by European trio.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-18T20:53:24+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T21:33:08.737259+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/18/europe-lazio-serie-a-frosinone-bundesliga-bayern-munich-werder-bremen",
+      "title": "European football: Lazio tighten grip on top spot in Serie A after thrashing Frosinone",
+      "summary": "Nicolò Rovella scores twice in leaders’ emphatic 6-2 win Biancocelesti remain unbeaten after 16 matches Lazio tightened their grip on top spot in Serie A on Friday with a thumping 6-2 win at sixth-placed Frosinone . With the statement victory, Gennaro Gattuso’s side remained the only unbeaten team in Europe’s top five leagues. Despite being expected to struggle this season amid a fan boycott and transfer market restrictions, Lazio have defied expectations, and enter the winter break on 42 points. Before second-placed Inters match at Lecce, they boast an eight-point cushion at the top. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-18T20:30:34+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-18T21:33:08.737259+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko",
+      "title": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
+      "summary": "BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-18T20:14:31+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-18T21:33:08.737259+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/526979/joe-rogan-sergei-pavlovich-was-out-cold-for-minutes-after-vicious-alex-pereira-knockout-at-ufc-335",
+      "title": "Joe Rogan: Sergei Pavlovich ‘was out cold for minutes’ after vicious Alex Pereira knockout at UFC 335",
+      "summary": "Joe Rogan has been cageside for countless knockouts, but what Alex Pereira did to Sergei Pavlovich at UFC 335 will haunt him for a long time. The event’s co-main event saw Pereira go for his first UFC win as a heavyweight and he earned it in emphatic fashion, surviving an early scare to catch Pavlovich […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-18T20:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T21:33:08.737259+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/18/roberto-martinez-usmnt-coaching-job",
+      "title": "Roberto Martínez is polite, pleasant and an uninspiring choice to lead the USMNT",
+      "summary": "The former Belgium and Portugal coach has a high-profile résumé, but there’s little evidence suggesting he’s the best man to take these players to the next level Look, he’s a nice man. Everybody seems to like him. He comes across as a guy who would be good to his family. Chances are he makes for a good neighbor who doesn’t rattle his garbage cans out to the street in the middle of the night, and who brings them back in promptly. The lawn? Green and mowed, probably, but not so immaculate as to be obnoxious. A solid citizen. Roberto Martínez the soccer coach, meanwhile, certainly has a résumé with jobs on it. Good jobs. Several of them high-profile. He is, in that sense, quite qualified for the US men’s national team coaching job. Very qualified, even, leading Belgium through two World Cups and Portugal through one. Before that, he got Swansea City promoted to the Championship and a subsequent eighth place there. He moved on to Wigan Athletic in the Premier League, keeping the club up three times before finally getting relegated but winning the FA Cup. Next, at Everton, he came fifth in his first season in 2013-14 – the last time the club placed that high – and mid-table twice. Conti",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-18T19:45:27+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-18T21:33:08.737259+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/west-bromwich-albion-vs-sheffield-united/live/560760",
+      "title": "West Brom double their lead over Sheff Utd LIVE!",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-18T19:01:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T21:33:08.737259+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/526871/report-police-think-tommy-mcmillen-had-2-baggies-of-suspected-cocaine-on-him-at-time-of-overdose",
+      "title": "Report: Police think Tommy McMillen had 2 baggies of suspected cocaine on him at time of overdose",
+      "summary": "UFC star Tommy McMillen survived an overdose back in November, and the reported police report from the incident states that authorities believe he had two baggies of cocaine on him at the time he was revived. McMillen was revived by police after he was found unconscious at a club called Cake in Arizona. According to […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-18T19:00:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-18T21:33:08.737259+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/live-blog/11095/13429187/scottish-football-var-review-scottish-premiership-league-cup-scottish-cup-decisions-analysed",
+      "title": "VAR Review: Were penalties involving Rangers, Hibs, Celtic, Hearts & more right?",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-18T19:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T21:33:08.737259+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/martin-bakole-johnny-fisher-co-headline-massive-zuffa-boxing-17-london",
+      "title": "Martin Bakole & Johnny Fisher to Co-Headline Massive Zuffa Boxing 17 In London",
+      "summary": "Heavyweights To Be Featured At Copper Box Arena On February 27, 2027 Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-18T18:45:44+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T21:33:08.737259+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/18/story-life-death-football-pitch-london-honor-oak-park",
+      "title": "Dead ball experts: a story of life, death and a football pitch in a park | Barney Ronay",
+      "summary": "Honor Oak park has a new but old problem: the deceased are running out of space but the living need somewhere to play “The great thing about the dead, they make space for you.” John Updike was good on life and death in the Rabbit books, a family saga filtered through the private thoughts of Harry Angstrom, basketball star turned car salesman gone to seed, out there wandering his natureless showroom thinking about sex, faith, love and the fuel injector system of the 1979 Toyota Camry. While also being obsessed with the dead. At one point Harry calls his departed loved ones benevolent gods, because they move aside and “give you room”. Which is kind of true if the dead aren’t restless or still reaching out into the spaces of the living. Or, as it turns out, if you don’t live in the London borough of Southwark, where the dead are about to start crowding in at the edges, thrusting a hand up through the turf, encroaching, as we say, on the playing area. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-18T18:39:40+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T21:33:08.737259+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/understanding-boxing-weight-classes",
+      "title": "Understanding Boxing Weight Classes",
+      "summary": "An Overview Of Every Zuffa Boxing Weight Class And How Zuffa Boxing Weigh-Ins Operate Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-18T18:31:17+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T21:33:08.737259+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/raf-wrestling/526991/raf-signs-ufc-champion-islam-makhachev",
+      "title": "RAF signs UFC champion Islam Makhachev",
+      "summary": "Islam Makhachev has joined RAF. The freestyle wrestling promotion announced Friday that the reigning UFC welterweight champion has officially been signed. See the announcement below. A date and opponent for Makhachev’s debut is still to be determined. Makhachev (29-1 in MMA), is one of the best pound-for-pound fighters on the planet. The 35-year-old is coming […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-18T18:15:08+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-18T21:33:08.737259+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6regeznjvpdo",
+      "title": "Montrose 'extremely disappointed' at 10-match Lyons ban",
+      "summary": "Montrose express \"extreme disappointment\" after Blair Lyons was banned for 10 matches for alleged use of offensive, abusive and insulting language.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-18T17:40:10+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T21:33:08.737259+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/ultimate-fight-card-2026",
+      "title": "The Ultimate Fight Card 2026",
+      "summary": "Building The Best Card Possible With One Fight From Each Lineup Spot Throughout The Year Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-18T17:33:59+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T21:33:08.737259+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13625403/hull-city-under-investigation-by-independent-football-regulator-over-potential-rule-breach",
+      "title": "Hull City under investigation by Independent Football Regulator",
+      "summary": "The Independent Football Regulator (IFR) is investigating Premier League side Hull City over the use of its stadium as security for loans.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-18T17:27:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T21:33:08.737259+00:00"
     },
     {
       "url": "https://www.formula1.com/en/latest/article/exclusive-eddie-irvine-on-ferrari-leclerc-vs-hamilton-and-antonellis-insane-talent.3xczFJq3qIhQRBDLnohlAl",
@@ -59,6 +219,16 @@
       "first_seen": "2026-12-18T17:24:57.882042+00:00"
     },
     {
+      "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-team-news-predicted-lineups-for-the-weekend-action",
+      "title": "Premier League team news: predicted lineups for the weekend action",
+      "summary": "Liverpool host Tottenham at Anfield on Saturday while Manchester United travel to leaders Arsenal on Sunday Saturday 12.30pm TNT Sports 1 Venue Gtech Community Stadium Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-18T17:24:28+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T21:33:08.737259+00:00"
+    },
+    {
       "url": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo",
       "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
       "summary": "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
@@ -77,6 +247,16 @@
       "published": "2026-12-18T17:13:49+00:00",
       "priority": "MEDIUM",
       "first_seen": "2026-12-18T17:24:57.882042+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/zuffa-boxing-year-one-review",
+      "title": "Zuffa Boxing | Year One In Review",
+      "summary": "The Landmark First Year Of Zuffa Boxing Action Is In The Books. Here’s How It All Went Down In 2026. Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-18T17:05:16+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T21:33:08.737259+00:00"
     },
     {
       "url": "https://www.theguardian.com/football/2026/dec/18/trey-nyoni-rapid-liverpool-rise-puts-pressure-dominik-szoboszlai-ryan-gravenberch",
@@ -39697,6 +39877,16 @@
       "published": "2026-08-04T05:17:17+00:00",
       "priority": "LOW",
       "first_seen": "2026-11-09T17:27:27.016427+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13625418/jj-gabriel-transfer-news-manchester-united-and-real-madrid-progressing-over-deal-for-16-year-old-forward",
+      "title": "Real Madrid and Man Utd make progress over JJ Gabriel deal",
+      "summary": "Talks between Manchester United and Real Madrid are progressing over a deal for 16-year-old JJ Gabriel.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-08-01T07:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T21:33:08.737259+00:00"
     },
     {
       "url": "https://www.skysports.com/football/news/11095/13566290/live-champions-league-table-2026-27-season-standings",
