@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-18T11:56:08.969070+00:00",
+  "generated_at": "2026-12-18T17:24:59.012767+00:00",
   "stats": {
-    "total": 3956,
+    "total": 3987,
     "categories": {
-      "football": 2583,
-      "formula1": 754,
-      "ufc": 619
+      "football": 2606,
+      "formula1": 757,
+      "ufc": 624
     },
     "priorities": {
-      "HIGH": 1355,
-      "LOW": 2160,
-      "MEDIUM": 441
+      "HIGH": 1367,
+      "LOW": 2175,
+      "MEDIUM": 445
     },
     "sources": 8,
-    "last_scan": "2026-12-18T11:56:07.093713+00:00",
-    "last_scan_new": 35,
+    "last_scan": "2026-12-18T17:24:57.882042+00:00",
+    "last_scan_new": 31,
     "last_scan_errors": 0
   },
   "articles": [
@@ -27,6 +27,306 @@
       "published": "2026-12-25T15:36:25+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-09T19:54:10.868461+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/exclusive-eddie-irvine-on-ferrari-leclerc-vs-hamilton-and-antonellis-insane-talent.3xczFJq3qIhQRBDLnohlAl",
+      "title": "Eddie Irvine on Ferrari, Leclerc vs Hamilton and Antonelli",
+      "summary": "Eddie Irvine is an F1 cult hero, having battled his way to a race seat at Ferrari, reached the top step of the podium, and come agonisingly close to winning the sport’s ultimate prize: the Drivers’ World Championship title.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-18T17:24:57.882042+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/revealed-your-favourite-race-from-a-thrilling-2026-f1-season.3hHl66lWFif27RBIbuWikx",
+      "title": "REVEALED: Your favourite race from a thrilling 2026 F1 season",
+      "summary": "Your favourite race from the 2026 F1 season has been revealed.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-12-18T17:24:57.882042+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/every-world-champion-pete-bono-bonnington-has-worked-with.6kt5Zp1ajqdTqOFZrIj7Uw",
+      "title": "Every World Champion Pete ‘Bono’ Bonnington has worked with",
+      "summary": "Acclaimed race engineer Pete ‘Bono’ Bonnington added another drivers’ title to his tally in 2026 with Kimi Antonelli, but the Italian is far from the only World Champion he’s worked alongside.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-18T17:24:57.882042+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo",
+      "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
+      "summary": "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-18T17:19:03+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T17:24:57.882042+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq3dgdvd9002o",
+      "title": "Curtis' new Rangers deal 'means everything'",
+      "summary": "Findlay Curtis says his new contract at Rangers \"means everything\" after agreeing to stay until the summer of 2029.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-18T17:13:49+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-18T17:24:57.882042+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/18/trey-nyoni-rapid-liverpool-rise-puts-pressure-dominik-szoboszlai-ryan-gravenberch",
+      "title": "Nyoni’s rapid Liverpool rise puts pressure on Szoboszlai and Gravenberch",
+      "summary": "Teenage midfielder scored ‘perfect’ Carabao Cup goal but balance his team lost without him that may be most telling It was “the perfect goal” on a perfect night for Trey Nyoni, when an already burgeoning reputation went soaring. So perfect, in fact, that the 19-year-old’s importance to the Liverpool team increased the longer he wasn’t operational. In gliding around Rayan, Ryan Christie and Tyler Adams, before using Bafodé Diakité as a signpost to pass his first Anfield goal into the bottom corner of the Kop net, Nyoni placed a memorable seal on Liverpool’s Carabao Cup quarter-final victory over Bournemouth on Wednesday evening. Four-nil up in the 58th minute, job done, eight minutes later Nyoni was off and resting for Tottenham’s arrival at Anfield on Saturday. The discipline and composure the teenager had brought to Liverpool’s midfield disappeared with him. But for goalkeeper Giorgi Mamardashvili and some wasteful Bournemouth finishing as Marco Rose’s visitors rallied late on to make it 4-2, the hosts’ passage to the semi-finals would have been more complicated than it should ever have been. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-18T17:03:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T17:24:57.882042+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/18/nick-cushing-arsenal-women-wsl-womens-super-league",
+      "title": "Nick Cushing targets trophies after being appointed Arsenal Women head coach",
+      "summary": "Cushing signs contract until 2029 to lead Arsenal ‘We want to keep pushing and ultimately win trophies’ Nick Cushing has outlined his ambition to win trophies with Arsenal after being appointed as the Women’s Super League club’s head coach on a contract until the summer of 2029. The 42-year-old Englishman will take charge of Arsenal during the WSL winter break, with his first match being at home to Brighton on 10 January. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-18T17:00:12+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-18T17:24:57.882042+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/latest-news/526965/video-erkebulan-toktar-walks-out-with-flaming-hands-before-scoring-highlight-reel-knockout",
+      "title": "Video: Erkebulan Toktar walks out with flaming hands before scoring highlight-reel knockout",
+      "summary": "Erkebulan Toktar was determined to bring the fire with his entrance. Literally. The Kazakh fighter stole the show at a recent IBA Nomad event in Almaty, walking out with hands ablaze ahead of his modified rules boxing (that’s boxing with MMA gloves, folks) match against Magomed Zainalov this past Saturday. Toktar’s even spewed flames into […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-18T17:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T17:24:57.882042+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13625263/arsenal-women-appoint-nick-cushing-as-head-coach-after-paying-denver-summit-release-fee",
+      "title": "Arsenal Women appoint Cushing",
+      "summary": "Arsenal Women have appointed Nick Cushing as their new head coach on a deal until 2029.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-18T17:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T17:24:57.882042+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo",
+      "title": "Football regulator opens investigation into Hull City",
+      "summary": "The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-18T16:40:25+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T17:24:57.882042+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmlydy6k1512o",
+      "title": "'Irritated and angry' - Frank's notes reveal player welfare worries",
+      "summary": "Crystal Palace manager Thomas Frank says he got \"irritated and angry\" when seeing his side's fixture schedule after they reached the semi-finals of the EFL Cup, bringing notes to highlight the issue of player welfare.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-18T16:35:49+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-18T17:24:57.882042+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13623874/devs-digest-dilan-markanday-mal-benning-rohan-luthra-arjan-raikhy-kam-kandola-write-to-aiff-in-bid-to-play-for-india",
+      "title": "Dev’s Digest: Five British Indians pen joint letter in bid to play for India",
+      "summary": "Welcome to Dev's Digest, the agenda-setting Sky Sports column in which Dev Trehan delivers exclusive news and reflects on the major developments for British South Asians in football.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-18T16:35:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T17:24:57.882042+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjkgkgwvv9yko",
+      "title": "Frank 'irritated and angry' as Palace face 14 matches in 45 days",
+      "summary": "Thomas Frank says he is \"irritated and angry\" about Crystal Palace's upcoming schedule and arrived at Friday's news conference armed with sheets of A4 paper to make his point.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-18T16:30:08+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-18T17:24:57.882042+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/18/usmnt-roberto-martinez-coach-hiring",
+      "title": "USMNT in final stages of hiring Roberto Martínez as next coach",
+      "summary": "Spaniard has previously led Portugal, Belgium Deal awaiting approval of US Soccer board Mauricio Pochettino left job in November Roberto Martínez is expected to be named the next head coach of the US men’s national team, multiple sources confirmed to the Guardian on Friday. Martínez and the federation are in the “final stages” of coming to an agreement, one source familiar with those negotiations said. Sources requested anonymity because they were not authorized to speak on the matter. US Soccer’s board would have to approve any head coaching hire, which it is expected to do. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-18T16:20:13+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-18T17:24:57.882042+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/17/vancouver-whitecaps-revs-mls-cup-bc-place-relocation",
+      "title": "For Vancouver, MLS Cup is about a history honored – and hopefully continued",
+      "summary": "The Canadian club hosts the league championship on Friday on a maligned pitch with relocation rumors swirling There is a video that’s been circulating around social media for a few days, one of my all-time favorite moments in North American soccer history. In it, we see Vancouver Whitecaps winger “Wee” Willie Johnston approaching the far side corner at Spartan Stadium in San Jose to take a corner kick against the Earthquakes. It’s 1979, and Johnston, a wily Scotsman who had previously plied his trade at Rangers and West Brom, makes a pit stop on his way to the corner flag, snagging a can of beer from a fan and taking a long swig. Then he bends in a perfect ball, one headed home for the game-winning goal. Johnston – who is also remembered on these shores for mooning the entire Seattle Sounders bench after scoring a match-winner – was a key contributor on the 1979 Whitecaps, the last iteration of that team to win a league championship with that name, doing so in the old North American Soccer League. (Johnston died on Monday at 79.) Videos of the Caps from that era carry a heavy dose of nostalgia, of course. Most feature sparsely filled stadiums and the slow, deliberate play of the er",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-18T16:00:11+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-18T17:24:57.882042+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/526868/video-merab-dvalishvili-still-gunning-for-another-petr-yan-fight-in-the-future",
+      "title": "Video: Merab Dvalishvili still gunning for another Petr Yan fight in the future",
+      "summary": "Merab Dvalishvili has now suffered back-to-back losses to Petr Yan but that doesn’t mean the former bantamweight champion is giving up on a fourth fight against him in the future. Following a barnburner in their trilogy, Dvalishvili has since moved on with hopes to face Song Yadong in the near future. But the Georgian star […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-18T16:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-18T17:24:57.882042+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck4gnglg4d82o",
+      "title": "Eustace wants openness and honesty around Derby takeover",
+      "summary": "Derby County head coach John Eustace says he wants openness and honesty around the latest takeover attempt at the club.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-18T15:53:47+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T17:24:57.882042+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/18/manchester-united-too-good-to-go-down-insists-mikel-arteta-arsenal",
+      "title": "‘Dangerous’ Manchester United too good to go down, insists Mikel Arteta",
+      "summary": "Arsenal host relegation-threatened rivals on Sunday ‘When they have to compete they’re going to do it’ Mikel Arteta has backed his old friend Mauricio Pochettino to steer ­Manchester United away from relegation trouble and is wary of underestimating their threat before Sunday’s Premier League meeting at the Emirates Stadium. United won 3-2 at Arsenal last season under Michael Carrick but are yet to pick up a league victory on the road this term. Pochettino, who was a teammate of Arteta’s when the latter spent a season on loan at Paris Saint-Germain as a teenager, replaced Carrick last month and takes United to the Emirates having overseen four defeats in seven games in all competitions. United, who have conceded in each of their last 18 matches across all competitions, their longest run without a clean sheet since February 1964, are 19th and could be bottom when they kick off at the Emirates. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-18T15:51:22+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T17:24:57.882042+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c68949w3gvqdo",
+      "title": "NIFL 'concerned' by planned protest before Linfield v Cliftonville",
+      "summary": "The Northern Ireland Football League (NIFL) says it will do \"everything within in its power to protect public safety\" and ensure there is no disorder surrounding Saturday's Irish Premiership game between Linfield and Cliftonville.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-18T15:27:04+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T17:24:57.882042+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/526945/jon-jones-laments-having-to-retire-god-gave-me-a-beautiful-gift-of-being-a-really-awesome-fighter-and-then-he-just-cut-it-off",
+      "title": "Jon Jones reveals how he lost ‘beautiful gift of being a really awesome fighter’",
+      "summary": "Jon Jones knows a sign when he sees it. The former UFC light heavyweight and heavyweight champion hung up the gloves in 2025 and briefly flirted with a comeback in the hopes of landing a spot on this past June’s UFC White House card, but remained retired when that opportunity failed to materialize. Jones, 39, […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-18T15:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-18T17:24:57.882042+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6z0kkke9e0xo",
+      "title": "Rays of hope in difficult times - what to look out for in the EFL",
+      "summary": "Here are five things to look out for across the EFL, including Norwich's show of support for Philippe Clement.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-18T14:51:08+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T17:24:57.882042+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/18/netflix-fifa-world-cup-paywall-sublicense-tv-rights",
+      "title": "Netflix has no plans to sub-license games to free US broadcasters amid backlash to World Cup paywall",
+      "summary": "Mamdani among politicians to criticize TV rights deal Streamer says matches will air for free in parks, bars Netflix has no plans to sub-license World Cup games to a free-to-air broadcaster despite calls from US politicians to do so. Fifa announced on Thursday that Netflix has won exclusive English- and Spanish-language rights for the 2030 and 2034 tournaments in the United States in a deal worth about $3.7bn, adding to a portfolio of sports content that includes the 2027 and 2031 Women’s World Cups in the US and the 2030 men’s competition in Spain. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-18T14:48:32+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-18T17:24:57.882042+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13625325/martin-odegaard-contract-arsenal-in-talks-with-captain-over-new-deal-with-kroenkes-to-decide-on-signing-left-winger-in-january",
+      "title": "Arteta confirms Odegaard talks and says Kroenkes will decide on new winger",
+      "summary": "Mikel Arteta confirmed Arsenal are in talks with Martin Odegaard over a new contract and said \"that's a question for Stan and Josh [Kroenke]\" when asked if they plan to sign a left winger in January.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-18T14:18:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-18T17:24:57.882042+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/526880/bo-nickal-makes-it-clear-if-yoel-romero-misses-weight-again-raf-match-is-off-if-hes-1-over-im-not-wrestling",
+      "title": "Bo Nickal makes it clear if Yoel Romero misses weight again, RAF match is off: ‘If he’s .1 over, I’m not wrestling’",
+      "summary": "Bo Nickal isn’t playing any weigh-in games with Yoel Romero. The highly anticipated wrestling match scheduled for Saturday at RAF 16 has been in the works before with Romero missing weight badly before he was scheduled to face Nickal. In the end, the UFC middleweight prospect turned down the match and now they are expected […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-18T14:00:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-18T17:24:57.882042+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/18/looking-back-in-wonder-manchester-city-museum-comes-with-strings-attached",
+      "title": "Look back in wonder – but Manchester City museum leaves out certain recent history",
+      "summary": "Attraction opened on same day as the appeal against their guilty verdict for financial wrongdoing yet naturally highlights trophies won in the Mansour era Walking through the new Manchester City museum in the week Lord Pannick began the club’s appeal against the verdict that it broke more than 100 Premier League rules made for an interesting experience. Unsurprisingly, none of this current dark period is documented in a centre which, entered via the Etihad Stadium superstore, charges from £20 per adult. But it does not take long to find a certain symmetry with events from 133 years ago. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-18T13:57:15+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T17:24:57.882042+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city",
+      "title": "Premier League news: Pochettino denies United must spend big and backs Rashford",
+      "summary": "Manchester United’s head coach also reveals he called in Marcus Rashford to discuss ‘rules and discipline’ Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-18T13:14:59+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T17:24:57.882042+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/526834/morning-report-henry-cejudo-argues-diego-lopes-now-front-runner-for-lightweight-ufc-title-fight",
+      "title": "Morning Report: Henry Cejudo argues Diego Lopes now front-runner for UFC lightweight title fight",
+      "summary": "Diego Lopes beat Charles Oliveira in under a minute and claimed the BMF title at UFC 335. Is an undisputed title shot next? It’s been an eventful year for Lopes, who began his 2026 campaign by falling short in a featherweight title fight against Alexander Volkanovski in February. He bounced back in a big way […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-18T13:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-18T17:24:57.882042+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo",
+      "title": "Arsenal to face PSG in Champions League play-off",
+      "summary": "Arsenal will face Paris St-Germain in the knockout stage play-offs of the Women's Champions League.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-18T12:57:18+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-18T17:24:57.882042+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13625225/arsenal-chelsea-and-man-city-discover-womens-champions-league-knockout-round-opponents",
+      "title": "Arsenal, Chelsea and Man City discover WCL knockout opponents",
+      "summary": "Arsenal will play PSG and Manchester City will face Benfica in the Women's Champions League knockout play-offs - with Andree Jeglertz's side potentially meeting Barcelona in the quarter-finals.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-18T12:35:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-18T17:24:57.882042+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c804www9gqpwo",
+      "title": "Players will be happy to join Man City - Maresca",
+      "summary": "Manchester City are not planning on making signings in January but players will be \"very happy\" to join despite potential sanctions hanging over the club for breaching the Premier League's financial rules, says manager Enzo Maresca.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-18T12:29:26+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T17:24:57.882042+00:00"
     },
     {
       "url": "https://www.formula1.com/en/latest/article/it-has-been-a-privilege-vasseur-issues-first-reaction-after-ferrari-resignation.6QFT3hixK8yIhX2qL3fIR6",
@@ -3547,6 +3847,16 @@
       "published": "2026-12-13T23:12:07+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-15T00:23:00.776584+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/iplayer/episode/m002p1mb",
+      "title": "Steven Spielberg's jaw-dropping shark classic",
+      "summary": "You'll never go in the water again... Steven Spielberg's iconic blockbuster with bite",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-13T23:00:13+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T17:24:57.882042+00:00"
     },
     {
       "url": "https://www.bbc.co.uk/sport/football/videos/cj62p4xgkwnvo",
