@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-17T21:44:57.615956+00:00",
+  "generated_at": "2026-12-18T11:56:08.969070+00:00",
   "stats": {
-    "total": 3921,
+    "total": 3956,
     "categories": {
-      "football": 2554,
-      "formula1": 751,
-      "ufc": 616
+      "football": 2583,
+      "formula1": 754,
+      "ufc": 619
     },
     "priorities": {
-      "HIGH": 1346,
-      "LOW": 2138,
-      "MEDIUM": 437
+      "HIGH": 1355,
+      "LOW": 2160,
+      "MEDIUM": 441
     },
     "sources": 8,
-    "last_scan": "2026-12-17T21:44:56.232887+00:00",
-    "last_scan_new": 48,
+    "last_scan": "2026-12-18T11:56:07.093713+00:00",
+    "last_scan_new": 35,
     "last_scan_errors": 0
   },
   "articles": [
@@ -27,6 +27,346 @@
       "published": "2026-12-25T15:36:25+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-09T19:54:10.868461+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/it-has-been-a-privilege-vasseur-issues-first-reaction-after-ferrari-resignation.6QFT3hixK8yIhX2qL3fIR6",
+      "title": "Vasseur issues first reaction after Ferrari resignation",
+      "summary": "Fred Vasseur has spoken out for the first time following his unexpected resignation from his role as Ferrari Team Principal.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-18T11:56:07.093713+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/ferrari-announce-another-senior-departure-in-the-wake-of-vasseurs-resignation.4X6FSLAq0doHVRa0GbZKqf",
+      "title": "Ferrari announce another senior departure after Vasseur exit",
+      "summary": "Ferrari’s Head of Track Engineering, Matteo Togninalli, has left the team days after Fred Vasseur resigned with immediate effect.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-18T11:56:07.093713+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo",
+      "title": "Man Utd boss Pochettino happy with Rashford talks",
+      "summary": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-18T11:52:33+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T11:56:07.093713+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13625006/liverpool-vs-spurs-two-clubs-in-transition-meet-as-andoni-iraola-and-roberto-de-zerbi-try-to-make-their-mark",
+      "title": "How are Iraola and De Zerbi's Liverpool and Spurs projects progressing?",
+      "summary": "Liverpool face Spurs, live on Sky Sports at Anfield on Saturday, in a meeting between two sides in transition.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-18T11:47:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T11:56:07.093713+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/live/2026/dec/18/weekend-football-countdown-premier-league-latest-and-more-football-news-live",
+      "title": "Endrick wants to leave Madrid; Maresca says players will still want to join City; WCL draw: football – live",
+      "summary": "⚽ News and previews heading into the weekend’s action ⚽ Premier League: 10 things to look out for | Mail John The Manchester City head coach, Enzo Maresca , has been speaking about the January transfer window. In City’s case, that may be contingent on a few other factors … “More or less, it is the same. Again, we don’t go for players, just because of the moment or situation. We have a plan, at the moment, the plan is not to go for any position or any player in January but as we know many things can happen in January.” Reports in Germany that the Gunners have already agreed personal terms have prompted Leipzig’s managing director, Marcel Schäfer, to confirm that Nusa will remain at the club until at least the end of this season. “We will keep Antonio at RB Leipzig beyond the winter transfer window,” he told Sky Sports in Germany. “He has developed tremendously over the past two years, both in terms of his footballing ability and physically. He is a fit, strong and extremely resilient player who is enormously important to our team. We have ambitious sporting goals and want to enjoy a successful season together with him.” Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-18T11:43:29+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-18T11:56:07.093713+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13625264/mauricio-pochettino-says-manchester-united-still-more-attractive-for-new-players-than-90-per-cent-of-clubs-in-the-world",
+      "title": "Poch: Man Utd still more attractive than 90 per cent of clubs - even this season",
+      "summary": "Mauricio Pochettino believes Manchester United are still more attractive to transfer targets than \"90 per cent of clubs\" - even when fighting relegation.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-18T11:30:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-18T11:56:07.093713+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13625253/man-city-transfer-news-enzo-maresca-says-appeal-over-premier-league-charges-will-not-impact-players-wanting-to-join-in-january-window",
+      "title": "Maresca: Appeal process will not impact players wanting to join in January",
+      "summary": "Enzo Maresca says the appeal process relating to Manchester City's Premier League charges will not impact players wanting to join in January.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-18T10:50:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T11:56:07.093713+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnn1g0vz8o",
+      "title": "'We wanted to win for Demi' – Tenerife dedicate win to De Miguel",
+      "summary": "Tenerife honoured late team-mate Jesus de Miguel with a penalty shootout victory over Andorra,",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-18T10:22:59+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T11:56:07.093713+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr15eek80gy0o",
+      "title": "Swindon leave 'mediocre' training ground",
+      "summary": "Swindon Town head coach Andy Woodman tells BBC Radio Wiltshire the Robins' training ground was not up to standard.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-18T10:07:53+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T11:56:07.093713+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/crvg26n3p871o",
+      "title": "Why the Scottish Premiership is Europe's most entertaining league",
+      "summary": "BBC Scotland crunches the numbers and looks across the Scottish Premiership to underline just how wild things have been so far this campaign.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-18T10:04:51+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T11:56:07.093713+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/key-ferrari-f1-engineer-matteo-togninalli-departs-maranello/10883646",
+      "title": "Key Ferrari F1 engineer Togninalli departs Maranello",
+      "summary": "Ferrari's long-standing head of track engineering Matteo Togninalli has left the Formula 1 squad in what is the second major departure following the exit of team principal Fred Vasseur. Togninalli has been a key figure of Ferrari for decades, first joining the Scuderia straight out of university in 2003. Starting in vehicle dynamics, the 49-year-old grew into the roles of race performance ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-18T09:20:57+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T11:56:07.093713+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko",
+      "title": "Araujo opens up on Barca struggles, sleeping tablets and Reds move",
+      "summary": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-18T09:15:33+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T11:56:07.093713+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/18/jack-harrison-new-england-revolution-mls-cup-leeds",
+      "title": "‘Leeds was a big learning point’: Jack Harrison on being valued and aiming high in MLS",
+      "summary": "The revitalized winger has been at the heart of the New England Revolution’s inspired run to their first MLS Cup final since 2014 Upon signing with the New England Revolution this summer, Jack Harrison stated his hopes to add the team to the Boston area’s stable of title-winners. Surely he couldn’t have expected his first chance to follow through on that ambition to come so soon. In July, the Revs bolstered a squad already challenging for a top-four finish in the East by bringing the 30-year-old back to the United States. Down the stretch, and especially since returning from a late-season quad injury, Harrison has been at the heart of an inspired run to the club’s first MLS Cup final since 2014. His pair of assists saw New England past Charlotte, bringing his output to two goals and six helpers across 862 minutes. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-18T09:00:03+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-18T11:56:07.093713+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13624047/should-mauricio-pochettino-wait-to-change-man-utd-style-of-play-until-after-arsenal-trip",
+      "title": "Man Utd need to play 'survival football' but will that work against Arsenal?",
+      "summary": "Manchester United are one bad weekend away from sitting bottom of the Premier League come Christmas Day. The only way to guarantee they aren't, is to get a result away from home against the champions.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-18T09:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-18T11:56:07.093713+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13624780/scottish-premiership-celtic-go-to-aberdeen-and-rangers-host-hearts-live-on-sky-could-there-be-a-change-at-the-top",
+      "title": "All you need to know ahead of HUGE Scot Prem double-header live on Sky!",
+      "summary": "Who will be the Scottish Premiership Christmas number one?",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-18T09:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T11:56:07.093713+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cme8770r5y50o",
+      "title": "92 of 92: 'Shambolic' Rotherham struggling to arrest slide",
+      "summary": "BBC Sport looks at how Rotherham United have gone from the Championship to bottom of the Football League in three seasons.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-18T08:15:28+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-18T11:56:07.093713+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o",
+      "title": "'Bring on relegation' - why some Man Utd fans want the drop",
+      "summary": "Some Manchester United fans want the club to get relegated because they believe it will lead to a change of ownership - but is that certain to happen?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-18T08:13:49+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T11:56:07.093713+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o",
+      "title": "Brazil striker Endrick wants to leave Real Madrid",
+      "summary": "Striker Endrick, who has started only two game for Real Madrid this season, says: \"I hope to leave in January or late December so I can play again.\"",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-18T08:02:40+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T11:56:07.093713+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/18/nick-cushing-arsenal-women-wsl",
+      "title": "Nick Cushing may not set pulses raising but is a safe-hands choice for Arsenal | Tom Garry",
+      "summary": "Incoming coach does not offer a sea-change in direction or style, but WSL honour roll is brimful of silverware From the moment it became clear Arsenal were searching for a head coach, Nick Cushing was on the top of their wishlist for one key reason: Women’s Super League experience. His CV features six major trophies and extensive exposure to major domestic cup finals and made Arsenal believe he can deliver the silverware they crave. Arsenal have reportedly paid a release clause of $1.1m (£860,000) to Denver Summit, with whom he was under contract until 2028. To spend such a significant sum on a head coach, in the context of expenditure in the women’s game, is a strong statement. With it will come a high level of pressure. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-18T08:00:04+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-18T11:56:07.093713+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/18/jaidon-anthony-interview-brentford",
+      "title": "‘Football is never linear’: Jaidon Anthony on Hackney cage football, wing play and Brentford",
+      "summary": "Bees are benefiting from 27-year-old’s creativity after his winding road from Arsenal’s academy to ups and downs between the top two tiers Jaidon Anthony embodies perseverance. The Brentford winger spent a decade in Arsenal’s academy but was released at 16 because of his size. “I was too small and really struggled physically,” Anthony says on a grey afternoon at Brentford’s training ground. “I was about 5ft 5in and very skinny. I was always quite good technically and managed that way. But as you’re growing up you need that physicality and my body hadn’t adapted. Obviously, I didn’t know if I was going to have a growth spurt, so it was about learning how to adapt my game. I thought I’d done that quite well but time waits for no one.” It is a ruthless business. Anthony feels no bitterness towards Arsenal. He looks back fondly, picking out Kwame Ampadu as one of the coaches who guided him at youth level, but it was not easy for a talented kid to work out why his body was letting him down. Anthony went on trials and experienced more rejection before landing at Bournemouth in 2016. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-18T08:00:02+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T11:56:07.093713+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sounds/play/p0pty0jr",
+      "title": "Listen: Managerial drama, title dreams and Christmas villains",
+      "summary": "Dundee's manager hunt, Motherwell's struggles and do Hearts have title ambitions?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-18T08:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T11:56:07.093713+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13624546/eric-cantona-documentary-man-utd-legend-on-search-for-freedom-and-how-sir-alex-fergusons-backing-helped-discover-his-best",
+      "title": "Fergie, freedom and a Flower of Evil - but did Cantona say it?",
+      "summary": "\"I am a 'Flower of Evil' - but I am a flower of evil in a land of wonderful flowers, with thousands of colours, wonderful ones.\"",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-18T08:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T11:56:07.093713+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6wy448mk79wo",
+      "title": "Vignal eyes Dundee head coach job - gossip",
+      "summary": "Gregory Vignal wants to be Dundee head coach, while Neil Lennon would never rule out another Celtic return as Aalborg are linked with St Mirren's Eseosa Sule.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-18T07:28:42+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T11:56:07.093713+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8vg22q2z269o",
+      "title": "Time to buy Chelsea attackers? FPL gameweek 16 dilemmas",
+      "summary": "BBC Sport FPL expert Gianni Buttice looks at some of the biggest dilemmas facing Fantasy Premier League managers heading into gameweek 16.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-18T07:11:21+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T11:56:07.093713+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cklyww39400zo",
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-18T06:31:14+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T11:56:07.093713+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/boxing/526906/misfits-boxing-results-demoor-vs-arlovski-new-blood",
+      "title": "Misfits Boxing Results: DeMoor vs. Arlovski",
+      "summary": "MMA Fighting has Misfits Boxing results for the DeMoor vs. Arlovski fight card and more from the Municipal Stadium in Nashville, Tenn., on Friday evening. In the main event, Misfits Boxing heavyweight champion and former reality TV star Chase DeMoor defends his title against former UFC heavyweight champion Andrei Arlovski. Arlovski is making his Misfits […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-18T05:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-18T11:56:07.093713+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/pfl/526589/mitch-mckee-wants-raf-match-with-danny-sabatello-or-one-of-those-ufc-guys-after-pfl-title-fight",
+      "title": "Mitch McKee wants RAF match with Danny Sabatello or ‘one of those UFC guys’ after PFL title fight",
+      "summary": "PFL bantamweight contender Mitch McKee wants to follow the trend and be the next MMA talent to jump over to Real American Freestyle for some wrestling matches in 2027. McKee, who competed in the 2020 U.S. Olympic Team Trials before making the transition to MMA in late 2021, is locked in on his upcoming PFL […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-18T01:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-18T11:56:07.093713+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend",
+      "title": "Premier League: 10 things to look out for this weekend",
+      "summary": "Buoyant Hull head for City, Sunderland’s Malick Fofana needs time, and Chelsea will have a dead-ball plan for Villa It might be instructive to hear the views of away fans on Newcastle’s proposal to leave St James’ Park . Brentford left Griffin Park in 2020 and have rarely looked back, even if fans may hark back to the old place, with its pubs on all four corners. Although these clubs have a different outlook, Newcastle’s the haughtier legacy, the west London side are five places above their visitors from a one-club city. The gap is only three points, as, barring the now habitual flop in the Tyne-Wear derby , Newcastle have been on a decent run, starting with a draw at Arsenal, followed by victories against Brighton and Manchester United, and last week’s 3-0 sweep of Ipswich. At Portman Road, Newcastle made a fast start , scoring all their goals within the first 10 minutes. In winning 2-0 at Fulham , Brentford did similar, scoring twice in the opening 12 minutes. John Brewin Brentford v Newcastle, Saturday 12.30pm (all times GMT) . Manchester City v Hull, Saturday 3pm Bournemouth v Coventry, Saturday 3pm Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-18T00:01:51+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-18T11:56:07.093713+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o",
+      "title": "Vrancken's Hearts keep believing to secure landmark win",
+      "summary": "Wouter Vrancken lavishes praise on his Hearts players for their belief as they secure a Conference League play-off tie in February.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-17T23:14:55+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T11:56:07.093713+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo",
+      "title": "Netflix wins US rights for 2030 & 2034 World Cups",
+      "summary": "Netflix wins the rights to show the 2030 and 2034 men's World Cups in the United States.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-17T23:09:32+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T11:56:07.093713+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/raf-wrestling/526887/raf-executives-explain-why-umar-nurmagomedov-was-brought-back-after-abu-dhabi-brawl-and-imprisonment",
+      "title": "RAF executives explain why Umar Nurmagomedov was brought back after Abu Dhabi brawl and imprisonment",
+      "summary": "Umar Nurmagomedov is already set to wrestle for RAF again, two months after being released from an Abu Dhabi prison. This past November, Umar, his brother Usman Nurmagomedov, and several of their associates ambushed rival Merab Dvalishvili at a hotel just days ahead of Umar’s scheduled matchup with Urijah Faber at RAF Abu Dhabi. The […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-17T23:00:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-18T11:56:07.093713+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o",
+      "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
+      "summary": "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-17T22:30:26+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T11:56:07.093713+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four",
+      "title": "Carabao Cup semis confirmed as four HUGE fixture pile-ups revealed",
+      "summary": "An all-Merseyside Carabao Cup final is possible after Everton and Liverpool were kept apart in the semi-final draw.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-17T22:21:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-18T11:56:07.093713+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/17/fleetwood-everton-carabao-cup-quarter-final-match-report",
+      "title": "Barry at the double as dominant Everton end Fleetwood’s Carabao Cup adventure",
+      "summary": "The neutral was left disappointed as Everton breezed into the Carabao Cup semi-finals at the expense of the League Two side Fleetwood. It was professionalism personified from the Premier League side as they ensured there would be no repeat of the Cod Army’s heroics when they dumped out Arsenal in the last round . If the focus was on Fleetwood in the buildup, Everton were able to ruin the party with limited notice to reach the semi-finals of a major competition for the first time since 2016. Thierno Barry scored twice between James Tarkowski’s first-half strike and Tyrique George’s late cherry on top, to make light work of Fleetwood on what turned out to be a straightforward night for David Moyes’s side, who will face Manchester City in the last four. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-17T21:57:43+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T11:56:07.093713+00:00"
     },
     {
       "url": "https://www.formula1.com/en/latest/article/behind-the-scenes-of-the-ferrari-media-summit-that-came-days-after-vasseurs-departure.5tzRAftMbNnAGiBueUe6Et",
@@ -527,6 +867,16 @@
       "published": "2026-12-17T12:00:00+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-17T12:17:56.816331+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13623727/sydie-peck-interview-it-still-hurts-sheffield-united-midfielder-determined-to-make-up-for-play-off-final-defeat",
+      "title": "'It still hurts' - Peck determined to lead Sheff Utd to PL after Wembley heartache",
+      "summary": "On a personal level, it was undoubtedly the crowning night of Sydie Peck's career so far.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-17T12:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-18T11:56:07.093713+00:00"
     },
     {
       "url": "https://www.bbc.co.uk/sport/articles/ck7822nvnxq8o",
