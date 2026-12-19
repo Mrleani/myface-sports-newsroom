@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-19T11:26:53.798942+00:00",
+  "generated_at": "2026-12-19T16:28:23.222666+00:00",
   "stats": {
-    "total": 4031,
+    "total": 4050,
     "categories": {
-      "football": 2635,
-      "formula1": 758,
-      "ufc": 638
+      "football": 2651,
+      "formula1": 759,
+      "ufc": 640
     },
     "priorities": {
-      "HIGH": 1378,
-      "LOW": 2206,
-      "MEDIUM": 447
+      "HIGH": 1382,
+      "LOW": 2220,
+      "MEDIUM": 448
     },
     "sources": 8,
-    "last_scan": "2026-12-19T11:26:52.550126+00:00",
-    "last_scan_new": 25,
+    "last_scan": "2026-12-19T16:28:21.846054+00:00",
+    "last_scan_new": 19,
     "last_scan_errors": 0
   },
   "articles": [
@@ -27,6 +27,196 @@
       "published": "2026-12-25T15:36:25+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-09T19:54:10.868461+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/from-hirakawa-to-sarrazin-whatever-happened-to-these-one-time-grand-prix-racers.QJAdoNtBDiXvoOZAxaROy",
+      "title": "Whatever happened to these one-time Grand Prix racers?",
+      "summary": "It would be difficult to find a racer who’d say no to the offer of an F1 drive, even if it only lasted for one Grand Prix – but what happened to those who took up the opportunity?",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-19T16:28:21.846054+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/live/2026/dec/19/manchester-city-hull-leeds-fulham-bournemouth-coventry-premier-league-updates",
+      "title": "Manchester City v Hull, Leeds v Fulham: Premier League, EFL and more – live",
+      "summary": "⚽ Updates from Saturday’s big 3pm kick-offs ⚽ Ten things to look for | Live scores | Tables Rayan Cherki starts a Premier League game for the first time since City’s defeat at Nottingham Forest on 7 November. Hull bring in Mohamed Belloumi for the injured Oli McBurnie. Man City (4-2-3-1) Donnarumma; Khusanov, Dias, Guehi, Gvardiol; Fernandez, Anderson; Ndiaye, Cherki, Doku; Haaland. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-19T16:14:14+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T16:28:21.846054+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/live/2026/dec/19/liverpool-v-tottenham-premier-league-live",
+      "title": "Liverpool v Tottenham: Premier League – live",
+      "summary": "⚽ Premier League updates from the 5.30pm GMT kick-off ⚽ Live scores | Message Scott Three months is an awfully long time in football. Back in September, Roberto De Zerbi’s new-look Tottenham Hotspur were struggling, while Dominik Szoboszlai was the darling of the Liverpool midfield. Look! But since then, Spurs have put in a couple of extremely promising performances against their biggest rivals. An authoritative win at Chelsea; the best of a draw with Arsenal. Meanwhile poor old Szoboszlai has suffered a major slump in form, toiling in the shadow of the emerging Trey Nyoni. Just three months! And four days, to be exact. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-19T16:00:40+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-19T16:28:21.846054+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/ilia-topuria-steps-mob-control",
+      "title": "Ilia Topuria Steps Into Mob Control!",
+      "summary": "UFC Teams Up With Mob Control To Bring Ilia Topuria Into The Game Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-19T15:37:03+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T16:28:21.846054+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa",
+      "title": "Mary Earps saves another penalty as London City Lionesses beat Aston Villa",
+      "summary": "Earps saves sixth penalty in four days Chelsea extend lead at top after beating Brighton Former England goalkeeper Mary Earps saved her sixth penalty in four days as London City Lionesses secured a 1-0 win at Aston Villa . Earps recorded an extraordinary five spot-kick saves in the Players Cup shootout win against Bristol City on Wednesday and on Saturday she denied Lynn Wilms five minutes before half-time. Jana Fernández broke the deadlock for the visitors with a six-yard header in the 72nd minute. London City were dealt a thumping 5-1 defeat in their last WSL outing with Earps starting that fixture on the bench. But she was restored to the lineup for the Players Cup win and her penalty save – after Alanna Kennedy fouled Lucia Kendall – and subsequent clean sheet, propelled her side above Manchester City and into second in the table. Wilms fired her penalty straight at Earps and missed a golden opportunity with the rebound. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-19T15:36:58+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T16:28:21.846054+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/19/vancouver-whitecaps-mls-cup-new-england-revolution-mathias-laborda",
+      "title": "As MLS champions, the Vancouver Whitecaps proved to be a juggernaut of depth",
+      "summary": "To win a league built around the star power, Vancouver’s key moment came from two unexpected substitutes Throughout the week of MLS Cup, the rain in Vancouver has refused to relent. It hasn’t been notable for any ferocity – locals would rightly bristle at accusations of this varying from the region’s seasonal custom. Instead, the clouds have focused their efforts for a marathon rather than a sprint. That’s just how it goes in Vancouver; either grab your umbrella to weather it, or the city will go about its merry way without you. In Friday’s 1-0 win in MLS Cup, their beloved Whitecaps operated with a similar blend of discipline and inevitability – though the figures that delivered the club’s first MLS title were far from inevitable. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-19T15:32:04+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-19T16:28:21.846054+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/live/559600",
+      "title": "Liverpool vs Tottenham: Szoboszlai at RB, Fernandes starts LIVE!",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-19T15:30:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T16:28:21.846054+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/aston-villa-women-vs-london-city-lionesses/report/575840",
+      "title": "Earps saves ANOTHER penalty in London City win at Villa",
+      "summary": "Former England goalkeeper Mary Earps saved her sixth penalty in four days as London City Lionesses secured a 1-0 win at Aston Villa in the WSL.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-19T15:30:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T16:28:21.846054+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/19/championship-roundup-birmingham-west-ham-middlesbrough-wolves-stoke",
+      "title": "Championship roundup: Ajala banishes West Ham’s away-day blues at Birmingham",
+      "summary": "Birmingham suffer only second home defeat of season Strugglers Watford cling on for first win since 3 November West Ham put their recent away-day blues behind them to beat Birmingham 2-0 at St Andrew’s. Konstantinos Mavropanos’s eighth league goal of the season and a first from full debutant Josh Ajala sealed their first away win in five games. The visitors, who have now won two in a row, took their chances while Birmingham wasted theirs, having 15 efforts to West Ham’s eight. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-19T14:50:40+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-19T16:28:21.846054+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/bournemouth-vs-coventry-city/live/559595",
+      "title": "Silva's header gives Bournemouth lead vs Coventry LIVE!",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-19T14:48:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T16:28:21.846054+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/19/brentford-newcastle-premier-league-match-report",
+      "title": "Newcastle hit four to crush Brentford after costly Caoimhín Kelleher red card",
+      "summary": "The rule is simple: if Brentford get to half-time with 11 men, they do not lose. But they did not, with Caoimhín Kelleher sent off after 31 minutes, and so they did. Newcastle inflicted on Keith Andrews’s side their third defeat of the season and pulled level on points with them. They have won four of their past five and the relegation anxiety that was just beginning to sprout at the start of November has been firmly banished. That turnaround has been based on form away from St James’ Park: no side has picked up more away points this season than Newcastle. “We deliver our best in away matches,” said Matthias Jaissle, “but I can’t find a reason why it’s different from playing at home. In these matches we are turning little things in our direction.” Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-19T14:37:51+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T16:28:21.846054+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/brentford-vs-newcastle-united/report/559596",
+      "title": "Barnes hits double as Newcastle run riot at 10-man Brentford after Kelleher red",
+      "summary": "Harvey Barnes’ double helped Newcastle to a 4-1 turnaround win at 10-man Brentford, who had led 1-0 before Caoimhin Kelleher’s red card.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-19T14:20:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T16:28:21.846054+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/latest-news/526959/missed-fists-fighter-disqualified-for-spitting-in-opponents-face",
+      "title": "Missed Fists: Fighter disqualified for spitting in opponent’s face",
+      "summary": "Welcome to the latest edition of Missed Fists where we shine a light on fights from across the globe that may have been overlooked in these hectic times where it seems like there’s an MMA show every other day. The UFC is done for the year, and while RAF, PFL, and GFL (!!!) are all […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-19T14:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T16:28:21.846054+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/birmingham-city-vs-west-ham-united/report/560750",
+      "title": "Mavropanos scores again as West Ham win at Birmingham",
+      "summary": "West Ham put their recent away-day blues behind them to beat Birmingham 2-0 in the Championship at St Andrew's.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-19T14:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-19T16:28:21.846054+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/brighton-and-hove-albion-women-vs-chelsea-women/report/575839",
+      "title": "Chelsea edge past Brighton to extend WSL lead ahead of winter break",
+      "summary": "Chelsea finished 2026 with a narrow 2-1 win at Brighton in the WSL, maintaining their unbeaten run this season and their spot at the top of the table over Christmas.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-19T14:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T16:28:21.846054+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/manchester-city-vs-hull-city/live/559601",
+      "title": "Haaland denied penalty but Man City still lead Hull LIVE!",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-19T13:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T16:28:21.846054+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/leeds-united-vs-fulham/live/559599",
+      "title": "Calvert-Lewin goes close vs 10-man Fulham LIVE!",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-19T13:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T16:28:21.846054+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no",
+      "title": "Door 'even more closed' on Endrick exit - Mourinho",
+      "summary": "Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-19T11:42:40+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T16:28:21.846054+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/middlesbrough-vs-portsmouth/live/560754",
+      "title": "Breakthrough! Middlesbrough take the lead against Portsmouth LIVE!",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-19T11:30:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T16:28:21.846054+00:00"
     },
     {
       "url": "https://www.theguardian.com/football/live/2026/dec/19/matchday-live-news-updates-premier-league-wsl-efl",
