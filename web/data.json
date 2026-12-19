@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-19T16:28:23.222666+00:00",
+  "generated_at": "2026-12-19T20:50:42.291308+00:00",
   "stats": {
-    "total": 4050,
+    "total": 4092,
     "categories": {
-      "football": 2651,
-      "formula1": 759,
-      "ufc": 640
+      "football": 2689,
+      "formula1": 761,
+      "ufc": 642
     },
     "priorities": {
-      "HIGH": 1382,
-      "LOW": 2220,
-      "MEDIUM": 448
+      "HIGH": 1387,
+      "LOW": 2254,
+      "MEDIUM": 451
     },
     "sources": 8,
-    "last_scan": "2026-12-19T16:28:21.846054+00:00",
-    "last_scan_new": 19,
+    "last_scan": "2026-12-19T20:50:40.456401+00:00",
+    "last_scan_new": 42,
     "last_scan_errors": 0
   },
   "articles": [
@@ -27,6 +27,416 @@
       "published": "2026-12-25T15:36:25+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-09T19:54:10.868461+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/which-f1-drivers-were-the-most-profitable-for-bettors-in-2026-race-markets.1XhDF8cR4Qz4viWhxRDACs",
+      "title": "Which drivers made the most profit for bettors in 2026?",
+      "summary": "We look at how much profit bettors would have earned backing each driver in every race.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/gallery-check-out-the-best-photos-from-antonellis-special-imola-homecoming.5F9bCwv3jm4JHz9Z5XhSQV",
+      "title": "Check out the best photos from Antonelli’s Imola homecoming",
+      "summary": "Newly-crowned F1 World Champion Kimi Antonelli put on one more show for fans on Saturday as he returned to Italy for a special homecoming.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cvn0d07gz05jo",
+      "title": "Spurs denied 'clear penalty' in Liverpool defeat - De Zerbi",
+      "summary": "Tottenham manager Roberto De Zerbi questions VAR's decision not to award his side a penalty for Bradley Barcola's challenge on Destiny Udogie following their 2-1 Premier League defeat at Liverpool.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-19T20:41:48+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o",
+      "title": "Steve McClaren takes interim charge of Rotherham after Bruce sacking",
+      "summary": "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-19T20:35:02+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/c60mdmy8lv92o",
+      "title": "Liverpool deserved win in 'high-level' game - Iraola",
+      "summary": "Andoni Iraola reacts to his Liverpool side's 2-1 win over Tottenham in an \"open and entertaining\" contest at Anfield.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-19T20:29:47+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13625936/james-maddison-claims-spurs-denied-clear-penalty-at-anfield-jamie-redknapp-its-a-penalty",
+      "title": "'It's a clear foul!' Maddison and Redknapp agree on Spurs' penalty appeal",
+      "summary": "James Maddison claimed that Tottenham Hotspur were denied a clear penalty for a foul on Destiny Udogie by Liverpool's Bradley Barcola. in Spurs' 2-1 defeat at Anfield in the Premier League.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-19T20:20:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13625687/xxxx-premier-league-hits-and-misses",
+      "title": "Gakpo shows why Spurs wanted him; Donnarumma proves a problem for Man City",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-19T20:20:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo",
+      "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
+      "summary": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-19T20:17:15+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/19/european-football-borussia-dortmund-barcelona-milan-roma-psg",
+      "title": "European football: Afonso Moreira double sends Leverkusen top; Milan held by Como",
+      "summary": "Leverkusen cruise to 4-1 win over 10-man Frankfurt Milan seven points adrift of Lazio heading into break Hosts Bayer Leverkusen eased past 10-man Eintracht Frankfurt 4-1 to go top of the Bundesliga after taking an early lead ⁠and then soaking up ⁠almost 50 ​minutes of pressure. Leverkusen moved up to 31 points with their sixth league win on the trot, one point ahead of Borussia Dortmund , who ⁠lost 2-0 at RB Leipzig and finished with nine men. The champions, Bayern Munich , are in ⁠third place on 29 points after Friday’s 2-0 home victory over Werder Bremen , while Leipzig are ​fifth on 25. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-19T20:12:14+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13625933/roberto-de-zerbi-demands-answers-over-spurs-penalty-decision-we-will-wait-for-the-excuse",
+      "title": "De Zerbi: 'We will wait for the excuse' after Spurs denied penalty",
+      "summary": "James Maddison and Roberto De Zerbi were left frustrated by the decision not to award Tottenham a penalty moments before Liverpool scored their late winner in a 2-1 victory at Anfield.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-19T20:09:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/19/pizza-throwing-rivalry-arsenal-manchester-united-mikel-arteta-mauricio-pochettino",
+      "title": "Pizza-throwing rivalry has gone cold but Arteta’s revival offers Pochettino hope | Jonathan Wilson",
+      "summary": "There’ll be no buffet chicanery, just barbs, when leaders Arsenal and fast-fading Manchester United collide on Sunday On Valentine’s Day 1891, Newton Heath LYR (Lancashire & Yorkshire Railway) made the 30-mile trip south to take on Crewe Alexandra in the Football Alliance. “Both sides were within an ace of scoring on several occasions,” Cricket and Football Field reported, before Alf Farman struck for the Heathens on the half-hour. “After the restart Crewe pressed, [John] Pearson and [Billy] Lewis were conspicuous but had hard lines.” Newton Heath won 1-0. In their 17th game of the season, they had kept their first clean sheet. On Sunday, Manchester United go to the Premier League leaders, Arsenal. If they concede, they will equal the record of 16 games from the start of a season without a clean sheet they set in 1890-91, Newton Heath having become Manchester United in 1902 . Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-19T20:00:45+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmy8611vnp78o",
+      "title": "Coventry earn late point to extend Bournemouth's winless run",
+      "summary": "Substitute Tatsuhiro Sakamoto's 89th-minute equaliser earns Coventry City a 1-1 away draw at Bournemouth, as Marco Rose's side go six games without a win in all competitions.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-19T20:00:40+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o",
+      "title": "Barnes scores twice as Newcastle come back to thrash Brentford",
+      "summary": "Harvey Barnes scores twice as Newcastle United come from behind to beat 10-man Brentford 4-1 at the Gtech Community Stadium in the Premier League.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-19T20:00:34+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o",
+      "title": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
+      "summary": "Dominic Calvert-Lewin scores twice as Leeds United beat 10-man Fulham 3-0 at Elland Road, to move up to fifth in the Premier League table.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-19T20:00:31+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no",
+      "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
+      "summary": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to within three points of champions Arsenal at the top of the table.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-19T20:00:18+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-report",
+      "title": "Gakpo double punishes Tottenham as Liverpool stay in touch at the top",
+      "summary": "Cody Gakpo showed Tottenham – and Dominic Solanke in particular – what they lack in front of goal with two clinical finishes to push Liverpool up to third, at least overnight, with a hard-fought win at Anfield. Spurs tried several times to sign Gakpo in the summer, but Liverpool have reaped the benefits of the Netherlands international staying put. Gakpo opened the scoring from a Mateus Fernandes mistake and sealed victory in the 83rd minute after James Maddison had rewarded Spurs’ improved second-half showing with a merited equaliser. Roberto De Zerbi will consider this one that slipped away. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-19T19:46:49+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13625914/liverpool-2-1-tottenham-hotspur-premier-league-highlights",
+      "title": "Gakpo double sees Liverpool jump to third in PL table",
+      "summary": "FREE TO WATCH: Highlights from the Premier League match between Liverpool and Tottenham Hotspur.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-19T19:39:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600",
+      "title": "Gakpo hits double to haunt Spurs again as Liverpool go third",
+      "summary": "Cody Gakpo's double ensured Liverpool moved up to third in the Premier League after a 2-1 victory over Tottenham at Anfield.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-19T19:25:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo",
+      "title": "Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs",
+      "summary": "How Liverpool and Tottenham's players rated in their Premier League match at Anfield.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-19T19:24:58+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm9d7d30304no",
+      "title": "Clement celebrates Norwich win on call with team",
+      "summary": "Norwich City players celebrate win against Wolves with video call with manager Phillippe Clement, who was watching from home.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-19T19:24:12+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/pfl/527154/bafode-gassama-faceplants-coby-bradford-in-8-seconds-for-fastest-knockout-in-pfl-history",
+      "title": "Bafode Gassama faceplants Coby Bradford in 8 seconds for fastest knockout in PFL history",
+      "summary": "Bafode Gassama made history Friday in Lyon, France, with the fastest knockout in company history over Coby Bradford. The former Hexagone MMA champion made his PFL debut on the final card in promotion history and only needed eight seconds to fold Bradford. Bradford shot for a superman punch ,but ate a right cross instead, falling […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-19T19:17:46+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cvde1epdw0jzo",
+      "title": "'Best referees in the galaxy' - Arbeloa fumes after loss",
+      "summary": "Fulham boss Alvaro Arbeloa sarcastically states he has to say the Premier League has \"the best referees in the galaxy\" after several decisions in the 3-0 defeat by Leeds.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-19T19:06:55+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6n90rnxlqr4o",
+      "title": "The Rangers 'revelation' who trains in his local park",
+      "summary": "Kim Min-Su's influence on Rangers is beginning to tell and the youngster is making his presence felt around Glasgow, too.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-19T18:49:48+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o",
+      "title": "Donnarumma slips up again to leave questions over Man City keeper",
+      "summary": "Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-19T18:46:10+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqn4e4803eewo",
+      "title": "Earps saves penalty on WSL return in narrow London City win over Villa",
+      "summary": "Mary Earps saves a penalty on her return to the London City Lionesses starting XI in the WSL, as the visitors secure a narrow 1-0 win over Aston Villa.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-19T18:37:52+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6wy0kk7epjvo",
+      "title": "WSL leaders Chelsea beat gutsy Brighton to extend unbeaten run",
+      "summary": "Chelsea earn a hard-fought 2-1 win away to Brighton & Hove Albion to extend their unbeaten run in the Women's Super League to 21 matches and stay top of the table going into the winter break.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-19T18:37:44+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13625888/man-city-2-1-hull-enzo-maresca-says-he-was-shaking-after-gianluigi-donnarumma-error",
+      "title": "Maresca admits he was 'shaking' after Donnarumma error",
+      "summary": "Enzo Maresca admits he was \"shaking\" after Gianluigi Donnarumma's late error gifted Hull City a goal to tee up a nervy finish in the narrow 2-1 win at the Etihad Stadium.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-19T18:34:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqvg2gekk9v7o",
+      "title": "Man City 'deserved' to win against 'complicated' Hull - Maresca",
+      "summary": "Manchester City manager Enzo Maresca believes his side \"deserved\" their 2-1 Premier League win against Hull City, but admits the visitors caused his team problems at the Etihad Stadium.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-19T18:09:03+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/19/bournemouth-coventry-premier-league-match-report",
+      "title": "Sakamoto grabs late point for Coventry as Bournemouth’s struggles continue",
+      "summary": "Bournemouth’s wild fluctuations continue. Bookending an 11-game winning run, two winless sequences, the latest stretching to six matches. Dogged Coventry dug out their late leveller of António Silva’s header via Tatsuhiro Sakamoto, an unlikely candidate to nod in a corner even if the Japanese winger does has a habit of scoring important goals. Sakamoto’s goal continued another statistical anomaly for Bournemouth. This season, Alex Scott has yet to enjoy victory when starting a Premier League game. A head injury meant he was unable to complete the 90 minutes and his playmaking was missed as Coventry hauled their way back. “We had our moments and we didn’t always use them,” said Marco Rose. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-19T17:57:40+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo",
+      "title": "Jaissle's improving Newcastle are Premier League's best away team",
+      "summary": "Newcastle supporters suffered a painful experience in their last match at St James' Park with a derby loss to Sunderland, but the Magpies' travelling fans are having plenty to celebrate.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-19T17:35:14+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/19/leeds-fulham-premier-league-match-report",
+      "title": "Calvert-Lewin strikes as Leeds punish 10-man Fulham to extend unbeaten home run",
+      "summary": "As Christmas specials go, Leeds eventually played all the right notes, but not necessarily in the right order, as they secured victory despite a disjointed display. It was a confused performance as they struggled to break down 10-man Fulham, Dominic Calvert-Lewin even missed a penalty, but none of it mattered. Leeds are 12 unbeaten at home in the Premier League, the longest run in the top flight, and are eyeing a European spot, aided by Fulham offering up festive gifts. Antonee Robinson picked up two unwanted cards for silly fouls, before Kenny Tete handed Leeds a penalty by sticking his arm in the air. The referee, Peter Bankes, got the decisions correct, with some help from technology. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-19T17:34:56+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13625835/gianluigi-donnarumma-howler-gifts-hull-late-goal",
+      "title": "Donnarumma HOWLER gifts Hull late goal!",
+      "summary": "Gianluigi Donnarumma passes the ball to Ilyas Ansah and gifts Hull City an easy late goal against Manchester City.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-19T17:31:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13625827/leeds-3-0-fulham-premier-league-highlights",
+      "title": "Calvert-Lewin scores twice to help Leeds beat 10-man Fulham",
+      "summary": "FREE TO WATCH: Highlights from Leeds United's match against Fulham in the Premier League.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-19T17:24:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13625819/manchester-city-2-1-hull-city-premier-league-highlights",
+      "title": "Haaland double enough to see Man City edge past Hull",
+      "summary": "Highlights from the Premier League match between Manchester City and Hull City.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-19T17:21:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13625792/bournemouth-1-1-coventry-premier-league-highlights",
+      "title": "Coventry score late to earn first away point of season at Bournemouth",
+      "summary": "FREE TO WATCH: Highlights from Bournemouth's match against Coventry City in the Premier League.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-19T17:15:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13625697/brentford-1-4-newcastle-united-premier-league-highlights",
+      "title": "Barnes brace helps Newcastle demolish Brentford",
+      "summary": "Highlights from the Premier League match between Brentford and Newcastle United.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-19T17:15:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/19/manchester-city-hull-premier-league-match-report",
+      "title": "Haaland double seals Manchester City win against Hull despite Donnarumma howler",
+      "summary": "Manchester City moved within three points of Arsenal ahead of the leaders hosting Manchester United on Sunday with a deserved – if hardly scintillating – victory against an insipid Hull. The Tigers arrived in buoyant form but proved more of the paper variety than the big cat. Erling Haaland’s double came in minutes 42 and 77 but Sergej Jakirovic’s men carried scant belief they could get something from the game until a consolation handed them four minutes from time via Gianluigi Donnarumma’s latest howler. The Italian goalkeeper fluffed a regulation pass out and instead fed Ilyas Ansah, who accepted the gift to halve the deficit. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-19T17:07:16+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/pfl/526820/mitch-mckee-ready-to-seize-title-in-enemy-territory-at-pfl-lyon-i-feed-off-of-that",
+      "title": "Mitch McKee ready to seize title in enemy territory at PFL Lyon: ‘I feed off of that’",
+      "summary": "Mitch McKee travelled to France to fight for the inaugural PFL bantamweight belt in Lyon, taking on Parisian talent Taylor Lapilus in a five-round main event clash Saturday, and loves the fact that he will be welcomed as the villain at the LDLC Arena. This past April, McKee made his PFL debut by defeating former […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-19T17:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/manchester-city-vs-hull-city/report/559601",
+      "title": "Haaland sees off Hull despite scare after Donnarumma error",
+      "summary": "Erling Haaland scored to help Manchester City beat Hull City 2-1 at the Etihad Stadium despite a nervy finale thanks to Gianluigi Donnarumma’s awful error.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-19T17:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/leeds-united-vs-fulham/report/559599",
+      "title": "Leeds late show sinks 10-man Fulham as VAR takes centre-stage",
+      "summary": "Leeds won a fourth straight Premier League match for the first time in 25 years and climbed to fourth after beating 10-man Fulham 3-0 in a game where VAR took centre-stage again.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-19T17:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/bournemouth-vs-coventry-city/report/559595",
+      "title": "Sakamoto's late header earns Coventry crucial point at Bournemouth",
+      "summary": "Tatsuhiro Sakamoto's late header earned Coventry City a hard-fought 1-1 draw at Bournemouth as Marco Rose's side's winless run stretched to six matches in all competitions.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-19T17:00:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
     },
     {
       "url": "https://www.formula1.com/en/latest/article/from-hirakawa-to-sarrazin-whatever-happened-to-these-one-time-grand-prix-racers.QJAdoNtBDiXvoOZAxaROy",
@@ -217,6 +627,16 @@
       "published": "2026-12-19T11:30:00+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-19T16:28:21.846054+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/live-blog/11095/13625569/birmingham-vs-west-ham-live-championship-match-updates-score-stream-and-free-highlights",
+      "title": "Boro stay top, Wolves beaten & West Ham win - EFL highlights",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-19T11:30:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T20:50:40.456401+00:00"
     },
     {
       "url": "https://www.theguardian.com/football/live/2026/dec/19/matchday-live-news-updates-premier-league-wsl-efl",
