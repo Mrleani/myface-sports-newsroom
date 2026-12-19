@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-18T21:33:09.398139+00:00",
+  "generated_at": "2026-12-19T11:26:53.798942+00:00",
   "stats": {
-    "total": 4006,
+    "total": 4031,
     "categories": {
-      "football": 2618,
-      "formula1": 757,
-      "ufc": 631
+      "football": 2635,
+      "formula1": 758,
+      "ufc": 638
     },
     "priorities": {
-      "HIGH": 1371,
-      "LOW": 2189,
-      "MEDIUM": 446
+      "HIGH": 1378,
+      "LOW": 2206,
+      "MEDIUM": 447
     },
     "sources": 8,
-    "last_scan": "2026-12-18T21:33:08.737259+00:00",
-    "last_scan_new": 19,
+    "last_scan": "2026-12-19T11:26:52.550126+00:00",
+    "last_scan_new": 25,
     "last_scan_errors": 0
   },
   "articles": [
@@ -27,6 +27,256 @@
       "published": "2026-12-25T15:36:25+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-09T19:54:10.868461+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/live/2026/dec/19/matchday-live-news-updates-premier-league-wsl-efl",
+      "title": "Liverpool v Spurs buildup as festive season kicks off; Mourinho closes door on Endrick exit – matchday live",
+      "summary": "⚽ All the latest news before Saturday’s major action ⚽ Today’s fixtures | Tables | Top scorers | Email Billy Arsenal Women have appointed Nick Cushing as their new head coach after paying to release him from his contract at Denver Summit. The Englishman has been speaking to the club’s website … Arsenal is a huge club, one of the biggest in the women’s game. It has set the standard in this country for a long time, and I’ve got massive respect for that history and for everyone who has built it. There’s real quality in this squad. I’ll demand the highest standards from myself, the players and everyone around us. We want to keep improving, keep pushing and ultimately win trophies. That’s what Arsenal is about. When Cushing won the WSL, he did so with a rock-solid defence; his City side that went through the 2016 season unbeaten did so while conceding on average a goal every four games. In his new job, addressing failings at the other end of the pitch will have to be an early priority, with Arsenal having scored fewer than half as many WSL goals as Chelsea and London City. Arsenal’s hierarchy will have noted that Cushing’s Denver side were the third-highest scorers in 2026’s 16-team NWS",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-19T11:06:01+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-19T11:26:52.550126+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/pfl/527009/pfl-lyon-results-lapilus-vs-mckee",
+      "title": "PFL Lyon Results: Lapilus vs. McKee",
+      "summary": "MMA Fighting has PFL Lyon results for the Lapilus vs. McKee fight card and more from LDLC Arena in Lyon, France, on Saturday morning. In the main event, Taylor Lapilus and Mitch McKee battle for a vacant PFL bantamweight championship. Lapilus (25-4) has won six straight fights competing for PFL and UFC, while the undefeated […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-19T11:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-19T11:26:52.550126+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/brentford-vs-newcastle-united/live/559596",
+      "title": "Ajer starts for Brentford against unchanged Newcastle LIVE!",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-19T11:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T11:26:52.550126+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do",
+      "title": "Muller and Gauld help Vancouver win first MLS Cup",
+      "summary": "Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-19T10:38:08+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T11:26:52.550126+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6y808vm2r2zo",
+      "title": "Rangers 'deeply concerned' over Rommens penalty denial",
+      "summary": "Rangers say they are \"deeply concerned\" with the process that led to no penalty being awarded for a challenge on Tuur Rommens in Sunday's Premier Sports Cup final victory over Hibernian.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-19T10:29:06+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T11:26:52.550126+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sounds/play/p0ptztml",
+      "title": "Football Daily",
+      "summary": "Does the Bournemouth squad believe that they can win the Europa League?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-19T10:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T11:26:52.550126+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13625288/john-mcginn-exclusive-aston-villa-captain-hopeful-for-the-future-ahead-of-morgan-rogers-and-emi-martinez-reunion",
+      "title": "'Not many places better than Villa' - McGinn ahead of Rogers & Martinez reunion",
+      "summary": "John McGinn will face off against some familiar faces in Morgan Rogers and Emiliano Martinez versus Chelsea but rather than reminiscing on the past, the Aston Villa captain has full focus on taking the club to new heights in the future.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-19T10:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T11:26:52.550126+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm2d96wnp87zo",
+      "title": "Do Celtic face goalkeeping conundrum for critical spell?",
+      "summary": "With a potentially season-defining period approaching, BBC Scotland examines the uncertainty surrounding Celtic's goalkeeping situation.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-19T09:40:07+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T11:26:52.550126+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883874",
+      "title": "Cadillac opens factory for F1 2030 V8 engines",
+      "summary": "General Motors has unveiled GM Performance Power Units, a joint venture between the manufacturer and its Formula 1 team's majority shareholder TWG, which will build its works engines for the 2030 regulations. Located in Concord, North Carolina, next to GM’s Charlotte Technical Center, the 238,000-square-foot facility \"brings together the people, tools and advanced testing and manufacturing ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-19T08:18:07+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T11:26:52.550126+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmd717epjp9go",
+      "title": "'Rangers' Danilo faces doubt over Botafogo future' - gossip",
+      "summary": "Rangers striker Danilo's Botafogo loan future is in doubt after relegation, Haissem Hassan is told what he must do to become a Celtic regular, while Dundee United hand a trial to left-back Matias Rale.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-19T08:12:45+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T11:26:52.550126+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/19/xaver-schlager-interview-nottingham-forest-football",
+      "title": "Xaver Schlager: ‘We train our body every day but we should also train our mind’",
+      "summary": "Nottingham Forest’s bookish Austrian midfielder is proving his worth on and off the pitch as Oliver Glasner’s first signing as head coach Xaver Schlager, somewhat on brand, is wearing a plain white T-shirt. He is not one for dazzling designer clothes. Or supercars. In fact, sometimes he pitches up to Nottingham Forest training on two wheels. “I live 10 minutes away, so whether I take the bicycle or the car, it’s the same amount of time … sometimes I’m faster with the bicycle,” says the Austria midfielder. “In England the weather means it’s not always easy, but if I’m on my bike I’m doing a good thing for myself and for the environment. I’m not a morning person and it helps me to wake up.” Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-19T08:00:32+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T11:26:52.550126+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/19/hearts-free-hit-rangers-tony-bloom",
+      "title": "Hearts have free hit at Ibrox as future Blooms and short-termism saps Old Firm",
+      "summary": "Title near-miss was a pointer, not a one-off as Tony Bloom’s influence beds in before trip to leaders Rangers on Sunday It was the wasting of a once-in-a-lifetime opportunity. Or so they said. The epic fallout attached to the conclusion of the last Scottish football season came alongside no shortage of head-shaking. Hearts, with the title in the palm of their hand on matchday 38 of 38, had supposedly jousted with giants as a one-off. This sentiment, often delivered with force by those who have no interest in Glaswegian dominance being threatened, felt lazy in May. Subsequent months have emphasised not only Tony Bloom’s golden touch but that the Hearts story will not dissipate. They remain the most compelling element within Scottish football, in an upwardly mobile and positive position while stable off the field as unseen in more than 150 years of history. It was folly to ever take one’s eyes off Hearts. Their disruption plan has credible people at its root. Even brief time around this club reveals excitement alongside quiet and absolute confidence about the direction of travel. May and Celtic Park hurt . It was never likely to halt a sharp trajectory. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-19T08:00:31+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T11:26:52.550126+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo",
+      "title": "Fernandez v Cherki - Man City's revolving door at number 10",
+      "summary": "BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-19T07:39:44+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T11:26:52.550126+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm9q88v15x15o",
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-19T06:30:52+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T11:26:52.550126+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo",
+      "title": "The people in football with a mission to save lives",
+      "summary": "This season all 20 teams are taking part in the Premier League's Together Against Suicide campaign.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-19T06:18:18+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T11:26:52.550126+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/raf-wrestling/527023/raf-16-results-khamzat-vs-evans",
+      "title": "RAF 16 Results: Khamzat vs. Evans",
+      "summary": "MMA Fighting has RAF 16 results for the Khamzat vs. Evans match card, live blogs of the top fights, and more from Nassau Veterans Memorial Coliseum in Uniondale, N.Y., on Saturday night. In the main event, UFC star and RAF light heavyweight crossover champion Khamzat Chimaev defends his title against former UFC champion Rashad Evans, […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-19T06:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-19T11:26:52.550126+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/boxing/527098/chase-demoor-ekes-out-split-decision-over-andre-arlovski-at-misfits-boxing",
+      "title": "Chase DeMoor ekes out split decision over Andre Arlovski at Misfits Boxing",
+      "summary": "Chase DeMoor remains the Misfits heavyweight champion by the skin of his teeth. On Friday night, DeMoor defended his heavyweight title against the 47-year-old Andrei Arlovski in the main event of the latest Misfits Boxing show at Municipal Stadium in Nashville, Tenn. And after eight rounds of action, DeMoor was able to retain his title, […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-19T05:12:58+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-19T11:26:52.550126+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/gfl/527085/miami-monsters-dominate-buenos-aires-gauchos-in-first-gfl-event",
+      "title": "Miami Monsters dominate Buenos Aires Gauchos in first GFL event",
+      "summary": "The GFL finally held its first event, and it was a blowout. On Friday night at the Antonio Rotili Microstadium in Buenos Aires, Argentina, the much-beleaguered GFL held its first event, with the Miami Monsters taking on the Buenos Aires Gauchos in a team-based MMA format across 10 weight classes. And after all the dust […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-19T04:35:49+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T11:26:52.550126+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution",
+      "title": "Whitecaps reach the mountaintop with 1-0 win over Revolution in MLS Cup",
+      "summary": "Mathías Laborda scores winner after coming on as sub Future of Whitecaps in Vancouver remains uncertain Revolution lose sixth championship game, tying record You’d be forgiven if you witnessed the scenes in Vancouver on Friday night – 54,620 fans singing in full voice for a team playing with purpose and passion – and didn’t realize that the Vancouver Whitecaps, as a club, were in any trouble. Yet Vancouver’s triumph, a 1-0 victory over the New England Revolution that earned them their first MLS Cup, was in many ways nothing short of miraculous. Vancouver rode a 65th-minute goal from Uruguayan defender Mathías Laborda to victory at BC Place, crushing the hopes of the Revolution and erasing their own heartbreak at having lost last year’s final . They did so just yards away from banners emblazoned with phrases like “hands off our Whitecaps” and “save our Caps”. The club has been the subject of constant relocation speculation over the last two years as club ownership works with local government to find a solution. The Caps will take part in MLS’ upcoming sprint season but their existence in British Columbia beyond 2027 is not guaranteed. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-19T04:21:53+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-19T11:26:52.550126+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/gfl/526999/gfl-results-martinez-vs-cook",
+      "title": "GFL Results: Martinez vs. Cook",
+      "summary": "MMA Fighting has GFL results for the Martinez vs. Cook fight card and more from Antonio Rotili Microstadium in Buenos Aires, Argentina, on Friday night. GFL is putting on its first event in the promotion’s history as the Buenos Aires Gauchos battle the Miami Monsters. Gauchos have home country advantage. In the main event, Ryan […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-19T03:39:13+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T11:26:52.550126+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/boxing/527063/video-matt-riddle-scores-brutal-knockout-in-misfits-boxing-debut",
+      "title": "VIDEO: Matt Riddle scores brutal knockout in Misfits Boxing debut",
+      "summary": "Matt Riddle’s return to unscripted fighting went well. On Friday night, Riddle returned to combat sports for the first time in over a decade, taking on Ena at the latest Misfits Boxing event at Municipal Stadium in Nashville, Tenn. And after getting his legs underneath him in the first round, Riddle delivered a brutal knockout […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-19T03:09:17+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T11:26:52.550126+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13625513/man-utd-transfer-news-united-expected-to-bank-seven-figure-transfer-fee-for-jj-gabriel-from-real-madrid",
+      "title": "Papers: Man Utd expected to bank seven-figure transfer fee for JJ Gabriel",
+      "summary": "The top stories and transfer rumours from Saturday's newspapers...",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-18T23:18:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-19T11:26:52.550126+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/pfl/526705/taylor-lapilus-promises-big-show-against-boring-wrestling-style-in-pfl-lyon-title-fight",
+      "title": "Taylor Lapilus promises ‘big show’ against ‘boring’ wrestling style in PFL Lyon title fight",
+      "summary": "French bantamweight Taylor Lapilus will have the crowd on his side when he enters the PFL cage Saturday in Lyon to face off with Mitch McKee for a vacant 135-pound championship, and he embraces the “responsibility” to deliver excitement to the local fans. Lapilus and McKee are undefeated under the PFL banner, combining for four […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-18T22:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-19T11:26:52.550126+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/west-bromwich-albion-vs-sheffield-united/report/560760",
+      "title": "West Brom beat lacklustre Sheff Utd to go third",
+      "summary": "West Brom moved level on points with Championship leaders Middlesbrough and Wolves with a 2-0 win over lacklustre Sheffield United at the Hawthorns.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-18T22:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-19T11:26:52.550126+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cr4gngwy0l24o",
+      "title": "Diaz and Upamecano earn Bayern win over Werder Bremen",
+      "summary": "Watch highlights as Bayern Munich end 2026 with a comfortable home win over Werder Bremen in the Bundesliga.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-18T21:46:09+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-19T11:26:52.550126+00:00"
     },
     {
       "url": "https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo",
