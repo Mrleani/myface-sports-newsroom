@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-20T11:34:32.252073+00:00",
+  "generated_at": "2026-12-20T16:45:21.847937+00:00",
   "stats": {
-    "total": 4124,
+    "total": 4146,
     "categories": {
-      "football": 2712,
-      "formula1": 763,
-      "ufc": 649
+      "football": 2728,
+      "formula1": 764,
+      "ufc": 654
     },
     "priorities": {
-      "HIGH": 1395,
-      "LOW": 2277,
-      "MEDIUM": 452
+      "HIGH": 1400,
+      "LOW": 2291,
+      "MEDIUM": 455
     },
     "sources": 8,
-    "last_scan": "2026-12-20T11:34:30.227430+00:00",
-    "last_scan_new": 32,
+    "last_scan": "2026-12-20T16:45:20.413108+00:00",
+    "last_scan_new": 22,
     "last_scan_errors": 0
   },
   "articles": [
@@ -27,6 +27,216 @@
       "published": "2026-12-25T15:36:25+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-09T19:54:10.868461+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/live/2026/dec/20/arsenal-v-manchester-united-premier-league-live-score-updates",
+      "title": "Arsenal v Manchester United: Premier League – live",
+      "summary": "⚽ Premier League updates from the 4.30pm GMT kick-off ⚽ Live scores | Latest table | Follow on TikTok | Mail Scott Let’s illustrate that in another way. This is surreal, bordering on psychedelic. So this will be the 44th time the leaders of the Premier League have played the side in last place. The current record is 31 wins for the leaders, eight draws, and four shocks. Wolverhampton Wanderers have been responsible for two of those upsets, and both of those came at the expense of Manchester United. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-20T16:30:19+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-20T16:45:20.413108+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13626180/nottingham-forest-2-1-everton-premier-league-highlights",
+      "title": "Forest survive nervy finish to secure win against Everton",
+      "summary": "FREE TO WATCH: Highlights from Nottingham Forest's match against Everton in the Premier League.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-20T16:19:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-20T16:45:20.413108+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/20/sunderland-crystal-palace-premier-league-match-report",
+      "title": "Sunderland snatch last-gasp draw as Palace edge off bottom despite squandering lead",
+      "summary": "It is only a matter of weeks ago that everything seemed to be going wrong for Kevin Danso. Sunderland’s central defensive summer signing from Tottenham was responsible for a series of goal conceding errors and even his manager, Régis Le Bris, admitted that he had a severe case of fractured confidence. Here though Danso moved into a different world. As he departed the pitch, smiling broadly, everyone wanted to shake his hand and small wonder. Not content with keeping Jean-Philippe Mateta quiet, the defender advanced to head Sunderland’s stoppage time equaliser as Le Bris’s team recovered from a 2-0 deficit to possibly shatter Crystal Palace’s collective confidence and keep his side out of the relegation zone. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-20T16:18:12+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-20T16:45:20.413108+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13626177/sunderland-2-2-crystal-palace-premier-league-highlights",
+      "title": "Late SCENES! Last-gasp equaliser earns Sunderland point vs Palace",
+      "summary": "FREE TO WATCH: Highlights from Sunderland's match against Crystal Palace in the Premier League.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-20T16:16:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-20T16:45:20.413108+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/20/nottingham-forest-everton-premier-league-match-report",
+      "title": "Ndoye and Delap on target as Nottingham Forest hold on to defeat Everton",
+      "summary": "For David Moyes, his 500th Premier League match in charge of Everton ended in exasperation. Defeat at Nottingham Forest extended a poor run to six league matches without a win and late on he could only drag his fingers down his face when, in the final minute of normal time, Thierno Barry failed to feast on the rebound of a powerful Tyrique George effort. By that point, Forest were clinging on and Everton trying to make up for lost time. A few minutes earlier James Garner struck a post in search of an equaliser after Harrison Armstrong pulled a goal back to ensure a grandstand finish. But Forest, who scored through Dan Ndoye and Liam Delap, who was forced off through injury, ultimately triumphed. For Everton, despite progressing to the Carabao Cup semi-finals on Thursday, festive cheer is in short supply. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-20T16:12:41+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-20T16:45:20.413108+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/20/brighton-ipswich-premier-league-match-report",
+      "title": "Ipswich fans turn on O’Neil after Gómez double inspires Brighton thrashing",
+      "summary": "Earlier this week, Ipswich’s chief executive Mark Ashton was given the opportunity to publicly offer support to the club’s besieged manager, Gary O’Neil. His choice of words – “We’re not afraid to make difficult decisions when we need to” – were widely interpreted as doing the precise opposite, seemingly laying the foundations for O’Neil’s imminent departure. It was immediately after Diego Gómez scored the second of Brighton’s four unanswered goals that Ipswich’s travelling supporters chose to make their feelings known on a truly dismal Sunday outing. “Gary O’Neil, your football is shit,” they sang, before launching into multiple renditions of: “You’re getting sacked in the morning”. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-20T16:11:17+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-20T16:45:20.413108+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13626162/brighton-4-0-ipswich-town-premier-league-highlights",
+      "title": "Gomez double helps Brighton rout Ipswich to ramp up O'Neil pressure",
+      "summary": "FREE TO WATCH: Highlights from the Premier League match between Brighton and Ipswich Town.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-20T16:04:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-20T16:45:20.413108+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/boxing/527196/video-bodybuilder-breaks-down-in-tears-after-scoring-vicious-knockout",
+      "title": "Video: Bodybuilder breaks down in tears after scoring vicious knockout",
+      "summary": "Andoni’s opponent never knew what hit him, and the man himself didn’t expect the violent outcome either. A popular bodybuilder who hails from Spain, Andoni put on the gloves for a boxing match against fellow influencer “Shelao,” and he went on to quickly decimate his Chilean foe. Andoni landed a hellacious left hand that sent […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-20T16:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-20T16:45:20.413108+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/sunderland-vs-crystal-palace/report/559603",
+      "title": "Sunderland snatch late point as Palace sacrifice another lead",
+      "summary": "Kevin Danso headed in a last-gasp equaliser for Sunderland as Crystal Palace failed to hold on to another 2-0 lead.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-20T16:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-20T16:45:20.413108+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-ipswich-town/report/559597",
+      "title": "Brighton thrash Ipswich to increase pressure on O'Neil",
+      "summary": "Brighton increased the pressure on Ipswich manager Gary O'Neil with a comprehensive 4-0 victory at the Amex Stadium.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-20T16:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-20T16:45:20.413108+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/nottingham-forest-vs-everton/report/559602",
+      "title": "Forest win to leapfrog Everton despite late scares",
+      "summary": "Nottingham Forest moved above their opponents in the Premier League table with a 2-1 win over Everton at The City Ground.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-20T16:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-20T16:45:20.413108+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/527211/video-paddy-pimblett-caught-by-armbar-submission-in-gym-tournament",
+      "title": "Video: Paddy Pimblett caught by armbar submission in gym tournament",
+      "summary": "Paddy Pimblett has never tapped out in the UFC; in his own gym though, that’s a different story. “The Baddy” took part in the annual Next Generation MMA Liverpool “King of the Mat” grappling tournament, but failed to walk out with the tournament crown as he was caught in a tight triangle armbar submission by […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-20T15:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-20T16:45:20.413108+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwzr5r0zngn6o",
+      "title": "'Disappointing and embarrassing' - what now for Bristol City?",
+      "summary": "Defeat to Cardiff City has sent managerless Bristol City into the Championship bottom three for the first time since March 2017 with uncertainty on the pitch and in the dugout plus significant disquiet in the stands.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-20T14:34:02+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-20T16:45:20.413108+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/arsenal-vs-manchester-united/live/559594",
+      "title": "Tzolis gives Arsenal early lead vs Man Utd LIVE! & highlights",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-20T14:30:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-20T16:45:20.413108+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/manchester-city-women-vs-everton-women/report/575843",
+      "title": "WSL: Man City thrash Everton as Russo nets in Arsenal win",
+      "summary": "A brace by Aoba Fujino helped Manchester City inflict a 5-1 thrashing on Everton to stay four points behind Women's Super League leaders Chelsea going into 2027.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-20T14:15:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-20T16:45:20.413108+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/boxing/527242/jake-paul-reveals-he-was-hooked-on-pills-after-suffering-broken-jaw-in-anthony-joshua-fight",
+      "title": "Jake Paul reveals he was ‘hooked’ on pills after suffering broken jaw in Anthony Joshua fight",
+      "summary": "Jake Paul is just days away from returning to the ring almost one year after he suffered a broken jaw in a fight against Anthony Joshua, but it turns out the recovery was actually worse than the injury. As he prepares for a showdown against Cedric Doumbe on Christmas Eve in Dubai, Paul revealed that […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-20T14:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-20T16:45:20.413108+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/aberdeen-vs-celtic/report/558441",
+      "title": "Duran stars as Celtic cruise to win at Aberdeen",
+      "summary": "In-form Camilo Duran struck again as Celtic won 3-0 at Aberdeen to keep the pressure on Rangers in the race for the Scottish Premiership title.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-20T13:50:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-20T16:45:20.413108+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/raf-wrestling/527303/aljamain-sterling-reveals-extent-of-raf-16-injury",
+      "title": "Aljamain Sterling reveals extent of RAF 16 injury",
+      "summary": "Aljamain Sterling suffered an ugly injury at RAF 16 and it’s unclear how long the former UFC champion will be on the mend. In the opening bout of Saturday’s event in Uniondale, N.Y., Sterling lost a quick tech fall to Juan Archuleta and was in visible discomfort early in the match, to the point that […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-20T13:49:17+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-20T16:45:20.413108+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/f1-2027-pre-season-testing-all-dates-details-and-key-information/10883782",
+      "title": "F1 2027 pre-season testing: All dates, details and key information",
+      "summary": "It is the traditional curtain-raiser to motorsport’s new season: the official 2027 Formula 1 pre-season tests will see the new cars take to the track together for the first time. Drivers and teams will use the limited testing time to get up to speed and prepare their cars as thoroughly as possible for the upcoming campaign. In this overview, we have compiled all the essential information ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-20T13:00:03+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-20T16:45:20.413108+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/raf-wrestling/527305/sean-omalley-reflects-on-raf-debut-throws-out-dominick-cruz-t-j-dillashaw-as-potential-opponents",
+      "title": "Sean O’Malley reflects on RAF debut, throws out Dominick Cruz, T.J. Dillashaw as potential opponents",
+      "summary": "Sean O’Malley is now a two-sport threat. On Saturday, O’Malley traded his MMA gloves for wrestling shoes, taking on Marlon Moraes at RAF 16 in Uniondale, N.Y. The match was a back-and-forth affair, with Moraes taking an early lead that he held almost the entire match, until a last-second takedown let O’Malley sneak out a […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-20T13:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-20T16:45:20.413108+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqj335mn6mp6o",
+      "title": "'He loved Wales' - Logan recalls Yorath's Welsh pride",
+      "summary": "Presenter Gabby Logan recalls the immense pride her late father, football legend Terry Yorath, had for his country.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-20T12:29:35+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-20T16:45:20.413108+00:00"
     },
     {
       "url": "https://www.formula1.com/en/latest/article/how-antonelli-turned-rookie-tears-into-an-f1-world-title-and-what-his-success-means-to-italy.aOqbneq3JQei9dTG7xXDH",
@@ -97,6 +307,16 @@
       "published": "2026-12-20T10:44:00+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-20T11:34:30.227430+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/rangers-vs-hearts/live/558445",
+      "title": "Rampant Rangers go back top after dismantling Hearts - reaction LIVE!",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-20T10:44:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-20T16:45:20.413108+00:00"
     },
     {
       "url": "https://www.theguardian.com/football/2026/dec/20/barnsley-league-one-huddersfield-feature",
