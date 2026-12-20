@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-19T20:50:42.291308+00:00",
+  "generated_at": "2026-12-20T11:34:32.252073+00:00",
   "stats": {
-    "total": 4092,
+    "total": 4124,
     "categories": {
-      "football": 2689,
-      "formula1": 761,
-      "ufc": 642
+      "football": 2712,
+      "formula1": 763,
+      "ufc": 649
     },
     "priorities": {
-      "HIGH": 1387,
-      "LOW": 2254,
-      "MEDIUM": 451
+      "HIGH": 1395,
+      "LOW": 2277,
+      "MEDIUM": 452
     },
     "sources": 8,
-    "last_scan": "2026-12-19T20:50:40.456401+00:00",
-    "last_scan_new": 42,
+    "last_scan": "2026-12-20T11:34:30.227430+00:00",
+    "last_scan_new": 32,
     "last_scan_errors": 0
   },
   "articles": [
@@ -27,6 +27,326 @@
       "published": "2026-12-25T15:36:25+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-09T19:54:10.868461+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/how-antonelli-turned-rookie-tears-into-an-f1-world-title-and-what-his-success-means-to-italy.aOqbneq3JQei9dTG7xXDH",
+      "title": "What Antonelli’s breakthrough F1 title win means to Italy",
+      "summary": "Kimi Antonelli wrote his name into the history books in 2026 by becoming F1’s youngest-ever World Champion at just 20 years of age, and only the third Italian driver to claim the sport’s ultimate prize.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-20T11:34:30.227430+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/why-each-f1-driver-chose-their-racing-number.7msNT4IyCBFVPHE8VnTRj2",
+      "title": "Why each F1 driver chose their racing number",
+      "summary": "From honouring childhood idols to marking karting success, discover why each of the 22 current drivers selected their number.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-12-20T11:34:30.227430+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/manchester-city-women-vs-everton-women/live/575843",
+      "title": "WSL: Man City vs Everton LIVE!",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-20T11:30:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-20T11:34:30.227430+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/live/2026/dec/20/matchday-live-arsenal-manchester-united",
+      "title": "Arsenal v Manchester United buildup; Rosenborg appoint Cleverley – matchday live",
+      "summary": "⚽ All the latest news before Sunday’s major action ⚽ Today’s fixtures | Tables | Top scorers | Mail Sarah Arsenal manager Mikel Arteta will not be underestimating Manchester United when they take each other on in the Premier League later today: My partner’s band played a wedding last night and the Lionesses manager Sarina Wiegman was a guest and it got me wondering about all the weird and wonderful ways people bump in to footballers and celebrities. Do you have any good stories? If so let me know by emailing or writing a note in the comment section. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-20T11:26:16+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-20T11:34:30.227430+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/live/2026/dec/20/charlton-v-arsenal-manchester-city-v-everton-womens-super-league-live",
+      "title": "Charlton v Arsenal, Manchester City v Everton: Women’s Super League – live",
+      "summary": "⚽️ WSL updates, with live Sunday action from 12pm GMT ⚽️ Live scores | Read Moving the Goalposts | And mail Yara Charlton XI: Whitehouse, Johnston, Cissoko, Waldie, Lobato, Davidson, Lockwood, Flannery, Neville, Korhonen, Fitzgerald. Substitutes: Koivunen, Mason, N’Dow, Partido, Humphrey, Azzaro, Kenney, Siber, Nelson-Iye. Arsenal XI: Van Domselaar, Fox, Williamson, Wubben-Moy, Hinds, Little, Stanway, Maanum, Baum, Foord, Russo. Substitutes: Misa, De Almeida, Mariona, Smith, Kelly, Batlle, Blackstenius, Holmberg, Cooney-Cross. Manchester City XI: Yamashita, Wamser, Rose, Knaak, Greenwood, Coffey, Hasegawa, Mead, Fujino, Fowler, Shaw. Substitutes: Cumings, Moorehouse, Shimizu, Casparij, Blindkilde Brown, Lohmann, Prior, Lewis, Burdon. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-20T11:24:20+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-20T11:34:30.227430+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw8dvd0yj970o",
+      "title": "Cleverley leaves Plymouth to take over at Rosenborg",
+      "summary": "Tom Cleverley leaves his role as head coach at League One side Plymouth Argyle to take over Norwegian club Rosenborg.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-20T11:02:58+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-20T11:34:30.227430+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/aberdeen-vs-celtic/live/558441",
+      "title": "McGregor missing for Celtic, Nisbet on bench for Aberdeen LIVE!",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-20T10:44:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-20T11:34:30.227430+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/20/barnsley-league-one-huddersfield-feature",
+      "title": "Barnsley’s survival hopes take another ‘kick in the teeth’ after dramatic derby defeat",
+      "summary": "Beaten 4-3 by leaders Huddersfield, troubled Tykes are bottom of the third tier with no win in 17 league games It has been a running theme for Barnsley this season – they play well, but they do not win games. It has been the same old story since their last league victory on 2 September, 17 games ago. If Tykes fans thought they had suffered enough this season, a 4-3 home defeat by Yorkshire rivals Huddersfield on Saturday in a game they had led 2-0, and then looked to have nicked a point from, was the latest in a miserable run. It keeps them firmly bottom of the table, eight points from safety. With a litany of concerns in the boardroom, the opening 21 minutes between the best and worst sides in League One looked like they may provide a platform for a Barnsley recovery. Rylan Brownlie scored two, but was sent off in first-half stoppage time. The hosts, who went 3-2 down, then looked to have stolen a point through Makenzie Kirk, before Huddersfield nicked it at the death. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-20T08:00:04+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-20T11:34:30.227430+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/20/100-best-male-footballers-in-the-world-2026-methodology-panel",
+      "title": "How the Guardian ranked the 100 best male footballers in the world 2026",
+      "summary": "Alexandre Pato, Guillermo Ochoa and Leonardo were part of our 237-strong panel to decide this year’s best players As another year of football draws to a close we asked a large group of influential people to vote for their best male footballers of 2026. It has been another momentous 12 months, including the largest ever World Cup, Spain emerging victorious from the 39-day extravaganza. The voting panel as always is headed by a long list of former players including, this year, luminaries such as Leonardo, Dietmar Hamann, Fred, Oscar and Guillermo Ochoa. They are joined by coaches, assistant coaches and more than 200 top journalists from around the globe. Below is a full list of judges. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-20T08:00:03+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-20T11:34:30.227430+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo",
+      "title": "Why Real Madrid are thriving in Europe but stumbling in La Liga",
+      "summary": "Real Madrid have enjoyed a perfect Champions League run this season, but are misfiring in La Liga. BBC Sport looks at why they appear like two different sides.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-20T07:45:20+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-20T11:34:30.227430+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9772703k6pgo",
+      "title": "'Celtic would want to recoup fee to sell Hassan' - gossip",
+      "summary": "Celtic will reportedly only sell Haissem Hassan if they recoup his transfer fee, while Ryan Gauld reveals his illness before captaining Vancouver Whitecaps to cup glory.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-20T07:42:48+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-20T11:34:30.227430+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9y7rr8e7dn2o",
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-20T07:02:56+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-20T11:34:30.227430+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do",
+      "title": "Man Utd's January signings need 'mentality for a relegation battle'",
+      "summary": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-20T06:37:35+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-20T11:34:30.227430+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/527283/khamzat-chimaev-rag-dolls-rashad-evans-in-less-than-1-minute-calls-for-georges-st-pierre-match",
+      "title": "Khamzat Chimaev rag dolls Rashad Evans in less than 1 minute, calls for Georges St-Pierre match",
+      "summary": "Khamzat Chimaev continued his domination at RAF 16 with a lightning quick win over former UFC champion Rashad Evans. The match was almost over before it started with Chimaev securing an early takedown and then moving into position to take Evans’ back. From there, Chimaev just grabbed onto the gut wrench and started turning Evans […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-20T04:39:46+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-20T11:34:30.227430+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/raf-wrestling/527192/raf-16-live-blog-khamzat-chimaev-vs-rashad-evans",
+      "title": "RAF 16 live blog: Khamzat Chimaev vs. Rashad Evans",
+      "summary": "This is the live blog for Khamzat Chimaev vs. Rashad Evans, the light heavyweight crossover championship main event match Saturday night at Nassau Veterans Memorial Coliseum in Uniondale, N.Y. Chimaev, the former UFC middleweight champion, has been dominant on the RAF mats since debuting for the promotion this past June, scoring wins over Dillon Danis, […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-20T04:30:46+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-20T11:34:30.227430+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/527258/raf-16-results-bo-nickal-dominates-yoel-romero-in-long-awaited-wrestling-match",
+      "title": "RAF 16 results: Bo Nickal dominates Yoel Romero in long awaited wrestling match",
+      "summary": "Bo Nickal finally dispatched Yoel Romero in their long awaited wrestling match at RAF 16. After a weight miss and another cancellation prevented the match from happening previously, Nickal proved his superiority on Saturday with several slick takedowns that put Romero down. On the other side, Romero’s offense was just non-existent as he couldn’t get […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-20T04:22:42+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-20T11:34:30.227430+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/raf-wrestling/527187/raf-16-live-blog-bo-nickal-vs-yoel-romero",
+      "title": "RAF 16 live blog: Bo Nickal vs. Yoel Romero",
+      "summary": "This is the live blog for Bo Nickal vs. Yoel Romero, the catchweight crossover co-main event match Saturday night at Nassau Veterans Memorial Coliseum in Uniondale, N.Y. Nickal and Romero finally face off after two previous cancellations, with Nickal pulling out of their first booking in December 2025 and then declining to the bout a […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-20T04:20:02+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-20T11:34:30.227430+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/527245/raf-16-results-sean-omalley-pulls-off-last-second-victory-over-marlon-moraes-in-wrestling-debut",
+      "title": "RAF 16 results: Sean O’Malley pulls off last-second victory over Marlon Moraes in wrestling debut",
+      "summary": "Sean O’Malley can now add wrestling to his already impressive resume. At RAF 16, O’Malley was down early but kept chipping away until he scored a late takedown on Marlon Moraes to win their match 8-7. O’Malley admitted afterwards he actually still didn’t know all the rules related to freestyle wrestling but that ultimately didn’t […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-20T03:20:02+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-20T11:34:30.227430+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/raf-wrestling/527222/aljamain-sterling-suffers-injury-in-raf-16-opening-match",
+      "title": "Aljamain Sterling suffers injury in RAF 16 opening match",
+      "summary": "Aljamain Sterling had a rough night at RAF 16. The former UFC bantamweight champion saw his card-opening wrestling match against former Bellator champion Juan Archuleta end in disaster as he was forced to bow out to injury in the first round. Watch the conclusion of the match below, courtesy of Championship Rounds. The exact nature […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-20T02:31:52+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-20T11:34:30.227430+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq3dgd7x4epno",
+      "title": "'He's forcing it' - What went wrong with Donnarumma blunder?",
+      "summary": "Match of the Day pundits Dion Dublin and Joe Hart look at what led to the Manchester City goalkeeper Gianluigi Donnarumma gifting Hull City a goal in his side's 2-1 win in the Premier League.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-20T00:01:47+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-20T11:34:30.227430+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/crwy4yzp51l7o",
+      "title": "Could Valdimarsson have saved Barnes' free-kick?",
+      "summary": "Match of the Day pundit Joe Hart explains why Hakon Valdimarsson struggled to save Harvey Barnes' freekick, having just come on after Caoimhin Kelleher's sending off in Brentford's defeat to Newcastle United.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-20T00:01:33+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-20T11:34:30.227430+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c98r7r2m84n4o",
+      "title": "Spurs crying out for a goalscorer - and a penalty",
+      "summary": "Tottenham Hotspur desperately need a goalscorer, with Dominic Solanke missing a sitter in the defeat at Liverpool and penalties proving elusive.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-19T23:57:30+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-20T11:34:30.227430+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/programmes/p0pv6rqq",
+      "title": "Why Spurs should have been given a penalty in Liverpool loss",
+      "summary": "Why Spurs should have been given a penalty in Liverpool loss",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-19T22:58:57+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-20T11:34:30.227430+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o",
+      "title": "Watkins attracting Premier League interest - Sunday's gossip",
+      "summary": "Ollie Watkins might be handed a route back to the Premier League, Manchester United are assessing left-back options, Dominik Szoboszlai is considering his Liverpool future, plus more.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-19T22:50:08+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-20T11:34:30.227430+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c67020dp5117o",
+      "title": "'Thief of our own wallets again' - Reedijk bemoans Hibs collapse",
+      "summary": "After yet another disappointing result at Easter Road, Hibernian head coach Marink Reedijk bemoans the \"easy mistakes\" made by his players.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-19T22:44:58+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-20T11:34:30.227430+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo",
+      "title": "Pochettino was once his 'protection', now Arteta is the benchmark",
+      "summary": "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-19T22:30:48+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-20T11:34:30.227430+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/19/mikel-arteta-arsenal-seven-years",
+      "title": "‘I am very grateful’: no seven-year itch for Arsenal’s milestone man Mikel Arteta",
+      "summary": "Sunday against Manchester United will be exactly seven years since he arrived, but the Basque still has plenty left in the tank Over the past couple of years, Mikel Arteta has developed an early-morning habit to help provide some clarity before his day begins. “Today I woke up at 5.30am, no alarm. I was fresh,” says the Arsenal manager on the eve of his seventh anniversary in charge. “I went down and had a cup of tea – some ginger and lemon tea today – and did some writing. I just put the chiminea [a free-standing fireplace] on, sit next to it and do some writing: things that I have in my head, things I am feeling, the way I want everyone to approach the day.” It is a ritual that provides the Spaniard with a rare moment of serenity in a role he describes as having made “extraordinary demands” on him and his family since he took over from Unai Emery on 20 December 2019. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-19T22:30:48+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-20T11:34:30.227430+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13625963/paper-talkman-utd-and-arsenal-transfer-news-premier-league-rivals-in-race-to-sign-ollie-watkins-paper-talk",
+      "title": "Papers: Man Utd and Arsenal in race to sign Watkins",
+      "summary": "The top stories and transfer rumours from Sunday's newspapers...",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-19T22:30:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-20T11:34:30.227430+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o",
+      "title": "Two-goal Gakpo offers Liverpool timely reminder of quality",
+      "summary": "Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-19T21:58:13+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-20T11:34:30.227430+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/pfl/527174/pfl-lyon-results-taylor-lapilus-melts-mitch-mckee-in-16-seconds-to-win-title",
+      "title": "PFL Lyon results: Taylor Lapilus melts Mitch McKee in 16 seconds to win title",
+      "summary": "The French crowd had a lot to celebrate in the main event of PFL Lyon after Taylor Lapilus destroyed Mitch McKee to win the inaugural bantamweight title in just 16 seconds in the final fight ever in promotion history Saturday. The fight started and McKee missed a head kick early, slipping and eating a kick […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-19T21:49:05+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-20T11:34:30.227430+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/19/unhappy-de-zerbi-says-spurs-denied-clear-penalty-in-defeat-at-liverpool",
+      "title": "Unhappy De Zerbi says Spurs denied ‘clear penalty’ in defeat at Liverpool",
+      "summary": "Head coach confronts referee after the match Italian backs Solanke who missed two good chances Roberto De Zerbi claimed Tottenham were denied a clear penalty at Anfield where Cody Gakpo struck twice to send Liverpool third in the Premier League. Gakpo, a transfer target for Spurs in the summer, scored either side of a James Maddison equaliser to delivery victory for Andoni Iraola’s team. But the Spurs head coach insisted the visitors should have had a penalty two minutes before Gakpo’s late winner when Bradley Barcola made slight contact with Destiny Udogie as the substitute raced into the area. Referee Chris Kavanagh’s on-field decision of no penalty was backed by the video assistant referee. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-19T21:47:37+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-20T11:34:30.227430+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/19/ex-england-manager-steve-mcclaren-takes-interim-charge-at-league-twos-bottom-club",
+      "title": "Ex-England manager Steve McClaren takes interim charge at League Two’s bottom club",
+      "summary": "Rotherham turn to McClaren after sacking Alex Bruce 65-year-old manager is club’s head of football Steve McClaren, the former England manager, is returning to the dugout on an interim basis, tasked with helping steer League Two’s bottom club, Rotherham, to safety. McClaren, Rotherham’s head of football since May this year, stepped in after the club dismissed their manager, Alex Bruce, and his assistant, Steve Agnew, in the wake of a 3-1 defeat at Port Vale. The Millers have suffered two relegations in three seasons, and have recorded three wins this season from 19 games. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-19T21:28:20+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-20T11:34:30.227430+00:00"
     },
     {
       "url": "https://www.formula1.com/en/latest/article/which-f1-drivers-were-the-most-profitable-for-bettors-in-2026-race-markets.1XhDF8cR4Qz4viWhxRDACs",
