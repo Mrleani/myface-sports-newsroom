@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-20T21:02:29.747940+00:00",
+  "generated_at": "2026-12-21T14:07:33.168059+00:00",
   "stats": {
-    "total": 4183,
+    "total": 4227,
     "categories": {
-      "football": 2765,
-      "formula1": 764,
-      "ufc": 654
+      "football": 2798,
+      "formula1": 769,
+      "ufc": 660
     },
     "priorities": {
-      "HIGH": 1404,
-      "LOW": 2321,
-      "MEDIUM": 458
+      "HIGH": 1419,
+      "LOW": 2347,
+      "MEDIUM": 461
     },
     "sources": 8,
-    "last_scan": "2026-12-20T21:02:28.177695+00:00",
-    "last_scan_new": 37,
+    "last_scan": "2026-12-21T14:07:31.560019+00:00",
+    "last_scan_new": 44,
     "last_scan_errors": 0
   },
   "articles": [
@@ -27,6 +27,416 @@
       "published": "2026-12-25T15:36:25+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-09T19:54:10.868461+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/andy-cowell-departs-aston-martin-as-team-confirm-new-senior-addition.2T31IZYK1F9xIe4HeBTJ8l",
+      "title": "Andy Cowell departs as Aston Martin confirm new addition",
+      "summary": "Aston Martin have announced that former Team Principal Andy Cowell will leave at the end of December.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/the-story-behind-12-of-the-most-striking-images-from-the-2026-season.2wPp4sweK5lPh6jn3WBS0T",
+      "title": "The story behind 12 striking images from the 2026 season",
+      "summary": "After F1 photographer Alex O’Connor spent the year documenting the highs and lows of an exhilarating season, we asked him to give us the lowdown on some of his favourite images.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/527366/mailbag-a-new-proposal-for-what-the-bmf-belt-should-be",
+      "title": "Mailbag: A new proposal for what the BMF belt should be",
+      "summary": "IIIIIIIIIIIt’s time! To answer your questions about MMA. Each week, I put up a prompt for questions in The Feed, which I then split into two separate but equally important parts: the ones I answer in the responses, and the ones I answer in the mailbag. These are those answers. The BMF title Should the […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-21T14:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/21/napoli-aurelio-de-laurentiis-massimiliano-allegri-rafa-marin-noa-lang-serie-a",
+      "title": "Napoli embroiled in blame game as De Laurentiis refuses to mince his words",
+      "summary": "Club’s film-producer owner lets rip on social media post and in TV phone-in after another disappointing Serie A result Twas the last round before Christmas, but Serie A showed no signs of calming down. Lazio, whose year began with fans accusing their owner of denying them the right to dream , scored six times against this season’s other great surprise package, Frosinone, to end 2026 five points clear in top spot. Their neighbours Roma, who started this season with title aspirations, signed off with a 3-0 defeat to a Juventus side whose manager was supposed to be at risk. At San Siro, after Milan outplayed but drew with Como, a result that kept the Rossoneri in third, one Portuguese journalist asked Ruben Amorim if he had anything to say to all the doubters who had insisted he would not last long enough in Italy to eat a Christmas slice of panettone. Down in Venice, Dickens fans were delighted by the timing of Ebenezer Akinsanmiro’s first goal for Monza. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-21T13:43:56+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/cowell-leaves-aston-martin-as-former-honda-engineer-joins/10884219",
+      "title": "Cowell leaves Aston Martin as former Honda engineer joins",
+      "summary": "Aston Martin has brought on board former Honda Formula 1 engineer David George to shore up its power unit integration, with former team principal Andy Cowell leaving the Silverstone team. Former Mercedes HPP chief Cowell performed a number of roles since joining Aston Martin, 2024, first joining as group CEO. Following a restructuring at the start of 2025, Cowell took over Mike Krack's team ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-21T13:38:29+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmgeedvy0jvlo",
+      "title": "Buzz off! Swarm of bees stops game in Benin",
+      "summary": "Watch the moment a swarm of bees forced a top-flight game in Benin to be briefly suspended as the players were forced to take evasive action.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-21T13:11:29+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/526383/morning-report-georges-st-pierre-says-islam-makhachev-is-already-in-the-goat-discussion",
+      "title": "Morning Report | Georges St-Pierre says Islam Makhachev is already in the GOAT discussion",
+      "summary": "Georges St-Pierre has high praise for Islam Makhachev. St-Pierre is widely considered to be one of, if not the, greatest fighters to ever live. The former welterweight champion is among the most accomplished fighters in UFC history, and though he’s been retired for almost a decade, “GSP” still keeps up with the sport. And in […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-21T13:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/21/patrik-schick-bayer-leverkusen-eintracht-frankfurt-top-of-bundesliga",
+      "title": "Ice-cool Schick leads Leverkusen’s enviable armada to top of the Bundesliga",
+      "summary": "The 2023-24 champions’ late flurry took down Eintracht Frankfurt but coach Carles Martínez was not happy And just like that, Bayer Leverkusen have returned to the top of the Bundesliga. It was rather less expected than the last time they occupied first place, on the final day of that glorious, unbeaten 2023-24 season, and if on paper it represented a return to the daring deeds of the Xabi Alonso era, it was not greeted as such in the corridors of the BayArena. “I’m certainly not happy with how we played today,” fretted their coach Carles Martínez, “but we must also credit our resilience and fighting spirit, which allowed us to secure an important win.” The sporting director, Simon Rolfes, was equally blunt. “We started well and deserved to take the 1-0 lead, but after that I’m not even sure when we managed our next shot on goal.” Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-21T12:46:16+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo",
+      "title": "England assistant Barry on Ipswich job shortlist",
+      "summary": "England assistant manager Anthony Barry is among the names shortlisted by Ipswich Town as they seek a successor to Gary O'Neil, the BBC understands.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-21T12:35:27+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o",
+      "title": "I block critics on social media - Kerkez",
+      "summary": "Liverpool's Milos Kerkez on dealing with social media criticism, how he is improving as a defender, and life under Andoni Iraola.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-21T12:01:07+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13626460/man-utds-next-two-games-against-nottingham-forest-and-sunderland-are-their-biggest-in-20-years-says-paul-merson",
+      "title": "Merson: Man Utd's next two games are their biggest in 20 years",
+      "summary": "Paul Merson says Man Utd's next two games are their biggest in two decades.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-21T12:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13626422/why-nick-cushing-will-suit-arsenals-style-of-play-as-they-seek-to-turn-failing-womens-super-league-season-around",
+      "title": "Why 'good guy' Cushing is the perfect tactical fit for Arsenal",
+      "summary": "Sky Sports columnist Laura Hunter analyses the big talking points from the sixth round of Women's Super League matches, bringing you closer to the key stories at the heart of the women's game.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-21T12:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/21/tottenham-agree-deal-richarlison-trabzonspor",
+      "title": "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison",
+      "summary": "Brazil forward has been out in cold since start of season Deal to Turkish club would include €2m in add-ons Tottenham have agreed a deal with Trabzonspor for the sale of Richarlison in January for €10m plus €2m in add-ons. Spurs are keen for the Brazil forward to accept the move, although he could have other options and would prefer to stay in the Premier League. What the talks with Trabzonspor have established is the figure at which the club are prepared to do business for a player who has been out in the cold since the beginning of the season. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-21T11:23:21+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/21/wsl-talking-points-beth-mead-mary-earps",
+      "title": "WSL talking points: Mead back among goals as Earps saves another penalty",
+      "summary": "England forward scored her first WSL goal for Manchester City while London City goalkeeper was decisive again “Mentality monsters” was the nickname given to Emma Hayes’s all-conquering Chelsea team over the many years she was in the Women’s Super League. Some of that aura started to dissipate last season but Saturday’s hard-fought 2-1 victory over Brighton showed signs that Sonia Bompastor’s new generation is developing some of the same qualities. They were tested by a resilient Brighton side that matched them across the pitch and showed their tenacity both in an out of possession. The second half, however, was an illustration of the gap, at least mentally, that remains. Where Brighton failed to take their chances, Chelsea succeeded with Lexi Potter, aided significantly by the outstretched leg of an unfortunate Caitlin Hayes, driving home a 59th-minute winner. Arturo Ruiz’s side, meanwhile, saw Nadia Krezyman hit the bar, Olivia García miss a glorious opportunity and Kiko Seike fire straight into Hannah Hampton’s gloves. SD Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-21T11:23:09+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-exploring-re-signing-sam-kerr-gotham-fc",
+      "title": "Chelsea exploring possible re-signing of Sam Kerr from Gotham FC in January",
+      "summary": "Australia striker is club’s joint all-time top goalscorer Gotham likely to demand large fee for 33-year-old Chelsea are exploring the possibility of re-signing Sam Kerr in the January transfer window, the Guardian can reveal. The 33-year-old Australia striker left Chelsea at the end of last season following a trophy-laden six-and-a-half-year spell in which she became the club’s joint all-time top goalscorerwith Fran Kirby on 116 goals. She moved to Gotham FC in June and scored four times and provided four assists for the National Women’s Soccer League side, helping them finish top of the table to lift the NWSL shield. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-21T11:08:29+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c62004qqv5z8o",
+      "title": "Winning bears & Donkey Derbies - how Burton warmed up for Blackpool win",
+      "summary": "Burton boss Gary Bowyer explains why winning at the seaside fair in Blackpool helped set his side up for victory.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-21T10:56:58+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o",
+      "title": "Tottenham agree to sell Richarlison to Trabzonspor",
+      "summary": "Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal worth about £10m.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-21T10:44:59+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13625649/raphinha-kylian-mbappe-and-jude-bellingham-in-the-goals-as-lazio-score-six-and-leverkusen-go-top-euro-debrief",
+      "title": "Euro Debrief: We need to talk about Raphinha",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-21T09:30:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/red-bull-explains-the-key-factors-to-its-2026-f1-turnaround/10884144",
+      "title": "Red Bull explains the key factors to its 2026 F1 turnaround",
+      "summary": "Red Bull’s transformation from narrowly beating the Formula 1 midfield in the opener to defeating McLaren for third in the world constructors’ championship was down to multiple factors, explains Pierre Wache. The Milton Keynes-based team entered the new era of regulations knowing it would be on the backfoot having developed deep into 2025 to support Max Verstappen’s world title battle ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-21T09:24:17+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm9wwjne728qo",
+      "title": "Pocognoli - from humble beginnings to Scotland job",
+      "summary": "Scotland head coach Sebastien Pocognoli comes across as a man who utterly believes in what he's doing, writes Tom English.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-21T09:20:06+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
+      "title": "The 100 best male footballers in the world 2026 – Nos 100-71",
+      "summary": "Johan Manzambi, Cape Verde’s World Cup hero Vozinha and Aleksandar Pavlovic are among the first 30 names on our annual countdown 2025 edition | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 Meet the judges | The top 100 female players for 2026 Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-21T08:00:36+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/21/premier-league-aston-villa-nicolas-jackson-unai-emery-chelsea",
+      "title": "Revitalised Nicolas Jackson ready for Stamford Bridge return with Aston Villa",
+      "summary": "Senegal striker is thriving again under the direction of Unai Emery after a challenging spell on Chelsea’s books Nicolas Jackson had not long left the pitch cradling the match ball, but Unai Emery was typically restrained and refused to heap praise on the striker. Jackson’s hat-trick in last Sunday’s 6-0 rout of Coventry put him behind only Erling Haaland in the Premier League goalscoring chart, but Aston Villa’s manager made it clear he wants more from a player whose signing he drove. It seemed Emery was only half-joking when highlighting that Jackson had denied Ibrahim Mbaye a goal because he was in an offside position and had three goals disallowed for offside in his previous three matches. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-21T08:00:29+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sounds/play/p0pv9prx",
+      "title": "Podcast: Weekend debrief - Rangers run riot, Celtic sharpen up & Hibs’ late collapse",
+      "summary": "Celtic ease past Aberdeen, Rangers rip through Hearts, and what happened to Hibs?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-21T08:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13623817/chelseas-could-become-arsenals-closest-premier-league-title-challengers-says-paul-merson",
+      "title": "Merson: Chelsea could become Arsenal's closest challengers",
+      "summary": "Paul Merson believes that Chelsea could put themselves in position to become Arsenal's nearest challengers with a good run over their next Premier League games, but could equally find themselves falling out of top-four contention.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-21T08:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmlyylzw9ywjo",
+      "title": "O'Neill plays down McGregor injury fears - gossip",
+      "summary": "Celtic manager plays down injury fears over captain as Dinamo Bucharest winger retains Scotland hopes.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-21T07:51:59+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5dj11e8xxxro",
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge with today's Who Am I?, Five in Five and Brainteaser.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-21T07:18:55+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o",
+      "title": "'I felt I was representing all girls' - life as a female Premier League official",
+      "summary": "Natalie Aspinall opens up about family life, the challenges she faced in football and the legacy she hopes to leave.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-21T06:49:31+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/21/premier-league-10-talking-points-from-the-weekend-action",
+      "title": "Premier League: 10 talking points from the weekend’s action",
+      "summary": "Manchester United make life difficult for Arsenal, Gianluigi Donnarumma has a mare and Brighton eye title tilt Latest table | Top scorers | Follow us over on TikTok Manchester United will be bottom of the table on Christmas Day after another defeat, their ninth in the league, but the last 30 minutes at the Emirates Stadium suggested Mauricio Pochettino’s side may not be there for long. Yes, they needed a couple of gifts to get back into the game, first from the referee Jarred Gillett in awarding a soft penalty and then from Ezri Konsa’s misplaced pass that led to the second goal, but they should have taken a point with Bryan Mbeumo and Marcus Rashford missing good chances to equalise. Pochettino switched to three centre-backs at half-time and it would be a surprise if he does not retain that for the visit of Nottingham Forest on Sunday. Ruben Amorim was undone at Old Trafford with his insistence on sticking to a back three but it is a formation that may offer United a route out of the relegation zone. Stephen Flynn Match report: Arsenal 3-2 Manchester United Match report: Manchester City 2-1 Hull Match report: Liverpool 2-1 Tottenham Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-21T06:00:30+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/f1/news/12433/13625057/max-verstappen-kimi-antonelli-f1-pundits-pick-best-drivers-and-team-principal-of-the-2026-season-in-podcast-debate",
+      "title": "Who are pundits' F1 driver and team boss of the year?",
+      "summary": "Another year of Formula 1 is complete and another world champion has been crowned, but which drivers stood out from the rest in 2026?",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-12-21T06:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv1j6jde5gk9o",
+      "title": "Gardening, walking, choirs - Colwill enjoys 'slow' life",
+      "summary": "Rubin Colwill is different to most footballers - from his throwback playing style to his \"old people\" interests off the field.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-21T04:24:23+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo",
+      "title": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
+      "summary": "Match of the Day pundits Alan Shearer and Wayne Rooney disagree with VAR for upholding the referee's on-field decision to award a penalty for Gabriel's grab on Harry Maguire, as the Manchester United defender was looking to go to ground in anticipation of the contact from the Arsenal centre half.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-21T00:00:44+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035lxg",
+      "title": "Football Daily",
+      "summary": "But did this game show why they won’t be there for long? Nedum Onuoha joins Rick & Lloyd.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-21T00:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
+      "title": "European football: Mbappé scores twice in Real Madrid win, Napoli draw piles pressure on Allegri",
+      "summary": "Frenchman now on 25 goals for season as Real Madrid win Freiburg go second in Germany; Napoli left frustrated Real Madrid ⁠kept the gap to the La Liga leaders, Barcelona, ⁠to eight ⁠points ​heading into the winter break after Kylian ⁠Mbappé scored twice in a 3-0 win at ⁠ Deportivo A Coruña on ​Sunday evening. Mbappé opened the scoring with a penalty in ​the 20th minute. The Frenchman added his 25th club goal in all competitions this season ⁠in the 65th minute after Deportivo ​gave ​away possession. With 12 ​minutes remaining, an impressive ​solo ‌effort from ​Jude ​Bellingham wrapped up a comfortable win for the visitors. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-20T23:51:31+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do",
+      "title": "Man Utd players need to acknowledge relegation battle - Rooney",
+      "summary": "Match of the Day pundits Alan Shearer and Wayne Rooney believe Manchester United's players need to accept they are at risk of being relegated from the Premier League before they can start to turn things around under Mauricio Pochettino at Old Trafford.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-20T23:17:20+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/527205/ufc-337-strickland-vs-imavov-2-adds-former-strawweight-champion-to-lineup",
+      "title": "UFC 337: Strickland vs. Imavov 2 adds former strawweight champion to lineup",
+      "summary": "Jessica Andrade returns at UFC 337. The former UFC strawweight champion takes on The Ultimate Fighter 34 winner Tina Black in a 115-pound bout at the Feb. 20 event in Orlando, Fla. Ag. Fight was first to report the matchup. See the announcement below. A middleweight bout between Ryan Gandra (11-1) and Brunno Ferreira (15-5) […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-20T23:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqlyyn8k2v4go",
+      "title": "'Beautifully made, calmly finished' - all the goals from WSL matchweek 13",
+      "summary": "Manchester City's Beth Mead and Arsenal's Alessia Russo are among the goalscorers in matchweek 13, as the Women's Super League signs off for the winter break.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-20T22:21:59+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6800ekrn2j1o",
+      "title": "State of play as European football enters winter break",
+      "summary": "As many of Europe's top leagues pause for a winter break, BBC Sport looks at the state of play across the continent.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-20T22:18:55+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/20/mikel-arteta-mauricio-pochettino-arsenal-manchester-united-premier-league",
+      "title": "Stranger things: welcome to the upside down where Arsenal stumble and Maguire is majestic | Barney Ronay",
+      "summary": "Manchester United repeatedly cut through the heart of the champions as Mikel Arteta’s defence and midfield malfunctioned This was a strange game between two strange teams. Then again, we are now at the midwinter point of a genuinely strange Premier League season and this was an afternoon at the Emirates Stadium where, like Manchester City’s accounts, something just didn’t add up. Shortly after half-time Arsenal were 3-1 up, Kai Havertz scoring their final goal in what would end up a 3-2 win . At which point Arsenal seemed to be prancing, romping, gambolling through the game. Manchester United, meanwhile, had the familiar sense of contagion about them, heavy clouds, fear looming over them like a figure with a scythe in a Quentin Blake cartoon. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-20T22:10:03+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o",
+      "title": "Arsenal eye winger Nusa as Arteta bids to boost attack",
+      "summary": "Norway winger Antonio Nusa is on Arsenal's January wishlist as the Premier League leaders keep pushing for improvement.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-20T21:30:14+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po",
+      "title": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
+      "summary": "Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manchester United will not be relegated even though they will spend Christmas Day bottom of the top flight for the first time since 1936.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-20T21:04:39+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/latest-news/527354/anatoly-malykhin-ekes-out-split-decision-win-over-alexander-volkov-at-acbjj-24",
+      "title": "Anatoly Malykhin ekes out split decision win over Alexander Volkov at ACBJJ 24",
+      "summary": "Anatoly Malykhin added some hardware to his mantle. On Sunday, Malykhin took on top UFC heavyweight contender Alexander Volkov for the all-stars title at ACBJJ 24 in Dubai. And in the matchup of two 38-year-old heavyweight staples, Malykhin reigned supreme, eking out a split decision after a competitive nine-minute match. A former three-division champion in […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-20T21:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
     },
     {
       "url": "https://www.bbc.co.uk/sport/football/videos/cm0rrw1znypwo",
@@ -187,6 +597,16 @@
       "published": "2026-12-20T19:03:00+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-20T21:02:28.177695+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/raf-wrestling/527313/khamzat-chimaev-implores-ufc-to-allow-fighters-to-wrestle-each-other-in-raf-bo-nickal-agrees-to-matchup",
+      "title": "Khamzat Chimaev implores UFC to allow fighters to wrestle each other in RAF, Bo Nickal agrees to matchup",
+      "summary": "Khamzat Chimaev is loving life in RAF, but he thinks it could be even better if his bosses at the UFC loosen the reins. As it stands, plenty of top UFC fighters have been permitted to compete on the RAF mats, with Chimaev, Bo Nickal, Sean O’Malley, Merab Dvalishvili, and Raul Rosas Jr. among those […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-20T19:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
     },
     {
       "url": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o",
@@ -367,6 +787,16 @@
       "published": "2026-12-20T17:21:13+00:00",
       "priority": "HIGH",
       "first_seen": "2026-12-20T21:02:28.177695+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/525739/arman-tsarukyan-calls-paddy-pimblett-bigger-fight-than-justin-gaethje",
+      "title": "Arman Tsarukyan calls Paddy Pimblett ‘bigger fight than’ Justin Gaethje",
+      "summary": "Arman Tsarukyan thinks a fight with Paddy Pimblett would be a box office smash for the UFC. Maybe even more so than a fight with lightweight champion Justin Gaethje. During an appearance on The Joe Rogan Experience, host Rogan suggested to Tsarukyan that if Gaethje decides to book a superfight with featherweight champion Alexander Volkanovski […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-20T17:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
     },
     {
       "url": "https://www.theguardian.com/football/2026/dec/20/rangers-hearts-scottish-premiership-match-report",
@@ -41787,6 +42217,16 @@
       "published": "2024-12-04T16:03:00+00:00",
       "priority": "LOW",
       "first_seen": "2026-11-23T17:16:05.128540+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0025gmy/the-making-of-do-they-know-its-christmas",
+      "title": "The making of Band Aid's iconic Christmas hit, 42 years on",
+      "summary": "Rare and unseen moments from the making of the hit single by charity supergroup Band Aid.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2024-11-25T06:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T14:07:31.560019+00:00"
     },
     {
       "url": "https://www.skysports.com/f1/news/12433/13308660/dhl-fastest-lap-award-2025",
