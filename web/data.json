@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-21T14:07:33.168059+00:00",
+  "generated_at": "2026-12-21T23:59:58.655007+00:00",
   "stats": {
-    "total": 4227,
+    "total": 4269,
     "categories": {
-      "football": 2798,
-      "formula1": 769,
-      "ufc": 660
+      "football": 2829,
+      "formula1": 771,
+      "ufc": 669
     },
     "priorities": {
-      "HIGH": 1419,
-      "LOW": 2347,
-      "MEDIUM": 461
+      "HIGH": 1429,
+      "LOW": 2376,
+      "MEDIUM": 464
     },
     "sources": 8,
-    "last_scan": "2026-12-21T14:07:31.560019+00:00",
-    "last_scan_new": 44,
+    "last_scan": "2026-12-21T23:59:57.659608+00:00",
+    "last_scan_new": 42,
     "last_scan_errors": 0
   },
   "articles": [
@@ -27,6 +27,416 @@
       "published": "2026-12-25T15:36:25+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-09T19:54:10.868461+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/end-of-year-report-cadillacs-best-and-worst-moments-from-2026-and-driver-head-to-heads.3b1czPNnNKFfEt6tWtxZC3",
+      "title": "Cadillac’s best and worst moments from 2026",
+      "summary": "Cadillac's first season in F1 brought plenty of highs and lows, as well as several learnings for the future.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/from-a-michael-schumacher-special-to-a-godzilla-takeover-the-best-special-liveries-of-the-2026-f1-season.oYPKeDlmd3VRDbW0s0uUk",
+      "title": "The best special liveries of the 2026 F1 season",
+      "summary": "There were some great one-off liveries and paint schemes across this season of Formula 1. Take a look back at the top picks from the teams.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/c8n55r5nv70zo",
+      "title": "'Resilient' and 'cool' - Emery praises Villa spirit after Chelsea win",
+      "summary": "Premier League: Chelsea 0-2 Aston Villa - Unai Emery interview",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-21T23:30:04+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmy00njgy3n5o",
+      "title": "'We could have done better' - Alonso on Chelsea defeat to Villa",
+      "summary": "Chelsea manager Xabi Alonso believes his side \"could have done better\" in their 2-0 loss to Aston Villa, after second-half goals from Danny Welbeck and Joao Pedro were both ruled out for offside against Unai Emery's ten-man team.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-21T23:11:28+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o",
+      "title": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
+      "summary": "Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premier League games with victory over Chelsea in a dramatic match at Stamford Bridge.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-21T22:52:40+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/21/manchester-city-appeal-hearing-finished-verdict-expected-january-premier-league",
+      "title": "Manchester City’s appeal hearing ‘all finished’ with verdict expected in January",
+      "summary": "Premier League due to publish decision within 30 days Date for verdict may be affected by Christmas period Manchester City’s appeal against a ruling finding them guilty of serious financial misconduct has ended, according to the Times, with a verdict expected in January. City’s lawyer David Pannick told the newspaper that the hearing was “all finished” as he left the International Dispute Resolution Centre in London on Monday evening. Manchester City have been contacted for comment. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-21T22:40:58+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13626649/chelsea-0-2-aston-villa-inconsistent-chelsea-once-again-pay-the-price-for-defensive-immaturity-in-home-defeat",
+      "title": "'Erratic, immature and inconsistent' - Chelsea's issues laid bare after Villa loss",
+      "summary": "Gary Neville says Chelsea's inconsistency and defensive frailties once again proved to be their undoing in their 2-0 home defeat to Aston Villa.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-21T22:31:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13626639/man-utd-set-to-revive-interest-in-fulham-defender-antonee-robinson-in-january-transfer-window-paper-talk",
+      "title": "Papers: Man Utd set to revive interest in Premier League defender",
+      "summary": "The top stories and transfer rumours from Tuesday's newspapers...",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-21T22:30:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13626646/chelsea-0-2-aston-villa-premier-league-highlights",
+      "title": "Alysson scores twice as 10-man Villa beat Chelsea in chaotic contest",
+      "summary": "Highlights from the Premier League match between Chelsea and Aston Villa.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-21T22:20:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-premier-league-match-report",
+      "title": "Alysson’s double punishes Chelsea before red-card chaos engulfs Aston Villa",
+      "summary": "Emiliano Martínez made himself a lifelong villain with the Villans after saying the weather in Birmingham reminded him of a cemetery, but there is plenty of life in the Argentina goalkeeper’s old side. This was Unai Emery’s Aston Villa at their clinical, clever best, even after they lost João Gomes to a silly red card early in the second half. It was hard to argue with them claiming a fourth win from their last five league visits to Stamford Bridge after Chelsea dug their own grave with more shoddy defending. Josh Acheampong and Estêvão Willian were the callow duo at fault for both goals, although it is worth spending more time on the verve of Villa’s youthful attack. Johan Manzambi sparkled on the left and claimed two assists, Nicolas Jackson held the ball up well against his former teammates and the night belonged to Alysson. The Brazilian could have been sent off for a rash foul on Pep Chavarría, at which point Villa would have been down to nine men, but the decision was rightly overturned which meant Alysson could celebrate exposing Chelsea’s deficiencies with a ruthless first-half double. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-21T22:00:56+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/527481/deiveson-figueiredo-reveals-he-will-grapple-longtime-rival-brandon-moreno-at-ufc-bjj-15",
+      "title": "Deiveson Figueiredo reveals he will grapple longtime rival Brandon Moreno at UFC BJJ 15",
+      "summary": "Deiveson Figueiredo and Brandon Moreno will face off for the fifth time in 2027, but now under UFC BJJ rules. Figueiredo revealed to MMA Fighting that he will grapple against “The Assassin Baby” inside the bowl on Jan. 21. Figueiredo said they will meet in a 150-pound match at UFC BJJ 15 at the Meta […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-21T22:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/chelsea-vs-aston-villa/report/559598",
+      "title": "Ten-man Villa earn win at Chelsea as two-goal hero Alysson escapes red",
+      "summary": "Alysson scored twice before having his red card controversially overturned as 10-man Aston Villa won 2-0 at Chelsea after Joao Gomes was contentiously sent off.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-21T22:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/boxing/527197/jake-paul-responds-to-floyd-mayweathers-massive-bet-against-him-he-clearly-doesnt-know-whats-he-doing",
+      "title": "Jake Paul responds to Floyd Mayweather’s massive bet against him: ‘He clearly doesn’t know what’s he’s doing’",
+      "summary": "Floyd Mayweather Jr. thinks Jake Paul is about to get upset. This Thursday on Christmas Eve in Dubai, Paul returns to the boxing ring to face PFL fighter and kickboxer Cedric Doumbe in an eight-round cruiserweight boxing match. It’s Paul’s first fight since his brutal knockout loss to Anthony Joshua last year, but despite a […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-21T21:46:02+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sounds/play/p0pvhhhd",
+      "title": "Football Daily",
+      "summary": "Are United improving or were Arsenal just bad? And does bottom at Christmas matter?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-21T21:12:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo",
+      "title": "Man City appeal hearing concludes with outcome expected in January",
+      "summary": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-21T21:09:37+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm7885gnddp0o",
+      "title": "Man Utd want Espanyol's Fernandez - Tuesday's gossip",
+      "summary": "Manchester United are interested in Espanyol striker Roberto Fernandez, Liverpool will not sell Rio Ngumoha and Arsenal want Danish midfielder Victor Froholdt.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-21T20:47:06+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13626456/man-city-premier-league-charges-what-happens-now-appeal-hearing-has-come-to-an-end",
+      "title": "Man City charges Q&A: What happens now the appeal hearing is done?",
+      "summary": "Manchester City's appeal hearing into their guilty verdict of over 100 charges related to breaches of Premier League financial rules has come to an end. Sky Sports News explains what happens now...",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-21T20:23:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/527453/paddy-pimblett-has-no-plans-to-stay-in-shape-after-retirement-im-going-to-be-like-fat-bastard",
+      "title": "Paddy Pimblett has no plans to stay in shape after retirement: ‘I’m going to be like Fat Bastard’",
+      "summary": "Paddy Pimblett knows his between-fights weight will always be a topic of conversation, and he wants everyone to know it’s only going to get worse when his fighting career is over. For years, fans have marveled at Pimblett’s ability to proudly balloon up in weight when he’s not fighting and yet inevitably hit the 155-pound […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-21T20:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13626611/man-city-charges-appeal-hearing-concludes-as-club-awaits-decision-over-premier-league-rule-breaches",
+      "title": "Man City appeal hearing concludes with decision expected in January",
+      "summary": "Manchester City's appeal hearing against a ruling that they breached 114 Premier League financial rules has concluded, with a decision expected in January.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-21T19:57:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/21/manchester-united-christmas-day-bottom-relegation-west-brom-sunderland-leicester-wolves-premier-league",
+      "title": "Manchester United, take heart: the teams bottom on Christmas Day who beat the drop",
+      "summary": "Only four clubs in United’s dire position have escaped relegation – and this is how they did it Manchester United fans, do you want the good news or the bad news? Well, the latter is that only four teams loitering at the bottom of the Premier League table at Christmas have avoided relegation. The good news is that all four of those plucky teams had 10 points on Christmas Day – and you have 11. So there’s hope! Here is a recap of those four survival stories, which Mauricio Pochettino could perhaps pin to the dressing‑room wall for United’s clash against Nottingham Forest on Sunday. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-21T19:15:27+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window",
+      "title": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
+      "summary": "United saw striker as an option to ease relegation fears Watkins: ‘I made this step for a reason. I am very happy’ Ollie Watkins has ruled out a ­January move to Manchester United, stating he is happy at the Saudi Pro League side Al-Hilal, in a blow to ­Mauricio Pochettino as the head coach looks to strengthen his side and get the club out of trouble at the bottom of the Premier League. United had targeted Watkins as a potential winter window signing, while recognising that completing a deal for the 30‑year‑old striker may prove difficult. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-21T19:10:44+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do",
+      "title": "Burnley under transfer embargo for late accounts",
+      "summary": "Burnley are placed under a transfer embargo for filing their annual accounts late.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-21T19:03:41+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/zuffa-boxing-best-moments-2026",
+      "title": "Zuffa Boxing | Best Moments Of 2026",
+      "summary": "Showcasing A Fistful Of Top Performances From Zuffa Boxing’s First Year. Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-21T18:55:24+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sounds/play/p0pvh2t7",
+      "title": "BBC Women's Football Weekly",
+      "summary": "Why did Arsenal spend £850k to make Nick Cushing their new head coach?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-21T18:34:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/newcomers-ufccom-2026-awards",
+      "title": "The Newcomers | UFC.com 2026 Awards",
+      "summary": "Acknowledging The UFC’s Top First-Year Talents | Annual Thomas Gerbasi Staff Awards Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-21T18:21:19+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6wyyjvw18lyo",
+      "title": "Swansea agree fee for winger Ronald's Mexico move",
+      "summary": "The Brazilian bids farewell on social media to Swansea City ahead of move to Mexican side Club Necaxa.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-21T18:02:51+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/527421/you-can-go-fck-yourself-paulo-costa-caio-borralho-engage-in-war-of-words-over-coachs-comments",
+      "title": "‘You can go f*ck yourself’: Paulo Costa, Caio Borralho engage in war of words over coach’s comments",
+      "summary": "UFC middleweights Paulo Costa and Caio Borralho traded barbs on social media over the weekend after The Fighting Nerds head coach Pablo Sucupira mentioned Costa’s name in an interview. Sucupira was discussing Borralho’s upcoming fight in the octagon, facing off with Gregory Rodrigues at UFC 337 on Feb. 20, when he pointed out that the […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-21T18:00:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/21/gianni-infantino-sidelined-fifa-council-pledging-donald-trump-board-of-peace",
+      "title": "Gianni Infantino sidelined Fifa council when pledging to spearhead $75m investment in Trump’s Board of Peace",
+      "summary": "Fifa’s chief financial officer among those not informed Project intended to start in Gaza still not off the ground Gianni Infantino sidelined the Fifa council and other key ­committees when pledging that the world ­governing body would spearhead a $75m investment into the Donald Trump‑led Board of Peace earlier this year. Emails seen by the Guardian show that governance concerns were raised at senior level regarding the commitment made in February by Fifa , which was signed off personally by ­Infantino, to raise money to “foster investment into football for the purpose of helping the recovery process in post-conflict areas”. The ambitious project was intended to begin in Gaza, including the building of 50 mini-pitches and culminating in the construction of a 20,000-capacity national ­stadium. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-21T17:30:40+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/21/roberto-martinez-usmnt-coach-legacy-analysis",
+      "title": "Roberto Martínez has a chance to write the USMNT’s next chapter – and rewrite his own legacy | Jeff Rueter",
+      "summary": "The Spaniard’s task in the US differs from those of his previous jobs with Belgium and Portugal. That brings expectations and opportunity for both sides Before wading through the hand-wringing about the ambition of US Soccer’s appointment of Roberto Martínez, let’s start with the boxes he checks. He has coached national teams at previous World Cups and, on two occasions, advanced past the group stage – already more international mettle than Mauricio Pochettino brought to the role. He has also claimed continental supremacy via the Uefa Nations League, something his predecessor failed to do in the less-competitive Concacaf. He’s well-spoken, as effortless on the charm offensive as any of the bald bosses in suits. And his willingness to relocate to federation headquarters in Atlanta already gives him a greater air of commitment than Pochettino. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-21T17:20:40+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/sport/2026/dec/21/manchester-united-bottom-premier-league-christmas",
+      "title": "Manchester United and the reality of being bottom at Christmas",
+      "summary": "History tells us United’s position isn’t a guarantee of doom, but their final Premier League matches before the new year now feel even more important Sign up for our free newsletter here There are times when statistics in sport take on a weird superstitious element. No one has ever won the Masters after winning the par-three contest at Augusta on the Wednesday. No first-time winner of the World Snooker Championship has successfully defended his title since the tournament moved to Sheffield in 1977. The team bottom of the Premier League table at Christmas usually goes down. Some are nonsensical. Does anybody really believe that if you have a putt to win the par-three contest at Augusta you’d have more chance of winning the Masters if you deliberately miss? Some highlight potential complications: a first-time champion returning to Sheffield’s Crucible will have additional pressure and scrutiny; that may affect performance. And some reflect obvious correlations: if you’re bottom at Christmas it’s because you’ve been playing badly, and teams who play badly tend to get relegated. This is an extract from Soccer Desk, a newsletter from the Guardian US. Subscribe for free here . Continue r",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-21T16:15:39+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/zuffa-boxing-kick-2027-las-vegas-friday-january-29-live-paramount",
+      "title": "ZUFFA BOXING TO KICK OFF 2027 IN LAS VEGAS ON FRIDAY, JANUARY 29 LIVE ON PARAMOUNT+",
+      "summary": "Edgar Berlanga vs Undefeated Connor Coyle Headlines Zuffa Boxing 15 at The Chelsea at The Cosmopolitan of Las Vegas. Tickets Go on Sale Tuesday, December 22; Presale Begins Today. Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-21T16:09:17+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/21/malaga-forget-their-tortoise-teachings-to-be-left-europes-slowest-starters",
+      "title": "Málaga forget their tortoise teachings to be left Europe’s slowest starters",
+      "summary": "The only team in top five leagues yet to win have their faces rubbed in it as the scoreboard shows otherwise at Vallecas Málaga abandoned the learnings of a thousand-year-old cartoon tortoise and turned to a new teacher but nothing changed, not yet. They tried a new sporting director and a new coach – two of those – and it was no good. When Sunday came they tried scoring the first and scoring the last. Enabled by an unlikely ally, they even tried pretending they had scored two more in between, but it wasn’t to be, reality refusing to relent. Wedged into one corner of the main stand at Vallecas on a cold, windy December afternoon were the fans who had made another journey north, 525km from home; wedged into the other was the scoreboard which, in big LED numbers , said: Rayo Vallecano 3-4 Málaga. It was not Rayo 3–4 Málaga. Like the lights in the aisles and the taps in the toilets, like too much at the ground so bad the council closed it , the scoreboard wasn’t working. The Rayo supporters, looking at those LEDs and laughing, sang that they could still come back. Back in the real world, Málaga scored after 170 seconds and again with eight minutes to go, but the turnaround they really",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-21T16:08:19+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/527434/video-jahmyr-gibbs-channels-alex-pereira-for-touchdown-celebration",
+      "title": "Video: Jahmyr Gibbs channels Alex Pereira for touchdown celebration",
+      "summary": "Alex Pereira’s popularity knows no bounds, including crossing over into the NFL. Lions running back Jahmyr Gibbs paid homage to “Poatan” during Sunday’s game against the Vikings, hitting the former two-division champion’s signature post-fight dance after a speedy run into the end zone for a touchdown. Watch the moment below. The three-time Pro Bowler was […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-21T16:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/21/arsenal-kai-havertz-manchester-united-premier-league",
+      "title": "Arsenal’s resolution for 2027: ditch dependency on making things difficult",
+      "summary": "Champions have developed a habit of doing things the hard way – they must now rediscover their suffocating control When Kai Havertz flashed an instinctive volley high into Manchester United’s net on Sunday, it was the prompt for the Arsenal support to exhale. There were 49 minutes on the Emirates Stadium clock and the home team had restored their two-goal cushion for 3-1. They had put the aggravation of United’s controversially awarded penalty in first-half stoppage time behind them. Now they could ease to victory against the worst team in the Premier League. Right? Except that Arsenal and comfortable wins have been uncommon bedfellows. After so many narrow ones last season as the club shredded the nerves of their fans en route to a first league title since 2004, the hierarchy were clear about what they wanted to see in the new campaign. The next step was to establish two- and three‑goal leads in the majority of their matches which, in turn, would allow Mikel Arteta to substitute his main players, keeping them fresher and sharper for the demands of challenging on multiple fronts. So far it has not gone to plan. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-21T15:43:54+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmd773l8zg39o",
+      "title": "Watch: Partick, County & Clyde stay top of SPFL divisions",
+      "summary": "Watch the best of the action from the weekend's action in the Scottish Championship, League 1 and League 2.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-21T15:18:02+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqzrrgj3m4k1o",
+      "title": "No doubt Celtic still need McGregor, says Jackson",
+      "summary": "Celtic still need captain Callum McGregor, says former player Darren Jackson.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-21T15:06:43+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/raf-wrestling/527321/raf-exec-georges-st-pierre-definitely-coming-to-wrestle-for-promotion",
+      "title": "RAF exec: Georges St-Pierre ‘definitely coming’ to wrestle for promotion",
+      "summary": "Georges St-Pierre in RAF? Co-founder Chad Bronstein believes it is guaranteed to happen. The UFC legend was in attendance for Saturday’s RAF 16 event at Nassau Veterans Memorial Coliseum in Uniondale, N.Y., though little could be said on the broadcast about why St-Pierre just so happened to be there. Bronstein was asked about St-Pierre’s presence […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-21T15:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13626444/scottish-premiership-rangers-top-for-christmas-kilmarnock-bottom-but-does-that-mean-triumph-and-misery",
+      "title": "Does being top or bottom of Premiership at Christmas mean triumph and misery?",
+      "summary": "Rangers sit at the top of the tree while Kilmarnock are bottom this Christmas, but how much does that matter?",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-21T15:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cvp86877252eo",
+      "title": "Martinez confirmed as new USA manager",
+      "summary": "Former Portugal boss Roberto Martinez confirmed as the new USA national team manager.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-21T14:52:15+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/video/2026/dec/21/merry-christos-arsenal-top-of-the-tree-manchester-united-hit-bottom-football-weekly-video",
+      "title": "Merry Christos! Arsenal top of the tree, Manchester United hit bottom | Football Weekly – video",
+      "summary": "Max Rushden is joined by John Brewin , Barney Ronay and Jordan Jarrett-Bryan to discuss the latest Premier League action Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-21T14:33:01+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo",
+      "title": "Striker, centre-back and left-back - rock-bottom Man Utd's January transfer plan",
+      "summary": "Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-21T14:14:15+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
     },
     {
       "url": "https://www.formula1.com/en/latest/article/andy-cowell-departs-aston-martin-as-team-confirm-new-senior-addition.2T31IZYK1F9xIe4HeBTJ8l",
@@ -57,6 +467,16 @@
       "published": "2026-12-21T14:00:00+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13626463/man-utd-transfers",
+      "title": "Man Utd's most significant transfer window ever - but can they spend?",
+      "summary": "Man Utd have their most significant transfer window ever ahead in January - and they need to make the very best of the market to help avoid relegation.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-21T14:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-21T23:59:57.659608+00:00"
     },
     {
       "url": "https://www.theguardian.com/football/2026/dec/21/napoli-aurelio-de-laurentiis-massimiliano-allegri-rafa-marin-noa-lang-serie-a",
