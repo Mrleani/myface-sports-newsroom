@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-21T23:59:58.655007+00:00",
+  "generated_at": "2026-12-22T13:25:12.962273+00:00",
   "stats": {
-    "total": 4269,
+    "total": 4301,
     "categories": {
-      "football": 2829,
-      "formula1": 771,
-      "ufc": 669
+      "football": 2856,
+      "formula1": 774,
+      "ufc": 671
     },
     "priorities": {
-      "HIGH": 1429,
-      "LOW": 2376,
-      "MEDIUM": 464
+      "HIGH": 1432,
+      "LOW": 2400,
+      "MEDIUM": 469
     },
     "sources": 8,
-    "last_scan": "2026-12-21T23:59:57.659608+00:00",
-    "last_scan_new": 42,
+    "last_scan": "2026-12-22T13:25:11.461609+00:00",
+    "last_scan_new": 32,
     "last_scan_errors": 0
   },
   "articles": [
@@ -27,6 +27,286 @@
       "published": "2026-12-25T15:36:25+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-09T19:54:10.868461+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/in-numbers-how-the-pecking-order-changed-throughout-2026.4fnxM1Val3mqI2T9sOUMDf",
+      "title": "How the pecking order changed throughout 2026",
+      "summary": "F1.com delves into the data to determine how the teams shuffled around over the course of the riveting 2026 season.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-12-22T13:25:11.461609+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/ck0jjwgley8do",
+      "title": "England superstar Bellingham honoured by hometown",
+      "summary": "The England star receives the freedom of Dudley at the Black Country Living Museum.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-22T13:15:24+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-22T13:25:11.461609+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/527378/morning-report-paddy-pimblett-no-one-knew-who-the-fck-ilia-topuria-was-before-feud",
+      "title": "Morning Report | Paddy Pimblett: ‘No one knew who the f*ck’ Ilia Topuria was before feud",
+      "summary": "Paddy Pimblett thinks he deserves credit for the star that Ilia Topuria has become. Topuria had a meteoric rise to the top of the UFC, winning his first 17 pro fights, including knockouts over Charles Oliveira, Max Holloway, and Ilia Topuria that earned him titles at 155 and 145 pounds. He recently suffered his first […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-22T13:00:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-22T13:25:11.461609+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/ckz6qq6je168o",
+      "title": "Legia Warsaw fans sentenced over Villa clashes",
+      "summary": "The eight were given suspended prison terms over clashes in 2023 in Birmingham.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-22T12:59:55+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-22T13:25:11.461609+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/22/ten-years-of-season-countering-male-pale-and-stale-of-modern-football-culture",
+      "title": "Moving the Goalposts | Ten years of Season: ‘Our mission is to counter the male, pale and stale of modern football culture’",
+      "summary": "Today’s newsletter speaks to Felicia Pennant who, a decade ago, founded a zine which mixed football and fashion “I ran my idea by a few people and they were like: ‘Fashion and football!?’ But, it just made so much sense to me,” says the founder and editor-in-chief of Season zine, Felicia Pennant. Conceived a decade ago by diehard Chelsea fan Pennant – a creatively unfulfilled fashion industry intern at the time – this year saw the high-end, experimental and boundary-pushing zine reach its 10th anniversary. In that time 11 carefully crafted issues of the publication, which is a cross between a football fanzine and fashion magazine, have been painstakingly and lovingly produced. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-22T12:25:34+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-22T13:25:11.461609+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13616687/bobby-copping-interview-forced-to-quit-football-due-to-head-injury-but-now-reinventing-himself-at-lincoln-city",
+      "title": "'I lost my career overnight' - How Copping rebuilt after head injury",
+      "summary": "Bobby Copping remembers the moment in July 2020 that his life changed. Peterborough United were back in training following the pandemic. “I had worked incredibly hard because I wanted to be in the first team by the time we came back,” he tells Sky Sports .",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-22T12:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-22T13:25:11.461609+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/audio/2026/dec/22/arsenal-nick-cushing-tottenham-manchester-city-womens-football-weekly-podcast",
+      "title": "Cushing takes charge at Arsenal as Spurs make history – Women’s Football Weekly",
+      "summary": "Faye Carruthers is joined by Sophie Downey and Ayisha Gulati to discuss Nick Cushing’s Arsenal arrival and the final weekend of WSL action this year Nick Cushing is back in the WSL ! The panel discuss Arsenal’s new head coach, what he can bring to the Gunners and whether he is the right man to get the club challenging for domestic honours again. Chelsea head into the winter break unbeaten and four points clear at the top. Are we seeing the fruits of Sonia Bompastor’s regeneration project? Meanwhile, Tottenham secure their first-ever victory over Manchester United, whose attacking struggles continue. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-22T11:54:45+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-22T13:25:11.461609+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/why-horner-should-be-ferraris-first-choice-to-replace-vasseur/10884381",
+      "title": "Why Horner should be Ferrari's first choice to replace Vasseur",
+      "summary": "Among the candidates to succeed Fred Vasseur, Massimo Rivola, currently in charge of Aprilia's MotoGP project, remains the frontrunner. Antonello Coletta, Ferrari's head of GT and Hypercar programmes, has also been mentioned, although he is believed to have turned down the opportunity, as he has reportedly done in the past. Andrea Stella, meanwhile, appears to be out of reach given his long-term ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-22T11:48:45+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-22T13:25:11.461609+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/picture/2026/dec/22/david-squires-on-santa-haaland-bringing-joy-to-the-football-world",
+      "title": "David Squires on … Santa Haaland bringing joy to the football world",
+      "summary": "Our cartoonist on some strange requests from visitors to the undercover Manchester City striker’s grotto Buy a copy of this cartoon in our Print Shop David’s book, Chaos in the Box: buy it now Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-22T11:38:31+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-22T13:25:11.461609+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13626509/mauricio-pochettinos-switch-to-a-back-three-could-tactical-tweak-keep-man-utd-in-premier-league",
+      "title": "The tactical tweak that could save Man Utd from relegation",
+      "summary": "There were marked differences in Manchester United's performance at Arsenal at the weekend. The first half was horribly erratic and open - and essentially cost them the game. But the second period at least hinted at a way out of this mess.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-22T11:34:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-22T13:25:11.461609+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmd9982k58nwo",
+      "title": "Imps lost £1.9m in League One title-winning season",
+      "summary": "Lincoln report that they made an operating loss of £1.9m in the season that they won the League One title.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-22T11:21:29+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-22T13:25:11.461609+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o",
+      "title": "Man Utd target Watkins has 'no interest' in Premier League return",
+      "summary": "Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Man Utd and Tottenham.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-22T10:12:36+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-22T13:25:11.461609+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/22/james-johnson-canada-soccer-interview-world-cups",
+      "title": "‘I don’t see it rewinding’: ex-Fifa exec James Johnson on mega World Cups and soccer’s North American future",
+      "summary": "The Canadian Premier League commissioner and former Football Australia CEO sees the success of the 2026 World Cup as proof the sport has a new epicenter North America is now the epicenter of global soccer and the era of the co-hosted mega World Cup is here to stay, says James Johnson, the former Fifa executive who led the 2023 Women’s World Cup in Australia and New Zealand as chief executive of Football Australia. Johnson is the CEO of Canadian Soccer Media and Entertainment and commissioner of the Canadian Premier League. A former youth international with Australia, he also made stops at City Football Group and the Asian Football Confederation. Hosting the World: How to win, deliver and build legacy from the world’s largest sporting events by James Johnson is published by Fairplay Publishing Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-22T10:00:50+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-22T13:25:11.461609+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c64gnnegex0lo",
+      "title": "The Arsenal youngster stepping out of his comfort zone to make a name for himself",
+      "summary": "BBC Sport talks to Arsenal's Charles Sagoe Jr about his journey from academy to playing in Europe.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-22T09:37:14+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-22T13:25:11.461609+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/why-miami-was-the-first-sign-piastri-needed-to-change-his-driving-style-for-f1-2026/10884348",
+      "title": "Why Miami was the first sign Piastri needed to change his driving style for F1 2026",
+      "summary": "From fighting for the Formula 1 world championship a year prior, Oscar Piastri suffered his first real setback in 2026 as the Australian found it hard to cope with the McLaren MCL40 and the way it needed to be driven on the limit. In fact, before that problem even really presented itself Piastri had already been on the back foot by missing the first two grand prix starts. Piastri crashed ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-22T09:25:53+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-22T13:25:11.461609+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwy884l0m8n8o",
+      "title": "What's on Scottish Premiership managers' Christmas lists?",
+      "summary": "Managers across the Scottish Premiership will be hoping Santa is kind this year as a bizarre season reaches the halfway stage - but what’s on their Christmas lists?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-22T09:15:18+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-22T13:25:11.461609+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3vggw4rvwz7o",
+      "title": "Neymar extends contract with Santos",
+      "summary": "Neymar ends speculation about his future by signing a new contract until December 2027 with Brazilian club Santos.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-22T08:34:53+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-22T13:25:11.461609+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv622rew623do",
+      "title": "Top for Christmas but will 2027 deliver for Boro?",
+      "summary": "Middlesbrough can enjoy Christmas at the top of the Championship, but will they get the Premier League present they crave?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-22T08:33:12+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-22T13:25:11.461609+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv0llwzn5542o",
+      "title": "Rangers rule out Raskin sale in January - gossip",
+      "summary": "Rangers to keep star who was close to summer exit as former Aberdeen boss prepares to return to management...",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-22T08:04:15+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-22T13:25:11.461609+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqlyynkd3gjko",
+      "title": "Rooney to star in new BBC football quiz show",
+      "summary": "Former England and Manchester United captain Wayne Rooney is to feature in a new BBC football quiz show called Can You Beat Wayne Rooney?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-22T08:00:07+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-22T13:25:11.461609+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/22/football-association-referees-camp-premier-league",
+      "title": "The intense FA camps turning young ‘hobby referees’ into future professionals",
+      "summary": "As governing body pushes for refereeing reshape, intense camps teach next generation skills and resilience for elite game After an agonising 60-second maximum-effort run to finish, the group attempts to catch its collective breath. Some fall to the grass, others clasp knees; all are exhausted. The fitness test at the Football Association’s national performance centre (NPC) camp is over and 34 of the country’s elite young talents have pushed their physical limits with a sprint appetiser followed by a delicious high-intensity, Fifa-standard, single-double-single interval running test. However, this cohort is not made up of players, but referees aged 19-28. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-22T08:00:02+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-22T13:25:11.461609+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sounds/play/p0pvkkm0",
+      "title": "Podcast: Unsung Heroes to Superstars - the 2026 awards",
+      "summary": "Who deserves an award? Celebrating the best of Scotland's lower league legends in 2026.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-22T08:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-22T13:25:11.461609+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o",
+      "title": "The teenager capped by three countries and tipped to replace Kane",
+      "summary": "Thomas Tuchel must find a long-term replacement for England striker Harry Kane. The solution could be an 18-year-old playing in France who has already represented Portugal and Venezuela.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-22T07:31:03+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-22T13:25:11.461609+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c623jjkedkvpo",
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-22T07:18:25+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-22T13:25:11.461609+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/society/2026/dec/22/youth-hubs-football-clubs-neets-training-employment",
+      "title": "‘The heart of our communities’: how football clubs like Everton are tackling the Neets crisis",
+      "summary": "Club charities offer targeted support for 16- to 24-year-olds – and they are keen to do more if they receive funding After only three days’ training as a football steward, James Leece may have expected an easier first day on the job than the adrenaline-pumping frenzy of a Merseyside derby. But last month, the 20-year-old found himself at Everton’s Hill Dickinson Stadium, barking instructions he had only just learned in the classroom. “It was like a fever dream. I just kept shouting ‘One at a time!’ It was dead packed,” says Leece, who now wants to find a full-time job there. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-22T07:00:58+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-22T13:25:11.461609+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o",
+      "title": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
+      "summary": "A young, talented Brazilian winger was expected to make the headlines when Chelsea took on Aston Villa - and that's what happened, but not in the way many at Stamford Bridge would have hoped.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-22T00:07:19+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-22T13:25:11.461609+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo",
+      "title": "One rushed and one overturned - Aston Villa's red-card chaos",
+      "summary": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-22T00:06:14+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-22T13:25:11.461609+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/527492/judge-overseeing-james-krause-gambling-case-also-handling-nba-betting-scandal",
+      "title": "Judge overseeing James Krause gambling case also handling NBA betting scandal",
+      "summary": "Former UFC fighter James Krause is currently due back in court on Jan. 21 for his first hearing after being charged with numerous counts in an ongoing investigation into possible fight-fixing and gambling in the UFC. The judge overseeing his case is also handling the NBA betting scandal, where several players have been indicted and […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-22T00:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-22T13:25:11.461609+00:00"
     },
     {
       "url": "https://www.formula1.com/en/latest/article/end-of-year-report-cadillacs-best-and-worst-moments-from-2026-and-driver-head-to-heads.3b1czPNnNKFfEt6tWtxZC3",
@@ -47,6 +327,26 @@
       "published": null,
       "priority": "LOW",
       "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck988582qyngo",
+      "title": "Who has made Troy's Premier League team of the week?",
+      "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-21T23:59:48+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-22T13:25:11.461609+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-xabi-alonso-unai-emery-reaction",
+      "title": "‘A soft situation’: Alonso unhappy with Chelsea defending after loss to 10-man Aston Villa",
+      "summary": "Chelsea pay for errors from Acheampong and Estêvão Emery feels festive cheer: ‘This is my Christmas today’ Xabi Alonso admitted that Chelsea were guilty of soft defending as they fell to a 2-0 defeat at home to Aston Villa . A ruthless double from Alysson lifted 10-man Villa into seventh place and Alonso was honest about his side’s efforts during a disappointing first half. Chelsea, who are 10th, have conceded 29 goals in 16 games and were punished after errors from Josh Acheampong and Estêvão Willian. Estêvão was at fault for Villa’s second and Alonso focused on Acheampong losing the ball to Nicolas Jackson before Alysson, who has scored eight league goals already this season, made it 1-0. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-21T23:43:10+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-22T13:25:11.461609+00:00"
     },
     {
       "url": "https://www.bbc.co.uk/sport/football/videos/c8n55r5nv70zo",
@@ -117,6 +417,16 @@
       "published": "2026-12-21T22:20:00+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-21T23:59:57.659608+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/iplayer/episodes/m0033hjn",
+      "title": "Discover the magic behind Wallace & Gromit and Shaun the Sheep",
+      "summary": "50 years of making a scene. Celebrating the creativity, characters and craft of Aardman",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-21T22:01:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-22T13:25:11.461609+00:00"
     },
     {
       "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-premier-league-match-report",
@@ -7397,6 +7707,16 @@
       "published": null,
       "priority": "HIGH",
       "first_seen": "2026-12-12T21:30:06.505292+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035mky",
+      "title": "Celebrating Chris Rea and his greatest hits",
+      "summary": "A celebration of the songs of Chris Rea with a deep dive into the archives.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-12T21:24:59+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-22T13:25:11.461609+00:00"
     },
     {
       "url": "https://www.bbc.co.uk/sport/articles/cm782gl93d3yo",
