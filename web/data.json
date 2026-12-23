@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-23T13:01:56.257725+00:00",
+  "generated_at": "2026-12-23T22:31:33.884464+00:00",
   "stats": {
-    "total": 4366,
+    "total": 4397,
     "categories": {
-      "football": 2903,
-      "formula1": 780,
-      "ufc": 683
+      "football": 2927,
+      "formula1": 782,
+      "ufc": 688
     },
     "priorities": {
-      "HIGH": 1447,
-      "LOW": 2442,
-      "MEDIUM": 477
+      "HIGH": 1457,
+      "LOW": 2459,
+      "MEDIUM": 481
     },
     "sources": 8,
-    "last_scan": "2026-12-23T13:01:54.462340+00:00",
-    "last_scan_new": 26,
+    "last_scan": "2026-12-23T22:31:32.310927+00:00",
+    "last_scan_new": 31,
     "last_scan_errors": 0
   },
   "articles": [
@@ -27,6 +27,296 @@
       "published": "2026-12-25T15:36:25+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-09T19:54:10.868461+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/end-of-year-report-williams-best-and-worst-moments-from-2026-and-driver-head-to-heads.5xfWGZSoNgG52luNcwFZdu",
+      "title": "Williams’ best and worst moments from 2026",
+      "summary": "Williams' endured a challenging season in 2026 after a promising fifth-placed finish the year before. But was it just a blip?",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-12-23T22:31:32.310927+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/did-f1-bettors-make-a-profit-on-the-drivers-who-started-on-pole-this-season.3byPLP41CMPtQTDfQGS5ej",
+      "title": "Did pole position prove profitable for bettors in 2026?",
+      "summary": "We look at the drivers who made the most of starting at the front of the grid - and those who didn't.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-12-23T22:31:32.310927+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13627151/man-utd-among-clubs-eyeing-move-for-boca-juniors-youngster-likened-to-mick-jagger-paper-talk",
+      "title": "Papers: Man Utd linked with 'Mick Jagger lookalike'",
+      "summary": "The top stories and transfer rumours from Thursday's newspapers...",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-23T22:15:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-23T22:31:32.310927+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/zuffa-boxing-atlantic-city-friday-february-5-live-paramount-plus",
+      "title": "Zuffa Boxing Heads To Atlantic City On Friday, February 5 Live On Paramount+",
+      "summary": "Undefeated Former World Champion Richardson Hitchins vs New Jersey Native Julian Rodriguez Headlines Zuffa Boxing 16 At Borgata Hotel Casino & Spa. Tickets On Sale December 30 Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-23T22:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-23T22:31:32.310927+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo",
+      "title": "Man Utd push for January Nunez deal - Thursday's gossip",
+      "summary": "Manchester United boss Mauricio Pochettino pushing to sign Darwin Nunez, Everton not prepared to sell Michael Keane despite Crystal Palace interest, Liverpool closely monitoring Lamine Camara, plus more.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-23T21:39:20+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-23T22:31:32.310927+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o",
+      "title": "West Brom 'great escape' hero Hoult dies aged 54",
+      "summary": "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-23T21:14:42+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-23T22:31:32.310927+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
+      "title": "Premier League news: Arteta wary of rushing Saka; Iraola admits ‘not easy’ without Van Dijk",
+      "summary": "The Arsenal manager wants to ‘minimise every risk’ with Bukayo Saka’s return, which he feels can be ‘decisive’ Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-23T19:54:29+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-23T22:31:32.310927+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o",
+      "title": "Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
+      "summary": "Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-23T19:20:34+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-23T22:31:32.310927+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/23/cody-gakpo-liverpool-spurs-forward-player",
+      "title": "Cody Gakpo divides opinion but he is a very effective player for Liverpool",
+      "summary": "The forward has never felt like a main character but his display against Spurs was a reminder of what he can do By Opta Analyst How good is good enough? Cody Gakpo has scored 55 goals in 196 games for Liverpool since he joined from PSV in January 2023. That includes both goals in their hard-fought win over Tottenham at Anfield on Saturday . The Dutch forward slalomed his way through the Spurs defence and prodded in the opener before responding to James Maddison’s equaliser with a back-post header to win the game 2-1 for Andoni Iraola’s men. And yet, this is a player Liverpool reportedly tried to sell in the summer. Gakpo has never felt like a main character at Anfield, often being a useful partner to higher-profile attackers and producing a steady stream of goals rather than a significant number of them. He managed an impressive 18 goals in 49 games in all competitions in 2024-25, with a shot conversion rate of 20.5%, helping Liverpool to win the Premier League title. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-23T19:00:40+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-23T22:31:32.310927+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/zuffa-boxing-comebacks-year-2026",
+      "title": "Zuffa Boxing | Comebacks Of The Year 2026",
+      "summary": "We Bring You A Hat-Trick Of Come-From-Behind Victories As A Trio Of Fighters Turned Imminent Defeat Into Glorious Victory Inside The Zuffa Boxing Ring. Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-23T17:56:41+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-23T22:31:32.310927+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro",
+      "title": "Who is in Ballon d'Or contention at halfway point?",
+      "summary": "We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-23T17:45:27+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-23T22:31:32.310927+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/527641/damian-pinas-doubts-legitimacy-of-baisangur-susurkaevs-injury-no-interest-in-rebooking-that-fight",
+      "title": "Damian Pinas doubts legitimacy of Baisangur Susurkaev’s injury, no interest in rebooking that fight",
+      "summary": "Damian Pinas has been the definition of speaking softly and carrying a big fist since arriving in the UFC off Dana White’s Contender Series, but the middleweight knockout artist finally had a rivalry fight booked for the end of the year when he was scheduled to face Baisangur Susurkaev at UFC 335. Sadly, Susurkaev dropped […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-23T17:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-23T22:31:32.310927+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/the-knockouts-ufccom-2026-awards",
+      "title": "The Knockouts | UFC.com 2026 Awards",
+      "summary": "Celebrating The Top Knockouts From Inside The Octagon In 2026 | Annual Thomas Gerbasi Staff Awards Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-23T16:30:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-23T22:31:32.310927+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwzdd19mz66vo",
+      "title": "Oxford given January transfer fee restriction",
+      "summary": "Oxford United are given a transfer restriction by the English Football League (EFL) that will prevent them from paying fees for new signings in January.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-23T16:07:33+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-23T22:31:32.310927+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwp9959z0k28o",
+      "title": "O'Neill expects McGregor to be fit for Old Firm & wants Trusty to stay",
+      "summary": "Martin O'Neill says \"there's no reason to suggest\" Callum McGregor will not be fit to face Rangers as the manager states his desire for Auston Trusty to stay.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-23T16:00:36+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-23T22:31:32.310927+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o",
+      "title": "Arsenal must 'minimise risk' to Saka - Arteta",
+      "summary": "Mikel Arteta says Arsenal have to \"minimise every risk\" as Bukayo Saka gets closer to a return to first team action.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-23T15:59:43+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-23T22:31:32.310927+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo",
+      "title": "Sunderland's Brobbey suffers 'significant' injury setback",
+      "summary": "Sunderland manager Regis le Bris says forward Brian Brobbey has suffered a \"significant\" new injury that will delay his return to action.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-23T15:53:52+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-23T22:31:32.310927+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/23/new-york-cosmos-usl-cease-operations",
+      "title": "New York Cosmos to cease operations amid unpaid wages and ownership breakdown",
+      "summary": "Club was latest successor to Pelé’s NASL home Seven clubs in USL have ceased operations this offseason For the third time in a half-century, a club carrying the name of the New York Cosmos is dead – for now, at least. This incarnation, led by owner and former Newark, New Jersey, deputy mayor Baye Adofo-Wilson, announced on Wednesday that it will suspend operations, after lasting only a single season in the third-division USL League One. Seven USL clubs have now announced they will not field a men’s team in 2027 in what has amounted to the most tumultuous offseason in the organization’s 40-year history. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-23T15:51:03+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-23T22:31:32.310927+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o",
+      "title": "Ekitike, Bradley recovery 'slower than expected' - Iraola",
+      "summary": "Andoni Iraola confirms Giovanni Leoni is set to return for Liverpool but both Conor Bradley and Hugo Ekitike have suffered minor setbacks.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-23T15:34:40+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-23T22:31:32.310927+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cj622gp11xqzo",
+      "title": "Promes drug smuggling sentence extended",
+      "summary": "Former Netherlands international Quincy Promes has his prison sentence for drug smuggling and aggravated assault extended to eight years - a six-month increase.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-23T15:32:59+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-23T22:31:32.310927+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/boxing/527740/jake-paul-shoves-cedric-doumbe-at-weigh-ins-doumbe-charges-him",
+      "title": "Jake Paul shoves Cedric Doumbe at weigh-ins, Doumbe charges him",
+      "summary": "Jake Paul and Cedric Doumbe let the bad blood out in their final faceoff before their Christmas Eve collision. Following Wednesday’s ceremonial weigh-ins, which saw Paul (200) and Doumbe (197.6) successfully make weight for their boxing match in Dubai, the headliners faced off and it quickly became physical. Paul knocked Doumbe back with a two-handed […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-23T15:07:35+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-23T22:31:32.310927+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6j99jmnlx8vo",
+      "title": "Celtic to 'robustly' defend O'Neill over 'misjudged' SFA charge",
+      "summary": "Celtic will \"robustly\" defend manager Martin O'Neill against a \"misjudged\" charge for comments made following their defeat at Hearts.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-23T15:07:09+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-23T22:31:32.310927+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw5yy01nvrp3o",
+      "title": "Northampton sign son of former Arsenal midfielder Edu",
+      "summary": "Northampton Town sign midfielder Luigi Gaspar, the son of former Arsenal player and technical director Edu, on a contract until the end of the season.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-23T15:02:17+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-23T22:31:32.310927+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13627103/arsenal-transfer-news-mikel-arteta-gives-updates-on-futures-of-kai-havertz-cristhian-mosquera-and-ethan-nwaneri-as-january-window-beckons",
+      "title": "Havertz to stay? Nwaneri to return? Arteta gives Arsenal transfer updates",
+      "summary": "Mikel Arteta has given a transfer update about his Arsenal squad, hinting he wants Kai Havertz to sign a new deal - and talked up a potential return for Ethan Nwaneri in January.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-23T14:55:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-23T22:31:32.310927+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/uk-news/2026/dec/23/cole-palmer-home-burgled-chelsea-defeat-aston-villa",
+      "title": "Cole Palmer’s home burgled during Chelsea’s defeat by Aston Villa",
+      "summary": "Surrey police say jewellery and a watch were reported stolen in break-in at property in Cobham on Monday evening The Surrey home of England footballer Cole Palmer was broken into during a Chelsea match, with jewellery and a watch reported stolen. Surrey police said the burglary took place in Cobham at about 8.30pm on Monday. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-23T13:45:47+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-23T22:31:32.310927+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwj335gmke2xo",
+      "title": "'I won't be a Grinch' - will struggling sides be able to enjoy Christmas?",
+      "summary": "What does a relegation fight mean for Christmas? Championship bosses shed light on what demands will be on their players.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-23T13:37:35+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-23T22:31:32.310927+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/23/enzo-maresca-manchester-city-james-trafford-leeds-gianluigi-donnarumma",
+      "title": "Maresca has no regrets over Trafford sale despite Donnarumma’s ‘mistakes’",
+      "summary": "England keeper has excelled at Leeds after £45m move Manchester City coach has ‘no doubt’ Italian will improve Enzo Maresca has insisted he has no regrets over selling James Trafford to Leeds in the summer despite Gianluigi Donnarumma’s poor form, with Manchester City’s manager defending his No 1 following his latest goal-causing error. Donnarumma was badly at fault when trying to build from the back against Hull on Saturday. The Italian passed the ball straight to Ilyas Ansah, who scored the visitors’ 86th-minute consolation in a 2-1 loss at the Etihad Stadium . That was Donnarumma’s fifth mistake leading to a goal this season. Trafford was sold to Leeds for £45m in August having rejoined City the previous summer with the expectation of being No 1 following the departure of Ederson. Those hopes were dashed, however, when Donnarumma was signed later in the window. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-23T13:10:16+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-23T22:31:32.310927+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo",
+      "title": "Maresca happy with Donnarumma despite mistakes",
+      "summary": "Manchester City manager Enzo Maresca reiterates his support of goalkeeper Gianluigi Donnarumma and insists back-up Geronimo Rulli is \"good enough\" to play.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-23T13:06:21+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-23T22:31:32.310927+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/23/former-netherlands-footballer-quincy-promes-jailed-drug-smuggling-stabbing",
+      "title": "Former Netherlands footballer Quincy Promes jailed for eight years over drug smuggling and stabbing",
+      "summary": "34-year-old former winger attacked cousin in argument Helped to smuggle 1,363kg of cocaine from Brazil The former Netherlands and Ajax player Quincy Promes was sentenced to eight years in prison by a Dutch appeals court on Wednesday for drug trafficking and stabbing his cousin during an argument. The 34-year-old former winger was found guilty by an Amsterdam court in 2024 of helping to smuggle 1,363kg (3,000lb) of cocaine from Brazil in 2020. The Amsterdam court of appeal sentenced him to seven years in prison for the drug trafficking offence, one year more than the six-year sentence handed down in February 2024, ruling that his “criminal involvement” had been proven. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-23T13:05:42+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-23T22:31:32.310927+00:00"
     },
     {
       "url": "https://www.formula1.com/en/latest/article/from-mercedes-duel-for-the-lead-to-ferraris-tense-clashes-5-of-the-most-dramatic-intra-team-battle-moments-of-2026.6eFzFb5OaL3udzRlaLlzNA",
@@ -47,6 +337,16 @@
       "published": null,
       "priority": "LOW",
       "first_seen": "2026-12-23T13:01:54.462340+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/23/lazio-revival-gennaro-gattuso-supercoppa-italiana-inter",
+      "title": "‘Shut up and start pedalling’: Gattuso’s Lazio cast-offs ride to Supercoppa glory | Nicky Bandini",
+      "summary": "Win against Inter shows how far the Serie A leaders have come since a humiliating start to head coach’s reign in August Four months have passed since Lazio were knocked out of the Coppa Italia by Mantova. It was the first official game of Gennaro Gattuso’s tenure as manager, which many people assumed would be short. The Biancocelesti had played the final of that same competition in May but now could not even beat a Serie B team at home. From the outside, they looked like a club drowning in apathy and anger. The official attendance inside Rome’s 60,000-seater Stadio Olimpico was 5,528. Lazio’s fans were out on strike, the latest step in a long-running feud with the club’s owner, Claudio Lotito . But it was hard to shake the feeling that some had also reached the point where they just didn’t care. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-23T13:00:33+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-23T22:31:32.310927+00:00"
     },
     {
       "url": "https://www.mmafighting.com/ufc/527680/morning-report-marc-goddard-explains-more-affirmative-action-in-punishing-fouls-in-mma",
@@ -607,6 +907,16 @@
       "published": "2026-12-22T15:06:09+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-22T22:43:02.472542+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13626758/chelsea-and-tottenham-excel-with-arsenal-bottom-of-the-pile-in-sky-sports-wsl-mid-season-grades",
+      "title": "Arsenal bottom of the class? WSL mid-season grades",
+      "summary": "Players and coaches may be on their winter break but some will have a more comfortable Christmas than others. With the season at the halfway point, we hand out each club's report cards thus far. Who's top of the class and who's in trouble?",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-22T15:00:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-23T22:31:32.310927+00:00"
     },
     {
       "url": "https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo",
