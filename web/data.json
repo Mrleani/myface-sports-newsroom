@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-22T22:43:03.713994+00:00",
+  "generated_at": "2026-12-23T13:01:56.257725+00:00",
   "stats": {
-    "total": 4340,
+    "total": 4366,
     "categories": {
-      "football": 2885,
-      "formula1": 777,
-      "ufc": 678
+      "football": 2903,
+      "formula1": 780,
+      "ufc": 683
     },
     "priorities": {
-      "HIGH": 1443,
-      "LOW": 2425,
-      "MEDIUM": 472
+      "HIGH": 1447,
+      "LOW": 2442,
+      "MEDIUM": 477
     },
     "sources": 8,
-    "last_scan": "2026-12-22T22:43:02.472542+00:00",
-    "last_scan_new": 39,
+    "last_scan": "2026-12-23T13:01:54.462340+00:00",
+    "last_scan_new": 26,
     "last_scan_errors": 0
   },
   "articles": [
@@ -27,6 +27,226 @@
       "published": "2026-12-25T15:36:25+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-09T19:54:10.868461+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/from-mercedes-duel-for-the-lead-to-ferraris-tense-clashes-5-of-the-most-dramatic-intra-team-battle-moments-of-2026.6eFzFb5OaL3udzRlaLlzNA",
+      "title": "5 of the most dramatic intra-team battle moments of 2026",
+      "summary": "F1.com looks back at some of the most nail-biting moments to occur between team mates during the 2026 season.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-12-23T13:01:54.462340+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/alpine-announce-2027-season-launch-date-as-they-welcome-gucci-as-title-partner.4L2GWWhQCgY6lv0jqrvBZB",
+      "title": "Alpine announce 2027 season launch date",
+      "summary": "Alpine have joined the likes of Ferrari and Williams in announcing their launch date ahead of the 2027 season.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-12-23T13:01:54.462340+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/527680/morning-report-marc-goddard-explains-more-affirmative-action-in-punishing-fouls-in-mma",
+      "title": "Morning Report | Marc Goddard explains ‘more affirmative action’ in punishing fouls in MMA",
+      "summary": "You aren’t imagining it: referees are cracking down on fouls in MMA. One of the major MMA storylines in 2026 has been the officiating, or lack thereof, of penalties during fights. While referees have come under fire for this before this year, things reached a new level in the aftermath of Ciryl Gane allegedly landing […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-23T13:00:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-23T13:01:54.462340+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cmdxx93wrx37o",
+      "title": "Bolton defender Taylor charged with rape",
+      "summary": "Defender Richard Taylor, 26, has been suspended by the club while an investigation continues.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-23T12:40:52+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-23T13:01:54.462340+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/23/manchester-united-nottingham-forest-game-most-important-of-our-lives-senne-lammens-pochettino",
+      "title": "Manchester United’s Senne Lammens says Forest game is ‘most important of our lives’",
+      "summary": "United bottom of the Premier League at Christmas Pochettino’s side have two home games coming up Senne Lammens says bottom-placed Manchester United must approach the Nottingham Forest game on Sunday as the “most important game of our lives”. Mauricio Pochettino’s side will spend Christmas at the foot of the Premier League table having managed a paltry 11 points from their opening 16 matches. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-23T12:13:29+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-23T13:01:54.462340+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/live/2026/dec/23/100-best-footballers-2026-ask-guardian-football-team",
+      "title": "The 100 best footballers of 2026: put your questions to our football team",
+      "summary": "The judges have had their say. Now it’s your turn. Marcus Christenson and Suzanne Wrack will answer your questions on the men’s and women’s lists at noon on Thursday 24 December. Ask a question: log in or sign up here The top 100 male players for 2026 The top 100 female players for 2026 This year the Guardian once again gathered two impressive voting panels to name our best 100 male and female footballers in the world – and produce what we feel are the most accurate lists of all. You may not agree with all of the placings, though … Who is too high, who is too low and who should have made the cut? How does the voting work, and which players should we be watching in 2027? Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-23T12:00:32+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-23T13:01:54.462340+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cmn88je29wv5o",
+      "title": "Ex-midfielder Barton in prison for Christmas as bail refused",
+      "summary": "The 44-year-old is due to stand trial next year accused of causing grievous bodily harm with intent.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-23T11:26:55+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-23T13:01:54.462340+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13627051/joey-barton-former-footballer-to-remain-in-prison-over-christmas-as-bail-application-refused",
+      "title": "Barton to remain in prison for Christmas as bail application refused",
+      "summary": "Former footballer Joey Barton will remain in prison for Christmas after a bail application was refused.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-23T11:20:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-23T13:01:54.462340+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o",
+      "title": "McInnes 'pretty sure' of Penrice deal & hints at Bouanani talks",
+      "summary": "Manager Derek McInnes expects left-back James Penrice to stay at Rangers after his loan deal from AEK Athens finishes.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-23T11:14:22+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-23T13:01:54.462340+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13627042/man-citys-nico-oreilly-agrees-contract-extension-as-appeal-verdict-looms-in-case-against-premier-league",
+      "title": "O'Reilly agrees contract extension as Man City appeal verdict looms",
+      "summary": "Nico O'Reilly has become the first Manchester City player to agree a new contract extension since the club were found guilty of breaching more than 100 of the Premier League's financial rules.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-23T10:44:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-23T13:01:54.462340+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cq4gg04z20xyo",
+      "title": "Palmer's mansion burgled as Chelsea played Villa",
+      "summary": "Police say an item of jewellery and a watch were reported stolen from a property in Cobham, Surrey.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-23T10:14:32+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-23T13:01:54.462340+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/23/chelsea-women-sam-kerr-re-signs-gotham-fc-womens-super-league",
+      "title": "Chelsea decide the best option to replace Sam Kerr … is to sign Sam Kerr",
+      "summary": "After missing out on Khadija Shaw Chelsea go back to their Australia forward six months after she left for Gotham FC Sam Kerr has spent her career bamboozling defenders so they never knew where she would end up next. Now we all know how they feel. The Chelsea legend’s summer 2026 farewell and switch to Gotham FC now resembles one of those trademark feigned runs towards the back post before a sudden change of direction, after the striker, who has produced some of the best off-the-ball movement the Women’s Super League has seen on the pitch, provided one of the most unexpected off-the-pitch moves in the division’s 15-year history. Yes, your phone is working; Sam Kerr has indeed re-signed for Chelsea , on a three-and-a-half-year contract, no less, merely six months after saying goodbye to the club where she had won five Women’s Super League titles as well as three Women’s FA Cups, three League Cups and the hearts of Chelsea fans everywhere. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-23T10:00:31+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-23T13:01:54.462340+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/boxing/527607/jake-paul-vs-cedric-doumbe-weigh-in-video",
+      "title": "Jake Paul vs. Cedric Doumbe weigh-in video",
+      "summary": "At the Paul vs. Doumbe weigh-ins, Jake Paul and Cedric Doumbe step on the scale in Dubai on Wednesday morning. In the main event, Jake Paul and Cedric Doumbe clash in a cruiserweight contest and have to hit the 200-pound weight limit. Chantelle Cameron and Mikaela Mayer have to hit 154 pounds for their super […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-23T10:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-23T13:01:54.462340+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884560",
+      "title": "Why Mekies will never regret Red Bull's 2025 push that led to 2026 compromise",
+      "summary": "One of the biggest stories of the 2026 season has been Red Bull's extraordinary debut as a power unit manufacturer, having been able to hold its own against Mercedes from day one and produce a more powerful engine than the likes of Ferrari and Audi. But as impressive as that was, Red Bull's second miracle of 2026 was its remarkable in-season development programme. With the RB22 starting the 2026 ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-23T09:26:38+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-23T13:01:54.462340+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9lyylxr23d4o",
+      "title": "Celtic's Trusty attracting MLS interest - gossip",
+      "summary": "Celtic defender attracting American interest as wait for new Dundee manager goes on.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-23T09:08:01+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-23T13:01:54.462340+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sounds/play/p0pvrvgl",
+      "title": "Why a manager isn't just for Christmas",
+      "summary": "Hired, Fired and Under Pressure: management in the Scottish Premiership.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-23T08:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-23T13:01:54.462340+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck987n03gqyvo",
+      "title": "The lost art of nicknames, and why Brazilians are dropping them",
+      "summary": "Where once we had Ricardo 'Harry Potter' Quaresma and the 'Eighth King of Rome', it now seems the art of a good nickname in football is dying out.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-23T07:20:22+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-23T13:01:54.462340+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5n4eez0xprpo",
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-23T07:07:41+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-23T13:01:54.462340+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o",
+      "title": "'What happened to us can happen today' - Man Utd's relegation warning",
+      "summary": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-23T06:57:24+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-23T13:01:54.462340+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/23/after-review-a-clear-and-obvious-history-of-footballs-first-decade-with-var",
+      "title": "After review: a clear and obvious history of football’s first decade with VAR",
+      "summary": "From Dutch pre-season trials and ‘good process’ to Gyökeres’s arms, we assess video assistant refereeing’s first 10 years Ten years of VAR: which decisions angered or delighted you? In 2016, a new era emerged cautiously into life. In March, the International Football Association Board (Ifab), football’s rule-making body, authorised trials of video refereeing technology. It allowed officials to assess “clear errors in match-changing situations” across four areas: goals, penalties, red cards and cases of mistaken identity. The Dutch football association (KNVB), longtime enthusiasts for the technology, ran the first trial during a friendly between PSV and FC Eindhoven in July. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-23T06:00:25+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-23T13:01:54.462340+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035zls",
+      "title": "RAYE performs her Mercury Prize-winning album with a live orchestra",
+      "summary": "RAYE live at the Royal Albert Hall with the Heritage Orchestra and Flames Collective choir",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-23T00:52:55+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-23T13:01:54.462340+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/one/527568/heavyweight-finishers-booked-for-one-fight-night-51-main-event",
+      "title": "Heavyweight finishers booked for ONE Fight Night 51 main event",
+      "summary": "Marlon Godoy and Ben Tynan will face off in the main event of ONE Fight Night 51, which goes down Jan. 29 at the Lumpinee Stadium in Bangkok, Thailand, promotion officials confirmed to MMA Fighting. Godoy (3-0) and Tynan (6-1) were originally scheduled to meet in Shanghai on Dec. 12, but the event got cancelled. […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-23T00:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-23T13:01:54.462340+00:00"
     },
     {
       "url": "https://www.formula1.com/en/latest/article/our-writers-pick-their-best-drivers-and-favourite-stories-from-2026-and-who-needs-to-improve-in-2027.PFzIkzHKi5GIa7DLVpumZ",
@@ -69,6 +289,16 @@
       "first_seen": "2026-12-22T22:43:02.472542+00:00"
     },
     {
+      "url": "https://www.mmafighting.com/raf-wrestling/527612/tommy-mcmillen-takes-on-tony-ferguson-at-raf-17",
+      "title": "Tommy McMillen takes on Tony Ferguson at RAF 17",
+      "summary": "Tommy McMillen is putting on his wrestling shoes. On Tuesday, Real American Freestyle announced that McMillen will make his promotional debut next month at RAF 17, taking on former UFC interim lightweight champion Tony Ferguson. A standout from the 2025 season of Contender Series, McMillen was one of the UFC’s breakout stars this year, fighting […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-22T22:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-23T13:01:54.462340+00:00"
+    },
+    {
       "url": "https://www.bbc.co.uk/sport/football/articles/cvgllknrn6ewo",
       "title": "Arsenal and Palace last U21 sides to exit EFL Trophy",
       "summary": "Arsenal and Crystal Palace are knocked out of the Jersey Mike's Trophy, meaning no Premier League under-21s sides remain in the competition.",
@@ -87,6 +317,16 @@
       "published": "2026-12-22T21:18:22+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-22T22:43:02.472542+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/boxing/527653/floyd-mayweather-trolls-jake-paul-over-1-million-bet-against-him-the-irs-is-breathing-down-my-neck",
+      "title": "Floyd Mayweather trolls Jake Paul over $1 million bet against him: ‘The IRS is breathing down my neck’",
+      "summary": "Floyd Mayweather might be facing some financial struggles these days but he still has more than enough time to troll Jake Paul ahead of his fight on Christmas Eve. A notorious gambler, Mayweather revealed earlier this week that he had placed a $1 million bet on Doumbe to beat Paul when they clash on Dec. […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-22T21:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-23T13:01:54.462340+00:00"
     },
     {
       "url": "https://www.theguardian.com/football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager",
@@ -157,6 +397,16 @@
       "published": "2026-12-22T19:00:00+00:00",
       "priority": "HIGH",
       "first_seen": "2026-12-22T22:43:02.472542+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13626869/premier-league-predictions-jones-knows-best-bets-manchester-united-vs-nottingham-forest-crystal-palace-vs-arsenal-and-more",
+      "title": "PL Predictions: How will your team fare on Boxing Day?",
+      "summary": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League .",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-22T19:00:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-23T13:01:54.462340+00:00"
     },
     {
       "url": "https://www.ufc.com/news/zuffa-boxing-top-5-fastest-kos-2026",
@@ -23407,6 +23657,16 @@
       "published": "2026-11-27T06:38:14+00:00",
       "priority": "HIGH",
       "first_seen": "2026-11-27T16:03:40.004316+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0033h1s",
+      "title": "A Richard Curtis rom-com played out in the animal kingdom",
+      "summary": "Fall head over hooves with nature's wildest love stories, from first dates to forever",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-11-27T06:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-23T13:01:54.462340+00:00"
     },
     {
       "url": "https://www.bbc.co.uk/sounds/play/m0011xv1",
