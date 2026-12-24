@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-24T13:10:45.748374+00:00",
+  "generated_at": "2026-12-24T22:27:53.858246+00:00",
   "stats": {
-    "total": 4442,
+    "total": 4461,
     "categories": {
-      "football": 2958,
+      "football": 2971,
       "formula1": 787,
-      "ufc": 697
+      "ufc": 703
     },
     "priorities": {
-      "HIGH": 1466,
-      "LOW": 2490,
-      "MEDIUM": 486
+      "HIGH": 1469,
+      "LOW": 2505,
+      "MEDIUM": 487
     },
     "sources": 8,
-    "last_scan": "2026-12-24T13:10:44.083179+00:00",
-    "last_scan_new": 45,
+    "last_scan": "2026-12-24T22:27:52.541430+00:00",
+    "last_scan_new": 19,
     "last_scan_errors": 0
   },
   "articles": [
@@ -27,6 +27,186 @@
       "published": "2026-12-25T15:36:25+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-09T19:54:10.868461+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/boxing/528023/paul-vs-doumbe-results-chantelle-cameron-outlands-mikaela-mayer-to-win-rematch-in-co-main-event",
+      "title": "Paul vs. Doumbe results: Chantelle Cameron outlands Mikaela Mayer to win rematch in co-main event",
+      "summary": "Chantelle Cameron had no desire to see Mikaela Mayer as she put on an even stronger performance in their rematch in the co-main event on the Jake Paul vs. Cedric Doumbe card. Landing the better shots across the 10 round fight, Cameron had to endure a lot of activity from Mayer but she was just […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-24T22:00:59+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T22:27:52.541430+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/boxing/527988/paul-vs-doumbe-video-alistair-overeem-demolishes-errol-zimmerman-with-brutal-5th-round-knockout",
+      "title": "Paul vs. Doumbe video: Alistair Overeem demolishes Errol Zimmerman with brutal 5th round knockout",
+      "summary": "Alistair Overeem dominated and then demolished Errol Zimmerman in his pro boxing debut as part of the Jake Paul vs. Cedric Doumbe card on Thursday. Returning from retirement, Overeem was originally schedule to face fellow UFC veteran Jimi Manuwa but injury led to Zimmerman stepping up on short notice. Overeem didn’t skip a beat, however, […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-24T21:03:26+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-24T22:27:52.541430+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend",
+      "title": "Premier League: 10 things to look out for this weekend",
+      "summary": "History favours Hull at home to Liverpool, and Manchester United hope to launch their relegation escape plan Aston Villa meeting Leeds in a battle to occupy the Champions League qualification places has echoes of the late 1990s. It has been far too long since both clubs were so upwardly mobile but fifth v seventh is also a meeting of first and fourth in the form table, with Leeds leading that pack. Dominic Calvert-Lewin, who scored twice against Fulham , is in the best form of his career. Nicolas Jackson did not score against Chelsea on Monday , but showed what his former club are missing in leading the line. If Prince William is unimpressed that last season’s Europa League-winning team was broken up, he is surely delighted by their replacements. Alysson scored two excellent goals at Stamford Bridge. He, Jackson and Johan Manzambi have helped Villa fans forget the departures of Morgan Rogers and Ollie Watkins. Like those successful additions, Leeds’ summer signing of Tarik Muharemovic may have other clubs’ recruitment departments gritting their teeth. John Brewin Aston Villa v Leeds, Saturday 12.30pm (all times GMT) Everton v Sunderland, Saturday 3pm Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-24T20:00:32+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-24T22:27:52.541430+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o",
+      "title": "Arsenal back in for Vinicius Jr - Friday's gossip",
+      "summary": "Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plus more.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-24T18:59:18+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T22:27:52.541430+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/24/manchester-united-nottingham-forest-premier-league-recruitment-strategy",
+      "title": "Manchester United can look to rivals Forest for a sane recruitment strategy",
+      "summary": "Midlands club settled on a clear plan after learning from past mistakes; the same shift seems unlikely at Old Trafford When it became clear that Elliot Anderson was available to sign from Newcastle for £15m, Nottingham Forest saw their opportunity and took it. It was a calculated risk, but the club recognised Anderson’s potential, and within two years he was playing for England in a World Cup semi-final before being sold to Manchester City for a £100m profit . Learning from past mistakes, Forest understood that a defined strategy was important when it came to building a team, a transformation their opponents on Sunday, Manchester United, are yet to go through. They also know that searching far and wide to find the right candidates to fill roles in the team is imperative, especially when it comes to finding value. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-24T18:00:30+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T22:27:52.541430+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/527837/between-the-links-5th-annual-promotional-festivus-grading-the-best-and-worst-from-ufc-raf-more",
+      "title": "Between the Links’ 5th annual Promotional Festivus: Grading the best and worst from UFC, RAF, more",
+      "summary": "With just a week left in the year, it’s almost time to say goodbye to 2026, and hello to 2027. In the sport of MMA, there was certainly a lot to like this past year — and a lot that needs to be improved upon, from the UFC, to PFL, the emerging RAF, and beyond. […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-24T18:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T22:27:52.541430+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwq66lr4y4l5o",
+      "title": "'It's all emotions' - Hampden upset clouds Edinburgh derby calls",
+      "summary": "Hearts are strong favourites going into Sunday's meeting with Hibernian at Tynecastle, but recent Edinburgh derbies have kept us guessing.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-24T16:49:14+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T22:27:52.541430+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o",
+      "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
+      "summary": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-24T16:25:39+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T22:27:52.541430+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/24/david-moyes-everton-premier-league-the-friedkin-group",
+      "title": "David Moyes grapples with dysfunctional club as dark clouds gather at Everton",
+      "summary": "Critics of the manager are clamouring for change but the smallest squad in the Premier League exposes the latest in a long line of inadequate owners When David Moyes last walked off the pitch at Hill Dickinson Stadium it was with a furious glare towards the home end that had booed Everton’s failure to beat Fulham . When he steps back out against Sunderland on Boxing Day, relations between the Scot and his detractors will be more strained than ever. The dark clouds that Moyes envisaged in September have gathered. Everton may have reached a cup semi-final for the first time in 11 seasons since their last home game but, in what Moyes describes as the “bread and butter” of the Premier League, results have gone stale. Six league games without a win since the last international break, including four defeats and two dismal performances at Brighton and Nottingham Forest, have holed a decent start to the campaign and left Moyes’s side six points off the relegation zone. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-24T16:00:27+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T22:27:52.541430+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/the-fights-ufccom-2026-awards",
+      "title": "The Fights | UFC.com 2026 Awards",
+      "summary": "Three Contests And Two Fighters Dominated The Voting | Annual Thomas Gerbasi UFC Staff Awards Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-24T16:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T22:27:52.541430+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/527818/amir-albazi-slams-muhammad-mokaev-after-getting-suckerpunched-in-dubai-thats-a-coward-move",
+      "title": "Amir Albazi slams Muhammad Mokaev after getting ‘suckerpunched’ in Dubai: ‘That’s a coward move’",
+      "summary": "Amir Albazi has serious issues with ex-UFC fighter Muhammad Mokaev and it doesn’t appear the bad blood is going to go away after another incident unfolded between them in Dubai. The whole situation started during a pre-match press conference for ACBJJ where both were scheduled to compete and Mokaev claimed that Albazi pulled a gun […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-24T16:00:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-24T22:27:52.541430+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq39g92mypero",
+      "title": "Buoyant Boro, Moylan & Morrison excel - Parkin's half-term Championship report",
+      "summary": "Final Score pundit Sam Parkin puts together his top performers in the Championship so far this campaign.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-24T15:38:55+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-24T22:27:52.541430+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjy55yrk7r6zo",
+      "title": "The big Boxing Day Scottish Premiership questions",
+      "summary": "The key talking points as 10 Scottish Premiership teams feature on Boxing Day, including top two Rangers and Celtic.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-24T15:35:15+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T22:27:52.541430+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/live-blog/11095/13620025/sky-sports-top-videos-of-2026-world-cup-premier-league-rory-mcilory-luke-littler-and-other-thrilling-moments-of-the-year",
+      "title": "WATCH: 25 moments from 2026 you need to see again",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-24T15:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T22:27:52.541430+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/527832/joe-rogan-responds-to-criticism-for-not-calling-out-josh-hokit-after-michelle-obama-comments-what-the-fck-am-i-going-to-say",
+      "title": "Joe Rogan responds to criticism for not calling out Josh Hokit after Michelle Obama comments: ‘What the f*ck am I going to say?’",
+      "summary": "Josh Hokit has said plenty of inflammatory comments during his career but none moreso than insulting former First Lady Michelle Obama after his win over Derrick Lewis at UFC White House in June. Following his win, Hokit took to the microphone and shouted, “Michelle Obama is a man,” which didn’t sit well with just about […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-24T14:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T22:27:52.541430+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo",
+      "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
+      "summary": "BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-24T13:56:24+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T22:27:52.541430+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqx228j43021o",
+      "title": "Southampton have done enough talking - Scienza",
+      "summary": "Leo Scienza believes that Southampton have \"done enough talking\" and must knuckle down if they are to turn around their poor away form.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-24T13:49:45+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T22:27:52.541430+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13626472/man-utd-bottom-of-the-premier-league-at-christmas-a-reverse-leicester-where-bad-decisions-made-the-impossible-possible",
+      "title": "Bottom at Christmas: How Man Utd are pulling off the reverse Leicester",
+      "summary": "Rock bottom. It has been said so often. New low. Old cliché. But now it is literally true. Fifty-two years since relegation. Ninety since being bottom at Christmas. Pound for pound, has there ever been a worse football team? This is Manchester United.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-24T13:30:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T22:27:52.541430+00:00"
     },
     {
       "url": "https://www.formula1.com/en/latest/article/end-of-year-report-audis-best-and-worst-moments-from-2026-and-driver-head-to-heads.4wcdQXgtXld3ht8hgIfJb6",
@@ -1807,6 +1987,16 @@
       "published": "2026-12-21T22:01:00+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-22T13:25:11.461609+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0033hjn",
+      "title": "Famous fans celebrate 50 years of Aardman's animation magic",
+      "summary": "50 years of making a scene. Celebrating the creativity, characters and craft of Aardman",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-21T22:01:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T22:27:52.541430+00:00"
     },
     {
       "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-premier-league-match-report",
