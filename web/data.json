@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-23T22:31:33.884464+00:00",
+  "generated_at": "2026-12-24T13:10:45.748374+00:00",
   "stats": {
-    "total": 4397,
+    "total": 4442,
     "categories": {
-      "football": 2927,
-      "formula1": 782,
-      "ufc": 688
+      "football": 2958,
+      "formula1": 787,
+      "ufc": 697
     },
     "priorities": {
-      "HIGH": 1457,
-      "LOW": 2459,
-      "MEDIUM": 481
+      "HIGH": 1466,
+      "LOW": 2490,
+      "MEDIUM": 486
     },
     "sources": 8,
-    "last_scan": "2026-12-23T22:31:32.310927+00:00",
-    "last_scan_new": 31,
+    "last_scan": "2026-12-24T13:10:44.083179+00:00",
+    "last_scan_new": 45,
     "last_scan_errors": 0
   },
   "articles": [
@@ -27,6 +27,376 @@
       "published": "2026-12-25T15:36:25+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-09T19:54:10.868461+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/end-of-year-report-audis-best-and-worst-moments-from-2026-and-driver-head-to-heads.4wcdQXgtXld3ht8hgIfJb6",
+      "title": "Audi’s best and worst moments from 2026",
+      "summary": "Audi hit the ground running in their debut season, narrowly missing out on P7 in the Teams’ Championship as they began to build the foundations for a future title challenge.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/the-palmers-jolyon-palmer-hands-out-his-awards-after-a-dramatic-2026-season.3AwnQfFr5isXPIt6a05BRr",
+      "title": "Jolyon Palmer hands out his awards after a dramatic 2026 season",
+      "summary": "Watching the 2026 season was former Renault F1 driver and expert F1 TV analyst Jolyon Palmer. And now the dust has settled, Jolyon has picked out his best performers and performances from across the year.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o",
+      "title": "Barry to remain with England as Ipswich move off",
+      "summary": "Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-24T12:59:24+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/boxing/527791/paul-vs-doumbe-results-live-updates-of-the-undercard-and-main-event-boxing",
+      "title": "Paul vs. Doumbe Results: LIVE updates of the undercard and main event",
+      "summary": "MMA Fighting has Paul vs. Doumbe results live for the Jake Paul vs. Cedric Doumbe fight card at Coca-Cola Arena in Dubai, United Arab Emirates, on Thursday afternoon. When the main event begins around 5 p.m. ET, check out our Paul vs. Doumbe live round-by-round updates for our live blog of the main event. Jake […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-24T12:29:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/24/brighton-womens-stadium-moving-the-goalposts-newsletter",
+      "title": "Moving the Goalposts | Brighton plot landmark women’s stadium with hope that ‘others follow suit’",
+      "summary": "Legacy of battle for Amex ground has paved way for historic project that Seagulls will use ‘as a selling point’ The curve of the roof of Brighton’s Amex Stadium flows with the rolling South Downs behind it. It is a stadium that means so much to fans, and the city, after the Seagulls were forced out of their former home, the Goldstone Ground, in 1997 with the site having been sold to developers. It was 14 years before the club moved into the Amex, a stadium they could truly call home, after two years sharing Gillingham’s Priestfield Stadium in Kent and way too long at the ramshackle Withdean Stadium back in Brighton. The years between their Goldstone exit and first game at the Amex featured fans petitioning, protesting and marching, with the potential Falmer site for the club’s new home politically contentious. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-24T12:17:26+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6y00r7e4pkdo",
+      "title": "Quiz: Can you guess our EFL festive footballers XI?",
+      "summary": "Can you guess our EFL Festive Footballer XI?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-24T12:12:02+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer",
+      "title": "Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis",
+      "summary": "Tomasson has not worked since sacking by Sweden He coached in Championship with Blackburn Norwich have appointed Jon Dahl Tomasson as their head coach for the remainder of the season after Philippe Clement’s cancer diagnosis . Clement, 52, is on an extended period of medical leave as he undergoes chemotherapy treatment in advance of planned surgery. Norwich have moved to bring in Tomasson in an interim capacity after the assistant coach Ryan Garry oversaw Norwich’s past four fixtures. Tomasson told the club’s website in advance of the Boxing Day game at West Ham: “Before anything else, I want to send my very best wishes to Philippe and his family. His health is what matters most, and we are all behind him. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-24T12:05:55+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo",
+      "title": "Liverpool favour Fajardo as new technical director",
+      "summary": "Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-24T12:01:03+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do",
+      "title": "Norwich appoint Tomasson head coach in Clement's absence",
+      "summary": "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-24T12:00:35+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/24/india-national-team-brazil-friendly-finances-crisis",
+      "title": "Brazil dream turns to nightmare for crisis-hit Indian football – but hope remains",
+      "summary": "Indian federation owes a hefty sum to friendly opponents at a time when domestic and national setup are in turmoil There was some excitement when India announced that they were going to host Brazil in October. What was the worst that could happen in Kolkata? All expected the South Americans to win handsomely but the occasion would give the domestic game a much-needed boost after some tough times, or at least that was the plan. Here was a chance for Indian football to make headlines. Sadly those headlines are still going strong as 2027 approaches. The game ended in a 4-0 defeat for India, a scoreline that was acceptable even if what has happened since seems less so. The All India Football Federation (AIFF), fresh from winning the gold distinction in the Asian Football Confederation’s member association of the year award in November, still owes around a combined £4.4m to Brazil and Uruguay, who also made the long trip to the subcontinent. According to the Indian media, the Brazil FA is talking of taking the case to Fifa. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-24T12:00:26+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/story-telling/12433/13625408/luke-littler-rory-mcilroy-alexia-putellas-harry-kane-the-sporting-superstars-of-2026",
+      "title": "Who was 2026's biggest sporting superstar?",
+      "summary": "From Luke Littler to Alexia Putellas, we take a look at the biggest sporting superstars of 2026.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-12-24T12:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/story-telling/11095/13625408/luke-littler-rory-mcilroy-alexia-putellas-harry-kane-the-sporting-superstars-of-2026",
+      "title": "Who was 2026's biggest sporting superstar?",
+      "summary": "From Luke Littler to Alexia Putellas, we take a look at the biggest sporting superstars of 2026.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-24T12:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13627258/ipswich-head-coach-anthony-barry-talks-break-down-as-tractor-boys-seek-gary-oneil-successor",
+      "title": "Ipswich fail to reach agreement with England assistant Barry",
+      "summary": "Ipswich have failed to reach an agreement with Anthony Barry to become the club's new head coach and are now turning their attention to other candidates.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-24T11:55:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/24/ipswich-anthony-barry-end-interest-resume-search-new-manager",
+      "title": "Ipswich pull plug on Anthony Barry move and resume search for new manager",
+      "summary": "Club were not convinced Tuchel’s No 2 wanted the job Vítor Pereira and Carlos Corberán back in the running Ipswich have ended their interest in Anthony Barry, who is Thomas Tuchel’s assistant with the England men’s team, after talks stalled. The 40-year-old was expected to be named as the replacement for Gary O’Neil, who was sacked on Sunday after a 4-0 defeat at Brighton . However the club have decided to pursue other options after becoming uncertain that Barry wanted to move to Portman Road. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-24T11:51:43+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points",
+      "title": "Boxing Day talking points: Gakpo key for Liverpool, is this Solanke's moment?",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-24T10:30:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm755l410g30o",
+      "title": "'Right place for me' - winger Gassama extends Rangers stay",
+      "summary": "Djeidi Gassama signs a new contract with Rangers, keeping the winger at Ibrox until the summer of 2030.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-24T10:04:16+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/24/alternative-premier-league-awards-2026-statistics",
+      "title": "Errant shooting, most fouls and supersubs: the alternative Premier League awards for 2026",
+      "summary": "Not everyone can be Alexia Putellas or Harry Kane: here’s a sideways glance at some quirky statistical top-flight trends We’ve reached the time of year when individual awards are handed out. But not everyone can be Alexia Putellas or Harry Kane and top the Guardian’s polls of the 100 best footballers in the world. Some players achieve unlikely feats that others can’t imagine – and not all of them are positive. Here’s a look at five for the Premier League in 2026. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-24T10:00:07+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
+      "title": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
+      "summary": "The Gunners are once again top of the table at Christmas. Their recent run of form though – two wins from six league outings – has left much to be desired For the fourth time in five years, Arsenal are top of the Premier League at Christmas. Most expect them to stay there. Six points clear of their nearest challenger, Mikel Arteta and his players are seemingly strolling to a second successive title. So why does it all feel so underwhelming? Now that the Pep Guardiola and Jürgen Klopp eras in the Premier League are over, Arteta is English soccer’s most formidable managerial force. His Arsenal team are setting the standard and it’s difficult to imagine any other league rival getting close to them in the near future. Not since the Invincibles season more than two decades ago have the Gunners been in such a position. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-24T10:00:03+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13627209/arsenal-transfer-news-real-madrid-forward-vinicius-jr-could-be-targeted-again-in-january",
+      "title": "Arsenal may reignite Vinicius Jr interest in January",
+      "summary": "Arsenal could revive their interest in Real Madrid forward Vinicius Jr in January, Sky Sports News understands.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-24T09:31:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13626785/gianluigi-donnarumma-should-man-city-goalkeeper-be-replaced-after-several-high-profile-mistakes",
+      "title": "Is it time for Donnarumma to be replaced as Man City No 1?",
+      "summary": "Gianluigi Donnarumma is under pressure as Manchester City's goalkeeper. The mistakes just keep on coming.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-24T09:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13627017/arsenal-have-a-midfield-dilemma-so-who-should-play-alongside-declan-rice-and-martin-odegaard-in-the-middle",
+      "title": "Do Arsenal have a midfield dilemma?",
+      "summary": "Arsenal are back to winning ways but a dilemma still remains. Who is the best player to sit next to Declan Rice and Martin Odegaard in midfield?",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-24T09:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckr55m4r3rd4o",
+      "title": "Serie A interest in Hibs forward Elding - gossip",
+      "summary": "Serie A club covet Hibs' top scorer and Celtic goalkeeper could be on the move...",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-24T08:57:43+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwzdd16yy4r3o",
+      "title": "EFL preview: Boro going up? McClaren going down?",
+      "summary": "BBC Sport picks five key talking points from the EFL for Boxing Day.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-24T08:26:09+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/24/harry-kane-gamble-best-world-bayern-munich-england",
+      "title": "Harry Kane and the gamble that paid off to make him the best in the world",
+      "summary": "Bayern Munich forward tops the Guardian’s list of the best male footballers in the world 2026 after another year of astonishing numbers and classy link-up play Kane beats Lamine and Mbappé to first place It might be an exaggeration to say that reaching the summit of the Guardian’s top 100 male footballers has been an inevitability since Harry Kane joined Bayern Munich. What is most certainly true, however, is that his move to Bavaria put him squarely on the road from respect to immortality, towards the recognition that he had long deserved. It has been an atypical route to elite-level appreciation. Had England’s summer ended in glory in New Jersey on 19 July rather than a day before in Miami Gardens, with Kane having the best seat in the house to watch an NBA All-Star-esque third-place win over France , there would never have been the animated cross-continental discussion of autumn on whether he or Spain’s Lamine Yamal had been the world’s best footballer in 2026. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-24T08:05:55+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/boxing/527814/jake-paul-vs-cedric-doumbe-live-stream-online",
+      "title": "Jake Paul vs. Cedric Doumbe live stream online",
+      "summary": "The Jake Paul vs. Cedric Doumbe live stream online features a ton of exciting contests on the Paul vs. Doumbe undercard at Coca-Cola Arena in Dubai, United Arab Emirates, Thursday afternoon. The action is slated to kick off at 7:30 a.m. ET and will feature nine contests. The schedule is as follows: Skye Nicholson vs. […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-24T08:00:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sounds/play/p0pvv45v",
+      "title": "Podcast: Previewing the festive fixtures",
+      "summary": "Can Rangers stay top? Plus Celtic's midfield dilemma and Edinburgh derby pressure.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-24T08:00:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o",
+      "title": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
+      "summary": "Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-24T07:57:18+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/crd911y1n7n7o",
+      "title": "Triumph, heartache & towels - Welsh football's year",
+      "summary": "BBC Sport Wales takes a light-hearted look back at the big moments in Welsh football in 2026.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-24T07:40:37+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/12433/13626883/sky-sports-big-quiz-of-the-year-test-your-2026-knowledge-and-see-how-much-you-can-remember",
+      "title": "Sky Sports' big quiz of the year: How much can you remember from 2026?",
+      "summary": "The sporting calendar is nearly done for another year so it's time to see how much you can remember from 2026 in Sky Sports’ big quiz of the year!",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-12-24T07:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13624988/sky-sports-football-christmas-quiz-test-your-knowledge-on-premier-league-transfers-world-cup-and-more-from-2026",
+      "title": "Take the Sky Sports football Christmas quiz!",
+      "summary": "The festive season is upon us - but how much can you remember from football over the last 12 months?",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-24T07:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/crlyy454l2dlo",
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-24T06:22:07+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro",
+      "title": "Yeboah, Asprilla, Wanchope - who is your club's cult hero?",
+      "summary": "Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-24T06:20:16+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/f1/news/12433/13622670/f1-2026-awards-best-race-best-radio-biggest-shock-best-grid-walk-moment-and-more-from-this-season-in-formula-1",
+      "title": "The 2026 Formula 1 awards",
+      "summary": "Formula 1 crowned its 36th different and youngest world champion this year as Kimi Antonelli raced into the record books after a spectacular year for Mercedes.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-12-24T06:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/boxing/527805/jake-paul-vs-cedric-doumbe-live-round-by-round-updates-boxing",
+      "title": "Jake Paul vs. Cedric Doumbe: Live round-by-round updates",
+      "summary": "MMA Fighting has Jake Paul vs. Cedric Doumbe live round-by-round updates for one of the most anticipated boxing fights of the year at Coca-Cola Arena in Dubai, United Arab Emirates, on Thursday afternoon. The main event is expected to begin around 5 p.m. ET on DAZN pay-per-view. Check out our Paul vs. Doumbe results page […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-24T05:30:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/audio/2026/dec/24/whats-barrys-final-mince-pie-count-its-the-christmas-mailbag-football-weekly",
+      "title": "What’s Barry’s final mince pie count? It’s the Christmas mailbag – Football Weekly",
+      "summary": "Max Rushden is joined by Barry Glendenning , John Brewin and Jonathan Wilson for an episode of readers’ questions. Rate, review, share on Apple Podcasts and join the conversation on email . On the podcast today: What’s the best five-a-side team the panel could pull together from their phone contacts? What are the worst games the panel have had to watch and then not be asked about ? How long into the food offerings on Christmas Day at the Langdon household would each panelist last before having to tap out? Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-24T05:00:52+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/boxing/527595/mvp-mma-champion-taylor-lapilus-wonder-if-jake-pauls-jaw-has-recovered-enough-to-eat-a-punch-from-cedric-doumbe",
+      "title": "MVP MMA champion Taylor Lapilus wonders if Jake Paul’s jaw has recovered enough to eat a punch from Cedric Doumbe",
+      "summary": "PFL and MVP MMA bantamweight champion Taylor Lapilus expects fellow French striker Cedric Doumbe to get the job done and stop Jake Paul in a boxing match Dec. 24 in Dubai. Lapilus, who will be crowned MVP MMA 135-pound king in 2027 once the promotion moves on under that brand, wonders if the MVP co-founder […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-24T00:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54",
+      "title": "Russell Hoult, goalkeeper and hero of West Brom’s ‘great escape’, dies aged 54",
+      "summary": "Hoult had been diagnosed with stage four cancer Baggies, Derby and Leicester pay tribute to star Russell Hoult, the former West Brom and Derby goalkeeper, has died at the age of 54. Hoult was diagnosed with primary sclerosing cholangitis, a rare chronic liver condition, in September 2023, before learning in August 2024 that he had stage four bile duct cancer. Tributes poured in from across English football following the news, led by West Brom, where he spent the defining years of his career. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-23T23:26:01+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
     },
     {
       "url": "https://www.formula1.com/en/latest/article/end-of-year-report-williams-best-and-worst-moments-from-2026-and-driver-head-to-heads.5xfWGZSoNgG52luNcwFZdu",
@@ -69,6 +439,26 @@
       "first_seen": "2026-12-23T22:31:32.310927+00:00"
     },
     {
+      "url": "https://www.mmafighting.com/boxing/527659/ryan-garcia-beefs-with-bill-haney-trashes-devin-haney-your-son-is-easy-work",
+      "title": "Ryan Garcia beefs with Bill Haney, trashes Devin Haney: ‘Your son is easy work!’",
+      "summary": "Ryan Garcia and the Haney family continue to feud. In 2024, Garcia picked up the biggest win of his boxing career, taking a majority decision against Devin Haney in a highly publicized fight, where Garcia missed weight. However, the result was later overturned after Garcia failed a drug test, and since then, the two boxing […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-23T22:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cx988e1vrjreo",
+      "title": "Rogers joins Bellingham in receiving council's highest honour",
+      "summary": "Dudley Borough Council awards its highest honour to Halesowen-born footballer Morgan Rogers.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-23T21:40:37+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
       "url": "https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo",
       "title": "Man Utd push for January Nunez deal - Thursday's gossip",
       "summary": "Manchester United boss Mauricio Pochettino pushing to sign Darwin Nunez, Everton not prepared to sell Michael Keane despite Crystal Palace interest, Liverpool closely monitoring Lamine Camara, plus more.",
@@ -87,6 +477,26 @@
       "published": "2026-12-23T21:14:42+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-23T22:31:32.310927+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/527824/sean-strickland-says-he-cant-muster-the-fs-to-give-ahead-of-ufc-337-title-defense",
+      "title": "Sean Strickland says he ‘can’t muster the f***s to give’ ahead of UFC 337 title defense",
+      "summary": "Sean Strickland is struggling to find proper motivation. In February, Strickland defends his middleweight title in a rematch with Nassourdine Imavov at UFC 337. The UFC reportedly was interested in booking the matchup this year, but things fell apart when Strickland got into a contract dispute with the promotion over his pay. Ultimately, the situation […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-23T21:00:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/527781/ex-ufc-signee-ahmad-hassanzada-convicted-on-child-sexual-assault-charges-in-california",
+      "title": "Ex-UFC signee Ahmad Hassanzada convicted on child sexual assault charges in California",
+      "summary": "A former Dana White Contender Series winner and UFC signee has been convicted on child sexual abuse charges and now faces up to 21 years in prison with his sentencing scheduled for January. On Tuesday, a jury found Ahmad Hassanzada and roommate Khairullah Kakar guilty on 10 counts of child sexual assault and possession of […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-23T20:00:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
     },
     {
       "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
@@ -117,6 +527,26 @@
       "published": "2026-12-23T19:00:40+00:00",
       "priority": "MEDIUM",
       "first_seen": "2026-12-23T22:31:32.310927+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/527789/dustin-poirier-admits-to-having-irreversible-damage-to-my-brain-from-fighting",
+      "title": "Dustin Poirier admits to having ‘irreversible damage to my brain’ from fighting",
+      "summary": "Dustin Poirier has paid the cost to be the boss in his UFC career. The longtime lightweight contender and one-time interim UFC champion hasn’t had an easy time since retiring in 2025, with an arrest for public intoxication this past June casting an unfortunate shadow on his post-fight life. Poirier, 37, has been forthcoming about […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-23T18:30:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/527769/video-gable-steveson-trains-with-jon-jones-rival-daniel-cormier-ahead-of-ufc-336",
+      "title": "Video: Gable Steveson trains with Jon Jones rival Daniel Cormier ahead of UFC 336",
+      "summary": "Gable Steveson is putting in work with a former two-division UFC champion ahead of his next fight at UFC 336, and it’s not just Jon Jones this time. Undefeated MMA fighter and bare-knuckle boxer Alan Salamov shared video to Instagram of him having a wrestling spar with Steveson under the watchful eye of UFC Hall […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-23T18:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
     },
     {
       "url": "https://www.ufc.com/news/zuffa-boxing-comebacks-year-2026",
@@ -1217,6 +1647,16 @@
       "published": "2026-12-22T07:00:58+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-22T13:25:11.461609+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/audio/2026/dec/22/brilliant-barca-lazio-lead-bayern-fourth-football-weekly-podcast",
+      "title": "Brilliant Barça, Lazio’s lead and Bayern in fourth: Football Weekly – podcast",
+      "summary": "Max Rushden is joined by Nicky Bandini , Mark Langdon, Paul Watson and Sid Lowe for updates from around Europe as the winter break begins Rate, review, share on Apple Podcasts and join the conversation on email . On the podcast today: Sid joins from Spain to discuss Barcelona’s seemingly unassailable lead at the top of La Liga. Why are José Mourinho’s Madrid so strong in Europe but unable to catch Hansi Flick’s side? There’s a revolt against Javier Tebas and fresh talk of a breakaway league … Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-22T05:00:56+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
     },
     {
       "url": "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o",
@@ -43757,6 +44197,16 @@
       "published": "2026-09-01T10:01:04+00:00",
       "priority": "LOW",
       "first_seen": "2026-11-09T17:27:27.016427+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c4g4v4mm9r8o",
+      "title": "Will you beat our mega football nicknames quiz?",
+      "summary": "Do you know your Red Devils from your Saints? How about your Magpies from your Robins?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-08-14T07:00:44+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-24T13:10:44.083179+00:00"
     },
     {
       "url": "https://www.bbc.co.uk/sport/football/articles/cx2jpgj24vlo",
