@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-24T22:27:53.858246+00:00",
+  "generated_at": "2026-12-25T12:59:32.381617+00:00",
   "stats": {
-    "total": 4461,
+    "total": 4482,
     "categories": {
-      "football": 2971,
-      "formula1": 787,
-      "ufc": 703
+      "football": 2982,
+      "formula1": 791,
+      "ufc": 709
     },
     "priorities": {
-      "HIGH": 1469,
-      "LOW": 2505,
-      "MEDIUM": 487
+      "HIGH": 1474,
+      "LOW": 2520,
+      "MEDIUM": 488
     },
     "sources": 8,
-    "last_scan": "2026-12-24T22:27:52.541430+00:00",
-    "last_scan_new": 19,
+    "last_scan": "2026-12-25T12:59:30.939274+00:00",
+    "last_scan_new": 21,
     "last_scan_errors": 0
   },
   "articles": [
@@ -27,6 +27,176 @@
       "published": "2026-12-25T15:36:25+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-09T19:54:10.868461+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/end-of-year-report-haas-best-and-worst-moments-from-2026-and-driver-head-to-heads.4hszpYZAH0ulQJtu9GrCgU",
+      "title": "Haas’ best and worst moments from 2026",
+      "summary": "It was a season of ups and downs for Haas in 2026.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-12-25T12:59:30.939274+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/norris-verstappen-alonso-and-more-10-of-the-best-f1-secret-santa-gifts.59rJiMO85ZywEUCQsvMfsf",
+      "title": "10 of the best F1 Secret Santa gifts",
+      "summary": "Take a look at some of the best F1 Secret Santa gifts over the years, including memorable presents from Max Verstappen, Charles Leclerc and Lando Norris.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-12-25T12:59:30.939274+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo",
+      "title": "66 goals in 10 games - the most remarkable day in English football history?",
+      "summary": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-25T12:02:24+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-25T12:59:30.939274+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/25/dominik-szoboszlai-liverpool-andoni-iraola-position-tactics-midfield",
+      "title": "‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield",
+      "summary": "Hungary captain filled in at right-back against Spurs Head coach ‘loves’ 26-year-old for his versatility Andoni Iraola has said Dominik Szoboszlai’s return to right-back is no reflection on his performances in Liverpool’s midfield this season and that he “loves” the vice-captain’s selfless versatility. Szoboszlai was deployed at right-back in Liverpool’s win against Tottenham on Saturday , captaining the team in the absence of Virgil van Dijk, who is expected to be missing again at Hull on Boxing Day with a knee problem. The Hungary captain was shifted into defence several times by Arne Slot last season but had kept his favoured midfield role under Iraola. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-25T12:00:52+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-25T12:59:30.939274+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/25/sam-bartram-christmas-day-football-fog-charlton-chelsea",
+      "title": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
+      "summary": "Charlton’s match at Chelsea in 1937 will be remembered for the goalkeeper being left on the pitch in the mist until long after the game was called off On Christmas Eve 1937 the Guardian reassured readers concerned about the holiday weather, predicting that it would be “mild and unsettled” with “a little fog, perhaps”. “In the South and East most of the holiday period will be mild during the day with a chance of slight frost and fog at night,” we wrote. Readers went to bed that night reassured. They woke up to chaos. Much of England had pea soup for Christmas that year, served up in lavish portions for breakfast, lunch and dinner. “It was,” the Express reported, “Christmas night all day.” Newspapers that week were full of tales of yuletide fog-based madness. In London, the fire brigade set out to deal with a factory conflagration but failed to find the factory. Cross-channel ferries were forced to anchor out at sea, because they could not see their ports. “Last night the sky cleared to make it a fine clear evening, but the ground temperature cooled as a result,” said an Air Ministry official on Christmas Day. “The mild, damp air above gradually became cooler; the water in it condens",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-25T11:00:51+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-25T12:59:30.939274+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/fia-reflects-on-f1s-2026-rules-far-more-complex-than-we-would-like-it-to-be/10884893",
+      "title": "FIA reflects on F1's 2026 rules: \"Far more complex than we would like it to be\"",
+      "summary": "The 2026 Formula 1 season has certainly got both drivers and fans talking, and not just because it produced the youngest world champion in the series' history. At the start of the year, the all-new technical regulations sharply divided opinion, with drivers and diehard fans feeling that they were too artificial – Max Verstappen even going so far as to call them Formula E on steroids – while ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-25T09:00:02+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-25T12:59:30.939274+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford",
+      "title": "Aaron Ramsey is Bristol City’s top target after impressive start to managerial career",
+      "summary": "Ramsey has led Oxford to second in League One Ashley Williams among others to have held talks Bristol City have held talks with Aaron Ramsey about their head coach vacancy and the former Wales captain is the leading candidate to succeed Michael Skubala at the struggling Championship club. Ramsey has led Oxford United to second in League One in his first full-time management post since retiring as a player. The former Arsenal midfielder, who turns 36 on Boxing Day, also had a three-game spell in caretaker charge of his boyhood club, Cardiff City, at the end of the 2024-25 season. Oxford would be due compensation for Ramsey, who was appointed in June. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-25T08:00:49+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-25T12:59:30.939274+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/25/thats-why-were-everyones-second-team-premier-league-fans-assess-the-season-so-far",
+      "title": "‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far",
+      "summary": "The Guardian’s fans’ network on 2026-27 at the halfway stage: best games, worst setbacks, and their January window wish lists Story so far Absolutely delighted to have a six-point cushion at the top – even if it’s largely by default, thanks to rivals struggling for consistency. We’ve produced some sparkling football, but it’s been in fits and spurts. The backbone of our title win was the defence compensating for failings up front with 19 clean sheets; this season some sloppy defensive lapses are costing us. David Raya, Gabriel Magalhães, Declan Rice and Martin Ødegaard have shone as usual, but when even they are making occasional glaring errors you can’t help wonder whether fatigue or complacency is beginning to take a toll. Bernard Azulay onlinegooner.com ; @GoonerN5 Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-25T08:00:48+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-25T12:59:30.939274+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/12433/13619995/englands-familiar-failings-rory-mcilroy-goes-back-to-back-luke-littler-makes-more-history-the-stories-that-defined-sport-in-2026",
+      "title": "The stories that defined sport in 2026",
+      "summary": "England's World Cup shortcomings, Rory McIlroy's back-to-back Masters titles and Luke Littler's history-making season were among the defining moments of a remarkable sporting year. Here, Sky Sports looks back at some of the biggest stories that shaped sport in 2026...",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-12-25T08:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-25T12:59:30.939274+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13619995/englands-familiar-failings-rory-mcilroy-goes-back-to-back-luke-littler-makes-more-history-the-stories-that-defined-sport-in-2026",
+      "title": "The stories that defined sport in 2026",
+      "summary": "England's World Cup shortcomings, Rory McIlroy's back-to-back Masters titles and Luke Littler's history-making season were among the defining moments of a remarkable sporting year. Here, Sky Sports looks back at some of the biggest stories that shaped sport in 2026...",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-25T08:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-25T12:59:30.939274+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/boxing/528198/i-feel-very-good-to-knock-my-boss-out-cedric-doumbe-reacts-to-brutal-knockout-win-over-jake-paul",
+      "title": "‘I feel very good to knock my boss out’: Cedric Doumbe reacts to brutal knockout win over Jake Paul",
+      "summary": "Cedric Doumbe knew he was being counted out against Jake Paul, because he wasn’t a notable star and he was giving up a lot of size heading into the fight. That all changed in the sixth round when Doumbe uncorked a brutal left hook that snapped Paul’s head around and sent him crashing to the […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-25T01:30:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-25T12:59:30.939274+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/boxing/528193/jake-paul-releases-hilarious-first-statement-after-crushing-knockout-loss-to-cedric-doumbe",
+      "title": "Jake Paul releases hilarious first statement after crushing knockout loss to Cedric Doumbe",
+      "summary": "Jake Paul is a hilariously good sport, if anything else. Paul stepped in the Coca-Cola Arena as a near four-to-one favorite against GLORY Kickboxing and PFL veteran Cedric Doumbe in the main event of the Paul vs. Doumbe boxing event in Dubai. Doumbe delivered a wild year-end moment with a vicious knockout punch in the […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-25T00:34:26+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-25T12:59:30.939274+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/boxing/528184/reaction-cedric-doumbe-viciously-knocks-out-jake-paul-in-dubai",
+      "title": "Reaction: Cedric Doumbe viciously knocks out Jake Paul in Dubai",
+      "summary": "Cedric Doumbe entered his fight with Jake Paul as a sizable underdog, but ended up delivering one of the big finishes of the year in all of combat sports. After a very Paul-esque first few rounds in their boxing headliner in Dubai, Doumbe decided to pick up the pace and create wild flurries and exchanges […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-25T00:15:20+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-25T12:59:30.939274+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/boxing/528137/time-to-hang-them-up-pros-rip-jake-paul-after-hes-brutally-knocked-out-by-cedric-doumbe",
+      "title": "‘Time to hang them up’: Pros rip Jake Paul after he’s brutally knocked out by Cedric Doumbe",
+      "summary": "Cedric Doumbe united the combat sports fan base, it appears, as he pulled off a shocking knockout win as a massive underdog, and about two weight classes undersized. Doumbe and Paul battled in the main event of Friday’s boxing card in Dubai. Paul was cruising through the first few round of the fight, but clearly […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-24T23:16:57+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-25T12:59:30.939274+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/boxing/528060/cedric-doumbe-destroys-jake-paul-with-devastating-6th-round-knockout-paul-nearly-brawls-with-ksi-after-fight",
+      "title": "Cedric Doumbe destroys Jake Paul with devastating 6th-round knockout; Paul nearly brawls with KSI after fight",
+      "summary": "Jake Paul didn’t retire, but he did suffer a second straight knockout loss after Cedric Doumbe put him down and out in the sixth round in their boxing match in Dubai. Returning from a broken jaw in his Anthony Joshua fight, Paul looked good early but then faded late with Doumbe connecting with a brutal […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-24T23:05:23+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-25T12:59:30.939274+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo",
+      "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
+      "summary": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-24T23:02:45+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-25T12:59:30.939274+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/boxing/528030/jake-paul-vs-cedric-doumbe-full-fight-video-highlights-boxing",
+      "title": "Jake Paul vs. Cedric Doumbe full fight video highlights",
+      "summary": "Watch Jake Paul vs. Cedric Doumbe full fight video highlights from their boxing main event showdown Friday evening, courtesy of multiple outlets. Paul vs. Doumbe took place Dec. 24 at the Coca-Cola Arena in Dubai, United Arab Emirates. Jake Paul (12-3) and Cedric Doumbe (2-0) squared off in the main event clash. The fight aired […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-24T22:47:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-25T12:59:30.939274+00:00"
     },
     {
       "url": "https://www.mmafighting.com/boxing/528023/paul-vs-doumbe-results-chantelle-cameron-outlands-mikaela-mayer-to-win-rematch-in-co-main-event",
@@ -44409,6 +44579,16 @@
       "first_seen": "2026-11-09T17:27:27.016427+00:00"
     },
     {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cy7j72nvzmzo",
+      "title": "A secret invite and other 'pinch-me' moments before Leicester woke up",
+      "summary": "Leicester are gearing up for League One but 10 years ago they were defending Premier League champions. The dream moments haven't been forgotten.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-08-07T12:41:51+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-25T12:59:30.939274+00:00"
+    },
+    {
       "url": "https://www.bbc.co.uk/sport/football/articles/ced4lq94ldvo",
       "title": "The summer that changed Welsh football",
       "summary": "A decade on from Euro 2016, key figures tell BBC Sport Wales the inside story of the summer that changed Welsh football forever.",
@@ -44437,6 +44617,36 @@
       "published": "2026-07-23T13:00:00+00:00",
       "priority": "HIGH",
       "first_seen": "2026-12-09T19:54:10.868461+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5y03dermmeo",
+      "title": "The country that doesn't play football... yet",
+      "summary": "Nauru is the only nation to have never played an official international football match and hardly anyone there plays the game. Is that about to change?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-07-21T05:47:13+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-25T12:59:30.939274+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cp9p9r7gg4eo",
+      "title": "From non-league to the World Cup - the Semenyo story",
+      "summary": "Winger Antoine Semenyo's football journey began in the English lower leagues. BBC Sport charts his rise from Bath City to the World Cup.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-06-23T11:40:47+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-25T12:59:30.939274+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx21q453l4jo",
+      "title": "How Cornish miners brought football to Mexico",
+      "summary": "As Mexico prepares to become the first country to host or co-host the World Cup three times, BBC Sport looks at its Cornish footballing roots.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-06-02T05:28:25+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-25T12:59:30.939274+00:00"
     },
     {
       "url": "https://www.skysports.com/f1/news/12433/13537118/sky-sports-and-audi-launch-flying-lap-series-in-unique-storytelling-experience-from-f1-race-tracks",
