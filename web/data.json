@@ -1,23 +1,113 @@
 {
-  "generated_at": "2026-12-25T12:59:32.381617+00:00",
+  "generated_at": "2026-12-25T22:26:17.114244+00:00",
   "stats": {
-    "total": 4482,
+    "total": 4494,
     "categories": {
-      "football": 2982,
-      "formula1": 791,
-      "ufc": 709
+      "football": 2984,
+      "formula1": 792,
+      "ufc": 718
     },
     "priorities": {
-      "HIGH": 1474,
-      "LOW": 2520,
+      "HIGH": 1478,
+      "LOW": 2528,
       "MEDIUM": 488
     },
     "sources": 8,
-    "last_scan": "2026-12-25T12:59:30.939274+00:00",
-    "last_scan_new": 21,
+    "last_scan": "2026-12-25T22:26:15.515730+00:00",
+    "last_scan_new": 12,
     "last_scan_errors": 0
   },
   "articles": [
+    {
+      "url": "https://www.mmafighting.com/boxing/528231/ksi-claims-jake-paul-fight-already-signed-calls-knockout-loss-a-reality-check-you-are-not-going-to-be-a-world-champion",
+      "title": "KSI claims Jake Paul fight already signed, calls knockout loss a reality check: ‘You are not going to be a world champion’",
+      "summary": "KSI is wasting no time stoking the flames of his long-running feud with Jake Paul. Christmas Eve turned into a nightmare for Paul as he was knocked out cold by Cedric Doumbe on Thursday in Dubai. It was the second straight knockout loss for Paul, following a devastating punch from heavyweight boxer Anthony Joshua in […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-25T21:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-25T22:26:15.515730+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/528317/alf-league-results-khamzat-chimaev-shuts-out-savvy-michael-page-in-main-event",
+      "title": "ALF League results: Khamzat Chimaev shuts out savvy Michael Page in main event",
+      "summary": "Khamzat Chimaev got the victory in the main event of Friday’s ALF League inaugural grappling event, but Michael Page showed off his grappling chops in defeat. The former UFC middleweight champ took on the ex-UFC and Bellator fighter in the headliner of the card in Georgia. Chimaev used some impressive takedowns early in the contest […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-25T20:14:14+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-25T22:26:15.515730+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/527845/dustin-poirier-details-how-he-beat-gods-gift-conor-mcgregor-in-rematch-dm-drama-with-wife",
+      "title": "Dustin Poirier details how he beat ‘God’s gift’ Conor McGregor in rematch, DM drama with wife",
+      "summary": "Dustin Poirier had to wait over six years to get revenge on Conor McGregor, but once he got him, he knew he had him. As it stands, Poirier holds a 2-1 series lead in his trilogy against McGregor, with “The Notorious” first defeating Poirier when they were up-and-coming featherweight contenders in 2014, and then Poirier […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-25T19:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-25T22:26:15.515730+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/528219/live-alf-league-results-khamzat-vs-mvp",
+      "title": "ALF League Results: Khamzat vs. MVP",
+      "summary": "MMA Fighting has ALF League results for the Khamzat vs. MVP fight card and more from the Tbilisi Arena in Tbilisi, Georgia, on Friday afternoon. Watch a live YouTube stream of the event above. In the main event, former UFC champion Khamzat Chimaev faces former UFC fighter Michael Page. UFC veteran Muhammad Mokaev squares off […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-25T18:14:54+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-25T22:26:15.515730+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/fighters-ufccom-2026-awards",
+      "title": "The Fighters | UFC.com 2026 Awards",
+      "summary": "Champions Lead The Way Along With 2026’s Breakout Fighter | Annual Thomas Gerbasi Staff Awards Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-25T17:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-25T22:26:15.515730+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/527863/the-battle-for-christmas-part-3-who-is-the-greatest-christmas-elf",
+      "title": "The Battle for Christmas Part 3: Who is the greatest Christmas elf?",
+      "summary": "Merry Christmas, ya filthy animals. We’re doing it again! Christmas has always been my favorite time of the year, but for the past two years, things have been extra special because the MMA Fighting power brokers have given me the greatest gift possible: the freedom to get weird. In 2024, that meant the first Battle […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-25T17:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-25T22:26:15.515730+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/25/manchester-united-bottom-at-christmas-relegation-data-statistics",
+      "title": "Manchester United are in a tough spot in battle against drop – but history shows it is not over yet",
+      "summary": "While few teams bottom at Christmas have escaped relegation, there are variations that can give United hope Twenty-two of the past 30 teams who were in the bottom three of the Premier League on Christmas Day went on to be relegated. Yet not even every side in 20th went down , which is good news for one of the biggest football clubs in the world. Manchester United are bottom of the top flight at Christmas . It has been a stunning decline after finishing third last season. The last 10 teams to occupy 20th place on 25 December were either promoted or finished no higher than ninth in the previous campaign. Teams rarely tumble so far, so fast. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-25T17:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-25T22:26:15.515730+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13627396/man-utd-want-to-reunite-mauricio-pochettino-and-folarin-balogun-with-crystal-palace-star-jean-philippe-mateta-very-open-to-joining-paper-talk",
+      "title": "Papers: Man Utd eye Balogun deal with Palace's Mateta 'very open' to joining",
+      "summary": "The top stories and transfer rumours from Saturday's newspapers...",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-25T16:35:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-25T22:26:15.515730+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/boxing/528244/jake-paul-releases-defiant-statement-after-2nd-straight-knockout-loss-i-didnt-come-this-far-to-let-one-night-define-me",
+      "title": "Jake Paul releases defiant statement after 2nd straight knockout loss: ‘I didn’t come this far to let one night define me’",
+      "summary": "Jake Paul continues to take his latest loss in stride. It was a rough night for “The Problem Child” on Thursday in Dubai, as his Christmas Eve fight turned into a nightmare when Cedric Doumbe floored him with a crushing knockout punch in the sixth round. Despite the defeat, it didn’t take long for Paul […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-25T15:36:27+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-25T22:26:15.515730+00:00"
+    },
     {
       "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh",
       "title": "First look: A fairy-tale comedy about a troll, a ghost and a witch",
@@ -27,6 +117,36 @@
       "published": "2026-12-25T15:36:25+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-09T19:54:10.868461+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/oscar-piastri-first-time-in-my-career-i-had-to-adapt-so-much/10884897",
+      "title": "Oscar Piastri: First time in my career I had to adapt so much",
+      "summary": "Oscar Piastri says that 2026's Formula 1 cars have required \"a fundamental overhaul\" in driving style, and feels he's never had to work on adapting to a new car as much in his racing career. A strong end to 2026 was reflected in Piastri's trio of podium finishes, two third places in Las Vegas and Qatar preceded a second in Abu Dhabi - a race which could have resulted in victory, had the ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-25T15:30:05+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-25T22:26:15.515730+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/boxing/528181/jake-paul-promoter-slams-ksi-for-bullsht-antics-after-near-brawl-in-ring-after-knockout-loss",
+      "title": "Jake Paul promoter slams KSI for ‘bullsh*t’ antics after near brawl in ring after knockout loss",
+      "summary": "Jake Paul suffered a brutal knockout loss on Thursday to Cedric Doumbe, but he barely had time to realize what happened before he came face-to-face with KSI to set up a potential future fight. The longtime rivals immediately started chirping at each other with KSI eventually shoving Paul before security leapt between them to prevent […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-25T15:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-25T22:26:15.515730+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/527514/mma-fightings-2026-knockout-of-the-year-alexa-grasso-vs-maycee-barber",
+      "title": "MMA Fighting’s 2026 Knockout of the Year: Alexa Grasso vs. Maycee Barber",
+      "summary": "Ladies and gentlemen, as much as we love all aspects of MMA, a sensational knockout sticks in our memories more than anything else. Of course, 2026 brought us some wild fights, submissions, buggy chokes, and even multiple Scottish twisters, but seeing a picture-perfect punch or kick land that shuts the lights out on the opposition […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-25T14:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-25T22:26:15.515730+00:00"
     },
     {
       "url": "https://www.formula1.com/en/latest/article/end-of-year-report-haas-best-and-worst-moments-from-2026-and-driver-head-to-heads.4hszpYZAH0ulQJtu9GrCgU",
