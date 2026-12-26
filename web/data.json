@@ -1,23 +1,183 @@
 {
-  "generated_at": "2026-12-25T22:26:17.114244+00:00",
+  "generated_at": "2026-12-26T12:22:06.564925+00:00",
   "stats": {
-    "total": 4494,
+    "total": 4513,
     "categories": {
-      "football": 2984,
-      "formula1": 792,
-      "ufc": 718
+      "football": 2999,
+      "formula1": 795,
+      "ufc": 719
     },
     "priorities": {
-      "HIGH": 1478,
-      "LOW": 2528,
+      "HIGH": 1484,
+      "LOW": 2541,
       "MEDIUM": 488
     },
     "sources": 8,
-    "last_scan": "2026-12-25T22:26:15.515730+00:00",
-    "last_scan_new": 12,
+    "last_scan": "2026-12-26T12:22:04.997148+00:00",
+    "last_scan_new": 19,
     "last_scan_errors": 0
   },
   "articles": [
+    {
+      "url": "https://www.formula1.com/en/latest/article/end-of-year-report-alpines-best-and-worst-moments-from-2026-and-driver-head-to-heads.n2aoMfyFPeWg06ydYlIlf",
+      "title": "Alpine’s best and worst moments from 2026",
+      "summary": "Alpine enjoyed a marked improvement in 2026, rising up to finish sixth after their disappointing 2025.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-12-26T12:22:04.997148+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/in-numbers-the-incredible-statistics-behind-the-2026-f1-season.U4I9VvGOuxwQ07N7Ml1Rr",
+      "title": "The incredible stats behind the 2026 F1 season",
+      "summary": "From Kimi Antonelli’s championship triumph to the overtaking extravaganza in Las Vegas, we’ve rounded up the best statistics from the 2026 Formula 1 season.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-26T12:22:04.997148+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/live/2026/dec/26/aston-villa-v-leeds-united-premier-league-live",
+      "title": "Aston Villa v Leeds United: Premier League – live",
+      "summary": "⚽️ Updates from the 12.30pm (GMT) kick-off at Villa Park ⚽️ Live scores | Table | Top scorers | Mail Dominic Joe Cole is on punditry duty for TNT Sports at Villa Park, which has just made me remember that Joe Cole once played for Aston Villa. Do we think the long tail of Cole’s career, which also took in spells at Liverpool, Lille and Coventry, was designed to widen his appeal as a pundit? Probably not; ignore me. Or maybe just remember the clubs I listed in case they come up in a Boxing Day football quiz later. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-26T12:09:25+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-26T12:22:04.997148+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/sheffield-united-vs-middlesbrough/live/560770",
+      "title": "Cooper, Phillips absent as Sheff Utd host Middlesbrough LIVE!",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-26T11:10:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T12:22:04.997148+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/aston-villa-vs-leeds-united/live/559604",
+      "title": "No Alysson for Aston Villa vs Leeds United LIVE!",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-26T11:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T12:22:04.997148+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/honda-details-why-it-struggled-in-f1-2026/10885001",
+      "title": "Honda details the reasons behind its struggles in F1 2026",
+      "summary": "The first year of Honda’s partnership with Aston Martin in Formula 1 has proved to be a major challenge. The Silverstone-based team finished ahead of only Cadillac in the constructors' championship and suffered a total of 23 retirements in 2026, a retirement rate of no less than 50%. In an exclusive end-of-year interview with Autosport, Honda went into greater detail about the underlying ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-26T09:35:49+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-26T12:22:04.997148+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/society/2026/dec/26/unregulated-gambling-firms-to-be-banned-from-sponsoring-premier-league-clubs",
+      "title": "Unregulated gambling firms to be banned from sponsoring Premier League clubs",
+      "summary": "Crackdown closes loophole that allows companies with no UK licence to work with top-tier football clubs Unregulated gambling companies will be banned from sponsoring Premier League clubs as part of a government crackdown on “irresponsible and unaccountable” operators. The ban, which will take effect in August 2027 ahead of the next football season, will block unregulated firms from sponsorship deals and physical advertising, meaning they can no longer appear on kits, stadium branding or pitch-side adverts. They will also be banned from holding naming rights for stadiums or training grounds. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-26T09:00:17+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T12:22:04.997148+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv6223n5d8lyo",
+      "title": "Celtic keen on Gannon-Doak loan return - gossip",
+      "summary": "Celtic keen on temporary deal for Scotland winger and expected to bid for France-based midfielder...",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-26T08:39:41+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T12:22:04.997148+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo",
+      "title": "Why Donnarumma is struggling - and what Man City should do",
+      "summary": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-26T08:28:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T12:22:04.997148+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmdx1w7r5p7wo",
+      "title": "'Now it looks a bit spicy' - Hart on keepers, tears and trophies",
+      "summary": "Joe Hart has seen and done it all, winning trophies in England and Scotland and representing his country at major tournaments. He tells Kelly Somers about his highs and lows.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-26T08:27:40+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T12:22:04.997148+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm7448219y40o",
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-26T06:27:25+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T12:22:04.997148+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no",
+      "title": "The reasons behind Liverpool's curious running stats",
+      "summary": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-26T06:25:23+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T12:22:04.997148+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo",
+      "title": "Unlicensed betting sponsors to be banned from Premier League",
+      "summary": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-26T06:07:10+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T12:22:04.997148+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/528227/georges-st-pierre-mma-community-celebrate-holiday-season",
+      "title": "Georges St-Pierre, MMA community celebrate holiday season",
+      "summary": "It’s that time of the year again, where the stars of the UFC and the rest of the MMA world bring the holiday cheer. Whether it’s celebrating Christmas, Hannukah, Kwanzaa, or any cultural festivities, this is a safe space—unlike the cages and rings that our favorite fighters step into for our entertainment. So let’s hope […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-25T23:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T12:22:04.997148+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
+      "title": "De Zerbi says Tottenham must spend in January to keep up with competition",
+      "summary": "‘Arsenal, Liverpool won and they spent money’ Backs Dominic Solanke to find goalscoring form Roberto De Zerbi says Tottenham must look to spend in the January transfer market to keep their project on track. The manager oversaw a net outlay of £156m in the summer to overhaul the squad after the brush with relegation and he is keen to maintain the momentum. Spurs have lined up Piero Ausilio to become their new sporting director although the 54-year-old Italian, who held the same position at Inter from 2010 until his departure in September, will not join until after the mid-season window. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-25T22:30:05+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-26T12:22:04.997148+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
+      "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
+      "summary": "Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy There is a song often sung by away supporters at the Stade de la Tuilière, home of Lausanne-Sport: “C’est bleu, c’est blanc, ça mont et ça descend, c’est Lausanne, c’est Lausanne.” The Swiss team that wear blue and white have earned a reputation for being a yo-yo club – and this season they are staring at relegation again. Ineos, which owns a 28.94% stake in Manchester United and runs football operations there, is in full control at the Tuilière, which opened three years after the petrochemical company’s 2017 purchase of the club – Jim Ratcliffe’s first investment in professional sport. Like United in the Premier League, Lausanne are bottom of the Swiss Super League at Christmas, five points adrift after one win in 18 fixtures. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-25T22:30:04+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T12:22:04.997148+00:00"
+    },
     {
       "url": "https://www.mmafighting.com/boxing/528231/ksi-claims-jake-paul-fight-already-signed-calls-knockout-loss-a-reality-check-you-are-not-going-to-be-a-world-champion",
       "title": "KSI claims Jake Paul fight already signed, calls knockout loss a reality check: ‘You are not going to be a world champion’",
@@ -679,6 +839,16 @@
       "first_seen": "2026-12-24T13:10:44.083179+00:00"
     },
     {
+      "url": "https://www.skysports.com/football/news/11095/13627031/how-will-promotion-race-unfold-over-christmas-championship-catch-up",
+      "title": "How will promotion race unfold over Christmas? - Championship Catch-up",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-24T10:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-26T12:22:04.997148+00:00"
+    },
+    {
       "url": "https://www.skysports.com/football/news/11095/13627209/arsenal-transfer-news-real-madrid-forward-vinicius-jr-could-be-targeted-again-in-january",
       "title": "Arsenal may reignite Vinicius Jr interest in January",
       "summary": "Arsenal could revive their interest in Real Madrid forward Vinicius Jr in January, Sky Sports News understands.",
@@ -727,6 +897,16 @@
       "published": "2026-12-24T08:26:09+00:00",
       "priority": "MEDIUM",
       "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/24/the-100-best-male-footballers-2026-what-we-learned-from-the-data",
+      "title": "The 100 best male footballers 2026: what we learned from the data",
+      "summary": "PSG and Spain pull ahead, a World Cup cult hero makes the cut – and is the Premier League starting to lose its dominance? Harry Kane is the Guardian’s best male footballer in the world. Forget the Ballon d’Or or Spoty, this is surely the main one … Like Arsenal in the Premier League, the Bayern Munich striker fell just short in each of the past three years before finally securing first place in 2026. The Premier League still dominates the standings but its share of the top 100 has fallen by six since 2025 , with its representation in the top 25 halving from six to three. Erling Haaland is the only man from the competition in the top 10 and who knows if he will still he be at Manchester City at the end of 2027? Having the most money has not given English football a divine right to monopolise the top tier of elite talent. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-24T08:05:56+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T12:22:04.997148+00:00"
     },
     {
       "url": "https://www.theguardian.com/football/2026/dec/24/harry-kane-gamble-best-world-bayern-munich-england",
@@ -2747,6 +2927,16 @@
       "published": "2026-12-21T12:00:00+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-21T14:07:31.560019+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13618815/jack-moylan-cardiff-city-forwards-rise-from-irish-league-to-championship-star",
+      "title": "From Irish league to Championship star: The rise of Jack Moylan",
+      "summary": "Jack Moylan still has to pinch himself on occasion at how far he has come in such a short time.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-21T12:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-26T12:22:04.997148+00:00"
     },
     {
       "url": "https://www.theguardian.com/football/2026/dec/21/tottenham-agree-deal-richarlison-trabzonspor",
