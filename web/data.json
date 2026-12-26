@@ -1,23 +1,503 @@
 {
-  "generated_at": "2026-12-26T12:22:06.564925+00:00",
+  "generated_at": "2026-12-26T21:20:52.330558+00:00",
   "stats": {
-    "total": 4513,
+    "total": 4564,
     "categories": {
-      "football": 2999,
-      "formula1": 795,
-      "ufc": 719
+      "football": 3043,
+      "formula1": 797,
+      "ufc": 724
     },
     "priorities": {
-      "HIGH": 1484,
-      "LOW": 2541,
-      "MEDIUM": 488
+      "HIGH": 1488,
+      "LOW": 2578,
+      "MEDIUM": 498
     },
     "sources": 8,
-    "last_scan": "2026-12-26T12:22:04.997148+00:00",
-    "last_scan_new": 19,
+    "last_scan": "2026-12-26T21:20:51.418987+00:00",
+    "last_scan_new": 51,
     "last_scan_errors": 0
   },
   "articles": [
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo",
+      "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
+      "summary": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-26T21:16:32+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
+      "title": "Newcastle United v Manchester City: Premier League – live",
+      "summary": "⚽️ Updates from 8pm (GMT) kick-off at St James’ Park ⚽️ Live scores | Table | Top scorers | Email Tom here The players are out … Matthias Jaissle: “It’s something special [playing on Boxing Day], something hopefully we can enjoy with our crowd oustide. [Dan Burn] is doing good otherwise he would not be starting, we don’t want to take any risks in this period but he got the green light.” Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-26T21:09:06+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13627732/gianluigi-donnarumma-throws-straight-to-jacob-murphy-for-newcastle-goal",
+      "title": "'What is THAT?!' - Donnarumma throws straight to Murphy for Newcastle goal",
+      "summary": "Gianluigi Donnarumma throws straight to Jacob Murphy for Newcastle goal.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-26T20:48:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6lyygm9drw9o",
+      "title": "Hull assistant head coach Holden 'surprised' ref blew whistle in Gomez incident",
+      "summary": "Hull City's Assistant Head-Coach Dean Holden says he understand why Liverpool are unhappy with the referee's decision to force Joe Gomez off the pitch for a minute after being fouled, which led to Hull scoring their equaliser against ten men in the 1-1 draw at the MKM Stadium in the Premier League.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-26T20:47:53+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
+      "title": "'A lot of mistakes in a row' - Iraola on costly ref call in Liverpool draw",
+      "summary": "Liverpool boss Andoni Iraola says referee Darren England \"made a lot of mistakes in a row\" in the incident which saw Joe Gomez forced to leave the field before Hull City scored their controversial equaliser.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-26T20:35:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5evvgmkw97zo",
+      "title": "Wide open title race & Ramsey decision - Aaron McLean's EFL takeaways",
+      "summary": "BBC Final Score pundit Aaron McLean looks at Saturday's talking points in the EFL, including Aaron Ramsey's future at Oxford United.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-26T20:32:11+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/c3ewwx9d49nlo",
+      "title": "The referee 'panicked' - Iraola critical over Hull equaliser",
+      "summary": "Andoni Iraola is unhappy with a decision to force Joe Gomez off the pitch after play was stopped when the Liverpool defender was fouled - with Hull then equalising as the visitors were down to 10 men.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-26T20:22:07+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo",
+      "title": "Man Utd and Barcelona eye Mateta - Sunday's gossip",
+      "summary": "Manchester United and Barcelona are interested in Crystal Palace's Jean-Philippe Mateta, Barcelona left-back Alejandro Balde is keen joining Liverpool, Newcastle eye strikers in Germany and Croatia, plus more.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-26T20:21:21+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sounds/play/p0pw7s1l",
+      "title": "Podcast: Sportsound reaction to Boxing Day Scottish Premiership games",
+      "summary": "Reaction to Boxing Day's matches with wins for Rangers, Dundee, Dundee Utd and Aberdeen.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-26T20:20:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6dxx90npvvdo",
+      "title": "Gomez unsure why he was asked to leave pitch",
+      "summary": "Joe Gomez says he was confused as to why told to leave the pitch after play was stopped over an injury concern, which resulted in Liverpool being without him when Hull scored their equalising goal.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-26T20:19:36+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/26/premier-league-tighter-than-ever-pep-guardiola-football",
+      "title": "Premier League is tighter than ever but Guardiola’s perpetual revolution is missed | Jonathan Wilson",
+      "summary": "A division decided by fine margins is intriguingly competitive but we are still waiting for football’s next great idea There has been an increasingly persistent gripe that no team in the Premier League is playing especially well. Only Hull had won their previous two games going into last weekend; going into the first weekend of December, only Newcastle had. If nobody can put any sort of run together, that does sound like a season in which nobody can find form. Explanations are easy to find. The first few months after a major tournament, particularly a World Cup, always feel slightly anticlimactic; a lot of players – as well as journalists and fans – are weary and an early-season league game is never going to match the operatic drama of Mexico versus England in the Azteca or Argentina versus Egypt in Atlanta . As tournaments have expanded, and calendars tweaked, there has been a sense of fatigue about the Premier League, arguably since it resumed after the Covid break in 2020. For various reasons, some unavoidable, some self-inflicted, a lot of major clubs are in transition, searching for a way to play. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-26T20:00:30+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/527557/anything-but-fighting-chase-hooper-loves-building-guns-reading-blood-meridian",
+      "title": "Anything but fighting: Chase Hooper loves building Guns, reading ‘Blood Meridian’",
+      "summary": "LAS VEGAS — UFC lightweight Chase Hooper joins MMA Fighting’s José Youngs on Anything But Fighting to talk about his interest in building guns and reading Cormac McCarthy’s Blood Meridian. Hooper (17-5-1, 1 NC) most recently squared off against fan favorite Chris Padilla at UFC 335 in Las Vegas. Unfortunately, their bout ended in a […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-26T20:00:01+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13627720/jamie-redknapp-analyses-hulls-controversial-equaliser-after-joe-gomez-told-to-leave-pitch",
+      "title": "Redknapp analyses Hull's controversial equaliser after Gomez told to leave pitch",
+      "summary": "Jamie Redknapp analyses Hull's controversial equaliser after Liverpool's Joe Gomez told to leave pitch.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-26T19:49:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
+      "title": "Liverpool left fuming as John Egan earns Hull point with controversial equaliser",
+      "summary": "Hull ain’t a bad place to be, though visitors beware – Liverpool became the latest to depart east Yorkshire without a Premier League win. They will rue chances missed, Alexis Mac Allister’s header the only conversion of a series of opportunities before John Egan’s equaliser meant Liverpool have still not won on Humberside since April 2009. Unbeaten at the MKM Stadium, this season’s Tigers have dished out many a mauling since their opening-day defeat of Manchester United. The months since have shown that result and performance to be no fluke. Sergej Jakirovic’s team, unorthodox in formation, always up for the fight, continue to ask difficult questions of the purported elite. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-26T19:41:09+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13627714/hull-1-1-liverpool-premier-league-highlights",
+      "title": "Contentious Hull equaliser sees Liverpool draw",
+      "summary": "Highlights of the Premier League match between Hull and Liverpool.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-26T19:36:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo",
+      "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
+      "summary": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-26T19:34:43+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6vgg70ejvjlo",
+      "title": "Rotherham apologise after music played as fan treated",
+      "summary": "Rotherham apologise after Christmas music is played over the tannoy during a medical emergency in Boxing Day's defeat by Rochdale.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-26T19:27:08+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13627709/notts-county-vs-cambridge-a-comedy-of-errors-leads-to-a-bizarre-goal",
+      "title": "Worst goal conceded in 2026? Cambridge United's comedy of ERRORS!",
+      "summary": "Cambridge United conceded a goal at Notts County which included the keeper firing a clearance into back of a striker and then an incredible air-kick own goal.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-26T19:26:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/kilmarnock-vs-rangers/report/558451",
+      "title": "Ruthless Rangers move four clear in Scottish Premiership title race",
+      "summary": "Ruthless Rangers scored four goals at Kilmarnock to extend their Scottish Premiership lead to four points with the next Old Firm game in sight.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-26T19:25:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo",
+      "title": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
+      "summary": "Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-26T19:22:15+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o",
+      "title": "Pochettino wants Man Utd players to ignore transfer rumours",
+      "summary": "Manchester United head coach Mauricio Pochettino tells his squad not to listen to transfer rumours, saying his \"office is open 24/7\" if players are concerned about their futures.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-26T18:55:02+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/26/ipswich-brentford-premier-league-match-report",
+      "title": "Aluko proud of ‘fantastic’ players after managerless Ipswich hold Brentford",
+      "summary": "Sone Aluko, Ipswich’s interim manager, said he was proud of his team after their hard-fought draw against Brentford. It was the first time in 36 top-flight encounters Ipswich had not conceded, in the first game in charge for the first-team coach after Gary O’Neil’s departure last Sunday . Ipswich almost snatched a late winning goal when a header from Issa Diop hit the crossbar. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-26T18:53:46+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13627527/spurs-boss-roberto-de-zerbi-says-omar-marmoush-has-not-delivered-at-required-level-with-attacking-issues-in-focus",
+      "title": "'Not enough for the level of Spurs' - De Zerbi on Marmoush and attacking issues",
+      "summary": "Spurs boss Roberto De Zerbi gave a frank assessment of Omar Marmoush's performance levels after the forward was left out of the matchday squad for the Boxing Day win over Bournemouth.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-26T18:23:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm5yy3v4lk02o",
+      "title": "Performance made me proud - Ipswich caretaker head coach Aluko",
+      "summary": "Ipswich Town caretaker manager Sone Aluko feels his side \"battled really well\" in their 0-0 draw with Brentford at Portman Road in the Premier League.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-26T18:08:37+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13627669/alvaro-arbeloa-insists-thats-not-my-team-after-fulham-thrashed-4-0-by-brighton-as-fans-call-for-his-sacking",
+      "title": "'That's not my team, that's not my players' says Arbeloa as fans call for sack",
+      "summary": "A defiant Alvaro Arbeloa said he had not seen his players or his team in Fulham's 4-0 defeat to Brighton, which ended with fans calling for his head.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-26T18:07:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/live/559612",
+      "title": "Doku spares Donnarumma's blushes as City lead again LIVE on Sky!",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-26T18:05:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/videos/528360/video-undefeated-prospect-scores-3-second-knockout-on-boxing-day",
+      "title": "Video: Undefeated prospect scores 3-second knockout on Boxing Day",
+      "summary": "Boxing Day indeed. On Saturday morning, undefeated prospect Masashi Osawa had his fourth professional MMA fight, taking on Yudai Tanaka at DEEP Osaka Impact 2026 7th Round at the Sumiyoshi Center in Sumiyoshi, Osaka, Japan. The 25-year-old prospect was 3-0 in his MMA career before then and it barely took him any time to add […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-26T18:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/26/championship-roundup-middlesbrough-burnley-wolves-west-brom-norwich-west-ham",
+      "title": "Championship roundup: Leaders Middlesbrough beaten; Wolves held by Swansea",
+      "summary": "Boro lose 1-0 at Sheffield United; Wolves 2-2 Swansea Birmingham win away; eight-goal thriller at Portsmouth Kim Hellberg admitted his Middlesbrough players “weren’t good enough” as the leaders fell to a 1-0 defeat to Sheffield United at Bramall Lane. Ben Brereton Díaz scored the winner in the 18th minute with a downward header after getting on the end of a fine cross from Jordan Ayew. Hellberg said: “We weren’t good enough in creating chances. We just didn’t create enough. [But] we missed a lot of players. We’ve had two weeks now of absolute chaos with players disappearing all the time for different reasons on the day before a game.” Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-26T17:52:40+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cr7885g9p498o",
+      "title": "Everton need to find way out of run we're in - Moyes",
+      "summary": "David Moyes reacts to his side suffering a third-straight defeat in the Premier League, as Everton are beaten 2-0 by Sunderland at the Hill Dickinson Stadium.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-26T17:37:58+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/26/scottish-roundup-celtic-motherwell-rangers-aberdeen",
+      "title": "Scottish roundup: Rangers crush Kilmarnock to go four points clear at top",
+      "summary": "Leaders secure 10th successive win in all competitions Celtic’s late equaliser denies Motherwell historic victory Rangers stretched their lead at the top of the Scottish Premiership to four points with a crushing 4-1 win over Kilmarnock at Rugby Park. Already buoyed by Celtic’s draw with Motherwell earlier on Boxing Day, Rangers made a rapid start when the defender Emmanuel Fernandez headed them into the lead after six minutes. The referee, David Dickson, overturned a penalty decision he had awarded in favour of the away side, but Ryan Naderi doubled Rangers’ lead just past the half-hour mark. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-26T17:19:19+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13627572/spurs-1-0-bournemouth-premier-league-highlights",
+      "title": "Maddison strike earns Spurs win over Bournemouth",
+      "summary": "FREE TO WATCH: Highlights from Spurs’ match against Bournemouth in the Premier League.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-26T17:15:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13627514/aston-villa-2-0-leeds-premier-league-highlights",
+      "title": "Leeds concede calamitous own goal as Villa cruise to Boxing Day win",
+      "summary": "FREE TO WATCH: Highlights from Aston Villa’s match against Leeds in the Premier League.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-26T17:15:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/26/fulham-brighton-premier-league-match-report",
+      "title": "Jack Hinshelwood double keeps Brighton riding high and Fulham in tailspin",
+      "summary": "With an hour gone at Craven Cottage, Brighton already 3-0 up, and the away fans amusing themselves in a near-silent Boxing Day stadium by singing a song that ends with “this year, to save me from tears, I’ll give it to Fabian Hürzeler”, thoughts turned to the immediate prospects of Fulham’s manager, Álvaro Arbeloa. An eventual 4-0 defeat here means Fulham have gone nine league games without a win. And stalking his touchline, Arbeloa already had the familiar bedraggled look, the sad eyes and sodden coat of the doom-adjacent manager. “We have a philosophy, we always play in the way we want to play, we always try to be brave. And we didn’t do it tonight,” a haunted looking Arbeloa said at his post-match press conference. “That was the first time I felt this was not my team and these are not my players.” He may well be right about that before very long. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-26T17:13:45+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/26/everton-sunderland-premier-league-match-report",
+      "title": "Everton fans pile misery on Moyes as Sadiki ensures Sunderland win",
+      "summary": "David Moyes might have expected chants of “sacked in the morning” from unforgiving Sunderland fans, having overseen their club’s relegation from the Premier League in 2017. He would not have expected some Everton supporters to join in, but that was the grim reality as the Scot’s 600th game in charge of the club ended in a hugely damaging defeat. Sunderland were depleted, but well worth a significant win in their fight against relegation, a fight Everton appear destined for. The excellent Nilson Angulo and Noah Sadiki struck in each half to reward a spirited and enterprising away performance and extend Everton’s winless streak to seven league games. On paper, they have tougher assignments to come. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-26T17:11:51+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/26/tottenham-bournemouth-premier-league-match-report",
+      "title": "Maddison rewards tenacious Spurs and extends Bournemouth’s lean run",
+      "summary": "It will not have escaped Roberto De Zerbi’s attention that the other lot in north London see nothing wrong with grinding out a forgettable 1-0 win every now and then. Sometimes, the result is all that counts and, as much as part of the remit at Tottenham is to play attractive football, supporters traumatised by some farcical displays during the past two years can forgive their team putting a disappointing Bournemouth away with a passable impression of Mikel Arteta’s Arsenal at their most resolute. This was a game to boost the argument that the Premier League has been short of fantasy, creativity and individual brilliance this season. Both teams spluttered in the final third and there was a heavy emphasis on duels and collisions, but Spurs passed the test. Jan Paul van Hecke and Micky van de Ven excelled at the back, Mateus Fernandes was everywhere in midfield and, with Bournemouth neutralised during a tense final 20 minutes, a scrappy early strike from James Maddison was enough for Spurs to claim their first victory in five matches. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-26T17:11:09+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/celtic-vs-motherwell/report/558447",
+      "title": "Celtic need late Donovan strike to deny Motherwell",
+      "summary": "Colby Donovan came off the bench to strike late on to rescue a point for Celtic against Motherwell, but the lacklustre 1-1 home draw still handed the initiative in the Scottish Premiership title race to Rangers.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-26T17:08:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/everton-vs-sunderland/report/559607",
+      "title": "Everton continue to slide after worrying Sunderland defeat",
+      "summary": "Everton were booed off after losing 2-0 to Sunderland and extending their miserable winless run in the league to seven games.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-26T17:02:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/fulham-vs-brighton-and-hove-albion/report/559608",
+      "title": "Fulham thrashed by Brighton as fans turn on Arbeloa",
+      "summary": "Fulham were booed off at Craven Cottage as a 4-0 thrashing by Brighton intensified the pressure on head coach Alvaro Arbeloa.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-26T17:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/tottenham-hotspur-vs-bournemouth/report/559613",
+      "title": "Maddison lifts Spurs above Bournemouth",
+      "summary": "James Maddison struck the only goal of the match as Spurs ended their four-game winless run with a 1-0 victory over Bournemouth to leapfrog the Cherries in the Premier League.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-26T16:55:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckx22vxv7l0xo",
+      "title": "Garnacho wants to leave Villa in January - Emery",
+      "summary": "Aston Villa boss Unai Emery says Alejandro Garnacho wants to leave the club in the January transfer window.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-26T16:51:39+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo",
+      "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
+      "summary": "Leeds United's Ilia Gruev scored a calamitous own goal in their defeat at Aston Villa - where does it rank in the list of shocking own goals?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-26T16:28:27+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/zuffa-boxing-biggest-upsets-2026",
+      "title": "Zuffa Boxing | Biggest Upsets Of 2026",
+      "summary": "We Take A Look Back At Some Of Zuffa Boxing’s Biggest Upset Victories Of 2026. Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-26T16:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/boxing/528355/this-would-never-happen-in-any-other-sport-demetrious-johnson-rips-jake-pauls-faceoff-with-ksi-after-brutal-knockout-loss",
+      "title": "‘This would never happen in any other sport’: Demetrious Johnson rips Jake Paul’s faceoff with KSI after brutal knockout loss",
+      "summary": "Demetrious Johnson, one of the all-time greats in MMA was left just as confused as the rest of the rest of the world after Jake Paul and KSI faced off, had a pro-wrestling style pull-apart, and apparently booked their grudge match moments after the former was brutally knocked out. Following Cedric Doumbe’s incredible upset knockout […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-26T16:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/26/manchester-united-forest-must-win-pochettino-premier-league",
+      "title": "Manchester United’s tussle with Forest a ‘must-win’, says Pochettino",
+      "summary": "Bottom club must build momentum, says head coach ‘We are suffering, it’s difficult to keep believing’ Mauricio Pochettino has called Manchester United’s clash with Nottingham Forest as “must-win” as he attempts to lift the club off the bottom of the table. Pochettino host Oliver Glasner’s side on Sunday before facing relegation rivals Sunderland three days later as United aim to build momentum going into a busy period of fixtures. United have overseen improvement in performances but the Argentinian has overseen five defeats in his six Premier League games in charge. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-26T15:14:46+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/what-cadillacs-ongoing-brake-issues-says-about-its-infrastructure/10885051",
+      "title": "What Cadillac's ongoing brake issues says about its inferior infrastructure",
+      "summary": "For Sergio Perez, Cadillac’s ongoing brake issues through the 2026 Formula 1 season summed up the key challenges facing the team behind the scenes. Something which might sound to non-engineers like a relatively straightforward fix took much longer than expected, because the team doesn’t yet have enough strength in depth. Just to get two cars to the grid for the Melbourne opener required the ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-26T15:00:02+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/26/aston-villa-leeds-premier-league-match-report",
+      "title": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
+      "summary": "Managers and sporting directors spend countless hours fine-tuning the kind of admirable rebuild Aston Villa have undergone this season. Such overhauls are hazardous and it is part of the reason why the future king is not alone among Villa supporters in suggesting Unai Emery might warrant a statue outside the club’s stadium. But every now and then an unfortunate figure makes light of such meticulous refining by doing something as simple as kicking a ball in the wrong net when absolutely no one expects it. That will also do the job just fine. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-26T14:49:08+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/527745/mma-fightings-2026-submission-of-the-year-paddy-pimblett-vs-benoit-saint-denis",
+      "title": "MMA Fighting’s 2026 Submission of the Year: Paddy Pimblett vs. Benoit Saint Denis",
+      "summary": "Of all the unique aspects of mixed martial arts that make this sport unlike any other, the ability to walk through the threat of getting punched and kicked in the face to make an opponent surrender by bending their limbs, squeezing their necks, or twisting their bodies is beautiful to witness. That’s how Royce Gracie […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-26T14:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/ricciardo-is-still-using-the-lessons-he-learned-as-vettels-team-mate/10885022",
+      "title": "Ricciardo is still using the lessons he learned as Vettel's team-mate",
+      "summary": "When Daniel Ricciardo was promoted to Red Bull for the 2014 season, the team that had just claimed four consecutive drivers’ and constructors’ titles struggled in Formula 1’s new era. F1 switched to turbo hybrid power units and Mercedes overwhelmingly dominated that campaign, as Red Bull’s Renault engine lacked power and, early on, reliability. Ricciardo’s team-mate, reigning ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-26T13:00:03+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
     {
       "url": "https://www.formula1.com/en/latest/article/end-of-year-report-alpines-best-and-worst-moments-from-2026-and-driver-head-to-heads.n2aoMfyFPeWg06ydYlIlf",
       "title": "Alpine’s best and worst moments from 2026",
@@ -57,6 +537,16 @@
       "published": "2026-12-26T11:10:00+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-26T12:22:04.997148+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/live-blog/11095/13626529/sheffield-united-vs-middlesbrough-live-championship-match-updates-score-stream-and-free-highlights",
+      "title": "Boro stay top despite defeat after Wolves, WBA held - EFL highlights",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-26T11:10:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
     },
     {
       "url": "https://www.skysports.com/football/aston-villa-vs-leeds-united/live/559604",
@@ -44917,6 +45407,26 @@
       "published": "2026-08-01T07:00:00+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-18T21:33:08.737259+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/hull-city-vs-liverpool/report/559609",
+      "title": "Hull extend unbeaten home run with controversial equaliser against Liverpool",
+      "summary": "Hull extended their unbeaten home record in the Premier League this season following a controversial 1-1 draw with Liverpool.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-07-26T19:24:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/aston-villa-vs-leeds-united/report/559604",
+      "title": "Villa leapfrog Leeds into fifth after calamitous Gruev own goal",
+      "summary": "Aston Villa moved above Leeds United into fifth with a 2-0 win at Villa Park thanks in part to an astonishing own goal by Ilia Gruev.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-07-26T14:23:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-26T21:20:51.418987+00:00"
     },
     {
       "url": "https://www.skysports.com/football/news/11095/13566290/live-champions-league-table-2026-27-season-standings",
