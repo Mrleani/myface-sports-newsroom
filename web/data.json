@@ -1,23 +1,343 @@
 {
-  "generated_at": "2026-12-27T12:36:41.515353+00:00",
+  "generated_at": "2026-12-27T21:51:34.289784+00:00",
   "stats": {
-    "total": 4597,
+    "total": 4629,
     "categories": {
-      "football": 3069,
+      "football": 3096,
       "formula1": 803,
-      "ufc": 725
+      "ufc": 730
     },
     "priorities": {
-      "HIGH": 1494,
-      "LOW": 2602,
-      "MEDIUM": 501
+      "HIGH": 1496,
+      "LOW": 2624,
+      "MEDIUM": 509
     },
     "sources": 8,
-    "last_scan": "2026-12-27T12:36:39.691982+00:00",
-    "last_scan_new": 33,
+    "last_scan": "2026-12-27T21:51:32.972186+00:00",
+    "last_scan_new": 32,
     "last_scan_errors": 0
   },
   "articles": [
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno",
+      "title": "Disasi header earns Palace deserved draw against Arsenal",
+      "summary": "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-27T21:32:28+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-27T21:51:32.972186+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo",
+      "title": "Rashford scores stunner as Man Utd beat Forest",
+      "summary": "Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-27T21:32:23+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T21:51:32.972186+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo",
+      "title": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
+      "summary": "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-27T21:32:14+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T21:51:32.972186+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo",
+      "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
+      "summary": "Joao Pedro marked his Chelsea return after two months out with a goal - did Morgan Rogers give him a Fantasy Premier League boost beforehand?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-27T21:32:06+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-27T21:51:32.972186+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo",
+      "title": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
+      "summary": "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in Sunday's 2-0 defeat at Old Trafford.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-27T21:30:29+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T21:51:32.972186+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo",
+      "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
+      "summary": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-27T21:30:23+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T21:51:32.972186+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/27/crystal-palace-arsenal-premier-league-match-report",
+      "title": "Disasi rescues point for Crystal Palace against Arsenal after Havertz’s controversial opener",
+      "summary": "It was easy to wonder where the goal was coming from, the spark to blow open an attritional and physical contest. It was also possible to wonder how this Arsenal team were clear at the top of the Premier League. Because not for the first time in recent weeks, they were not hugely impressive, firing only in fits and spurts. Then it happened. And that, seemingly, was that. Arsenal had not created much, save for a clear opportunity in the 33rd minute for the 16-year-old Max Dowman on his first league start of the season. He could not get past Dean Henderson in a one-on-one. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-27T21:25:36+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T21:51:32.972186+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro",
+      "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
+      "summary": "Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners have been turned just yet, writes Simon Stone.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-27T21:11:37+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T21:51:32.972186+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo",
+      "title": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
+      "summary": "How Crystal Palace and Arsenal's players rated following their Premier League draw at Selhurst Park.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-27T21:09:17+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-27T21:51:32.972186+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13627946/crystal-palace-1-1-arsenal-premier-league-highlights",
+      "title": "Disasi punishes wasteful Arsenal as Palace fightback for late draw",
+      "summary": "Highlights from the Premier League match between Crystal Palace and Arsenal.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-27T21:05:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-27T21:51:32.972186+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/crystal-palace-vs-arsenal/report/559606",
+      "title": "Crystal Palace fight back to frustrate Arsenal in draw",
+      "summary": "Crystal Palace fought back from a goal down to claim a 1-1 draw against leaders Arsenal at Selhurst Park.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-27T21:00:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-27T21:51:32.972186+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no",
+      "title": "Inter weigh up Donnarumma move - Monday's gossip",
+      "summary": "Manchester City goalkeeper Gianluigi Donnarumma a target for Inter Milan, Arsenal revive interest in Juventus winger Kenan Yildiz, Liverpool cool enthusiasm for Milan centre-back Koni de Winter, plus more.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-27T20:48:13+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T21:51:32.972186+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13627939/gary-neville-slams-players-for-exaggerating-contact-and-suggests-red-card-as-punishment",
+      "title": "'Embarrassing...should be a RED' - Gary Neville slams players for exaggerating contact",
+      "summary": "Gary Neville has believes that players should receive a red card for exaggerating contact made during the game.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-27T20:39:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T21:51:32.972186+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/528393/top-15-heavyweights-plus-2-more-fights-added-to-sean-brady-vs-gabriel-bonfim-card",
+      "title": "Top 15 heavyweights plus 2 more fights added to Sean Brady vs. Gabriel Bonfim card",
+      "summary": "A trio of new fights have been added to the upcoming UFC Fight Night card at the Meta APEX scheduled for Jan. 23 including a battle of top 15 ranked heavyweights. The card is headlined by a welterweight showdown between top grapplers as Sean Brady takes on Gabriel Bonfim. One-time interim heavyweight title contender Curtis […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-27T20:00:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-27T21:51:32.972186+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/27/freedom-and-desire-pochettino-instills-new-belief-in-manchester-united-attack",
+      "title": "Freedom and desire: Pochettino instils new belief in Manchester United attack | Will Unwin",
+      "summary": "Fernandes and Rashford among those to show they are up for relegation battle in win against Nottingham Forest When the pitchside announcer declares Old Trafford as “the Theatre of Dreams” there are many raised eyebrows considering the football Manchester United supporters have been subjected to in recent times. Amid a background of protest against the club’s owners, it is often difficult to see where joy can come from for fans of the team that started the day bottom of the Premier League. Before the visit of Nottingham Forest they had enjoyed two domestic wins here, one each for Michael Carrick and Mauricio Pochettino against the promoted sides Ipswich and Coventry . Carrick’s conservatism has departed, with his Argentinian successor realising that more attacking football is required for a variety of reasons. One factor is that the defence has been so poor it cannot be relied upon to keep clean sheets, Sunday being their first such instance this season. The head coach also wants to build a relationship with the fans, and there is no better way than doing it with a progressive style. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-27T19:37:18+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T21:51:32.972186+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13627931/marcus-rashford-transfer-news-mauricio-pochettino-says-man-utd-exit-not-on-the-table-amid-bayern-munich-interest",
+      "title": "Pochettino says Rashford Man Utd exit 'not on the table'",
+      "summary": "Manchester United boss Mauricio Pochettino has insisted Marcus Rashford's departure is \"not on the table\" amid reports linking the forward with a January move to Bayern Munich.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-27T19:36:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-27T21:51:32.972186+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo",
+      "title": "Pochettino 'so happy' with win over Forest",
+      "summary": "Manchester United head coach Mauricio Pochettino says he is \"so happy\" after his side take \"one step forward\" following a 2-0 win over Nottingham Forest at Old Trafford.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-27T19:14:52+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T21:51:32.972186+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqg778zl7rg4o",
+      "title": "Set up 'not good enough' - Glasner takes blame for Man Utd defeat",
+      "summary": "Nottingham Forest head coach Oliver Glasner admits his side's set was \"not good enough\" during their 2-0 defeat against Manchester United at Old Trafford.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-27T19:13:56+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T21:51:32.972186+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/27/manchester-united-nottingham-forest-premier-league-match-report",
+      "title": "Manchester United off bottom after Tielemans and Rashford floor Nottingham Forest",
+      "summary": "Marcus Rashford’s first goal for Manchester United in more than two years arrived on 51 minutes, sealed a third league victory of the season, and lifted Mauricio Pochettino’s team off the bottom of the Premier League. The last time the forward from Wythenshawe scored was in a 4-0 win against Everton at Old Trafford when Ruben Amorim was in charge, on 1 December 2024. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-27T18:40:31+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T21:51:32.972186+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13627915/manchester-united-2-0-nottingham-forest-premier-league-highlights",
+      "title": "Rashford scores as Man Utd beat Forest to rise out of relegation zone",
+      "summary": "Highlights from the Premier League match between Manchester United and Nottingham Forest.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-27T18:31:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T21:51:32.972186+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/report/559611",
+      "title": "Rashford to the rescue as Man Utd win to move out of drop zone",
+      "summary": "Marcus Rashford came to his boyhood club's aid to score in a precious 2-0 win over Nottingham Forest as Manchester United rose from the foot of the table to escape the clutches of the relegation zone.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-27T18:30:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T21:51:32.972186+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/bkfc/526002/bkfc-president-david-feldman-reveals-floyd-mayweather-said-hed-love-to-fight-conor-mcgregor-in-bare-knuckle",
+      "title": "BKFC president David Feldman reveals Floyd Mayweather said he’d ‘love to fight’ Conor McGregor in bare-knuckle",
+      "summary": "Conor McGregor has been gunning for a rematch against Floyd Mayweather for nearly a decade and he might get his chance without the gloves on this time. On Friday, Mayweather attended the BKFC event in Florida where he had the chance to meet BKFC president David Feldman, who revealed that he spoke to the boxing […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-27T18:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T21:51:32.972186+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13627898/xabi-alonso-special-joao-pedro-among-worlds-best-strikers-but-felt-knock-on-knee-before-substitution",
+      "title": "Joao Pedro among world's best, says Alonso... but is striker injured again?",
+      "summary": "Chelsea manager Xabi Alonso labelled Joao Pedro one of the world's best strikers as he marked his first start after two months out with a hat-trick in their 3-1 win at Coventry - but issued a word of caution over a potential knock.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-27T17:13:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T21:51:32.972186+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/zuffa-boxing-best-knockouts-2026",
+      "title": "Zuffa Boxing | Best Knockouts Of 2026",
+      "summary": "The Zuffa Boxing Ring Has Been The Stage For A Host Of Memorable Knockouts In 2026. Here’s A Selection Of The Best Finishes Of The Year. Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-27T17:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T21:51:32.972186+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo",
+      "title": "Hearts find a way amid derby bedlam as Hibs' troubles laid bare",
+      "summary": "An X-factor moment from Jordi Altena highlights the gulf between Hearts and Hibernian in the Edinburgh derby, writes Tom English.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-27T16:20:12+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T21:51:32.972186+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13627883/coventry-1-3-chelsea-premier-league-highlights",
+      "title": "Joao Pedro scores hat-trick as Chelsea see off Coventry",
+      "summary": "Highlights from the Premier League match between Coventry and Chelsea.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-27T16:11:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T21:51:32.972186+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report",
+      "title": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
+      "summary": "For João Pedro, a hat-trick on his return to the Chelsea starting lineup was somewhat bittersweet. A couple of minutes after scoring his third of the game, the No 9 was grounded by a knee injury and required medical treatment before heading down the tunnel after a brief word with his manager, Xabi Alonso. The Brazilian had put on a clinic in finishing, scoring with all three of his shots on target – but given how sorely he was missed during two months on the sidelines, concerns accompanied a comfortable victory at Frank Lampard’s Coventry. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-27T16:07:39+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-27T21:51:32.972186+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/527672/jason-jackson-reacts-to-ian-machado-garrys-public-shoutout-hopes-ufc-comes-calling-im-ready-right-now",
+      "title": "Jason Jackson reacts to Ian Machado Garry’s public shoutout, hopes UFC comes calling: ‘I’m ready right now’",
+      "summary": "Jason Jackson has been one of the top welterweights in MMA for numerous years but despite his best efforts, he’s never gotten the call to join the UFC roster. Now the former Bellator MMA champion is hoping that changes after his ex-training partner Ian Machado Garry shouted him out following a win over Yaroslav Amosov […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-27T16:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-27T21:51:32.972186+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/coventry-city-vs-chelsea/report/559605",
+      "title": "Joao Pedro hat-trick guides Chelsea to win at Coventry",
+      "summary": "Joao Pedro scored a hat-trick to guide Chelsea to a 3-1 win over Coventry City at the CBS Arena.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-27T16:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T21:51:32.972186+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sounds/play/p0pwb7xc",
+      "title": "Reaction as Hearts edge by Hibs in Edinburgh derby",
+      "summary": "Richard Gordon and the team review Hearts 1-0 Hibs in the Scottish Premiership",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-27T15:31:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-27T21:51:32.972186+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/527942/mma-fightings-2026-breakthrough-of-the-year-josh-hokit",
+      "title": "MMA Fighting’s 2026 Breakthrough of the Year: Josh Hokit",
+      "summary": "Never has there been more opportunity to make a name for yourself in MMA; at the same time, never has there been more competition. It’s not enough just to win, though that remains the most important thing once pen has been put to paper. You’ve got to capture the imagination, win over the crowd, and […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-27T14:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T21:51:32.972186+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/hearts-vs-hibernian/report/558450",
+      "title": "Altena free-kick earns Hearts derby win over Hibs",
+      "summary": "Jordi Altena's delightful second-half free-kick was enough to see Hearts edge Hibs 1-0 in a tightly contested Edinburgh derby at Tynecastle.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-27T13:50:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T21:51:32.972186+00:00"
+    },
     {
       "url": "https://www.formula1.com/en/latest/article/the-f1-drivers-who-outperformed-their-betting-market-odds-in-2026.36m4zH4TfHTTopfTsaIiPI",
       "title": "The F1 drivers who outperformed their odds in 2026",
