@@ -1,23 +1,343 @@
 {
-  "generated_at": "2026-12-26T21:20:52.330558+00:00",
+  "generated_at": "2026-12-27T12:36:41.515353+00:00",
   "stats": {
-    "total": 4564,
+    "total": 4597,
     "categories": {
-      "football": 3043,
-      "formula1": 797,
-      "ufc": 724
+      "football": 3069,
+      "formula1": 803,
+      "ufc": 725
     },
     "priorities": {
-      "HIGH": 1488,
-      "LOW": 2578,
-      "MEDIUM": 498
+      "HIGH": 1494,
+      "LOW": 2602,
+      "MEDIUM": 501
     },
     "sources": 8,
-    "last_scan": "2026-12-26T21:20:51.418987+00:00",
-    "last_scan_new": 51,
+    "last_scan": "2026-12-27T12:36:39.691982+00:00",
+    "last_scan_new": 33,
     "last_scan_errors": 0
   },
   "articles": [
+    {
+      "url": "https://www.formula1.com/en/latest/article/the-f1-drivers-who-outperformed-their-betting-market-odds-in-2026.36m4zH4TfHTTopfTsaIiPI",
+      "title": "The F1 drivers who outperformed their odds in 2026",
+      "summary": "We look at the drivers who defied their odds and delivered for F1 betting fans.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-12-27T12:36:39.691982+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/funniest-moment-biggest-joker-and-more-f1s-2026-alternative-awards.lxxt55jKFjag6NM87oZPM",
+      "title": "Funniest moment and more – F1’s 2026 alternative awards",
+      "summary": "F1.com reflects on some of the lighter moments in the 2026 season with the latest edition of the alternative awards.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-12-27T12:36:39.691982+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/end-of-year-report-racing-bulls-best-and-worst-moments-from-2026-and-driver-head-to-heads.1aMBjfPsPd98MpvWboE6xM",
+      "title": "Racing Bulls’ best and worst moments from 2026",
+      "summary": "Racing Bulls achieved their highest-ever result in the Teams’ Championship, taking the ‘best of the rest’ crown in P5.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-27T12:36:39.691982+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/from-verstappen-to-norris-the-f1-drivers-best-side-quests-of-2026.2MV5RBne0BcFZbGbAeNRZR",
+      "title": "The F1 drivers' best side quests of 2026",
+      "summary": "From launching businesses and helping the next generation to competing in other racing championships, F1 drivers have been keeping busy away from the grid in 2026, from Max Verstappen, George Russell and Lando Norris.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2026-12-27T12:36:39.691982+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live",
+      "title": "Coventry City v Chelsea: Premier League – live",
+      "summary": "⚽️ Premier League updates from 2pm GMT kick-off ⚽️ Premier League table | Top scorers | Email Michael The Frank Lampard Derby. The Coventry manager didn’t quite have the longevity of Ron Harris and probably didn’t hit the highs of Prime Eden Hazard in terms of individual brilliance but he is still (probably) Chelsea’s greatest ever player and remains an icon of the London club and the away fans that make the trip to the CBS Arena today. Lampard also managed Chelsea to some success but has really blossomed as a manager at Coventry. The Sky Blues, tipped pre-season as relegation fodder, are three points clear of the drop zone and have given themselves a real chance of survival as we near the half-way stage of the season. Lampard has built a resilience here: when when Cov lost 5-0 at home to Brighton in September, they responded by winning their next two league games. Cov lost 6-0 at home to Villa earlier this month but then responded by battling to a 1-1 draw at Bournemouth . A win over Chelsea today is certainly not off the cards. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-27T12:00:52+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-27T12:36:39.691982+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/coventry-city-vs-chelsea/live/559605",
+      "title": "Coventry vs Chelsea LIVE!",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-27T12:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T12:36:39.691982+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/verstappen-considered-f1-retirement-in-2026/10885133",
+      "title": "Verstappen seriously considered F1 retirement in 2026",
+      "summary": "When Max Verstappen announced his contract extension at Zandvoort, he immediately revealed that he had been closer to walking away from Formula 1 than to switching teams. The Dutchman had been linked with McLaren – something that was blown rather out of proportion in some quarters – but particularly during the opening months of 2026, he questioned whether his future should lie in the ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-27T11:34:37+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-27T12:36:39.691982+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/hearts-vs-hibernian/live/558450",
+      "title": "Hearts miss sitter in spicy derby vs Hibs LIVE on Sky!",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-27T11:20:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T12:36:39.691982+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/fia-pleased-with-one-aspect-of-f1-2026-regulations/10885112",
+      "title": "FIA pleased with one aspect of F1's 2026 regulations: \"We do get things right at times\"",
+      "summary": "In the build-up to the sweeping changes to the technical regulations, both on the chassis and power unit sides, there were two major concerns in the Formula 1 paddock. Firstly, there were fears that racing would become more artificial due to the increased focus on electrical power and the fact that the 2026 cars are fundamentally ‘energy starved’. Secondly, there were concerns about one ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-27T09:54:44+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T12:36:39.691982+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c64gg37v8nv2o",
+      "title": "Chiakha ready for move amid links to Celtic - gossip",
+      "summary": "Injury issues for Celtic as linked striker says he is ready to move away from Norway...",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-27T08:40:07+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-27T12:36:39.691982+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o",
+      "title": "Five WSL players we should all know about for 2027",
+      "summary": "BBC Sport takes a look at five under-the-radar players in the Women's Super League.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-27T08:35:14+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T12:36:39.691982+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13627141/frank-lampard-lends-support-to-xabi-alonso-and-says-chelsea-will-return-to-top-in-future",
+      "title": "Lampard offers Alonso backing ahead of Chelsea reunion",
+      "summary": "Frank Lampard has given his backing to Chelsea manager Xabi Alonso as the Coventry boss prepares to face his former club.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-27T07:06:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T12:36:39.691982+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13627751/gianluigi-donnarumma-man-city-goalkeeper-could-be-taken-out-of-team-for-a-break-after-newcastle-error-says-enzo-maresca",
+      "title": "Donnarumma might 'need a rest' after latest error, admits Maresca",
+      "summary": "Manchester City boss Enzo Maresca has said he will consider taking goalkeeper Gianluigi Donnarumma out of the team to \"give him some rest\".",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-27T07:05:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T12:36:39.691982+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13627465/johan-manzambi-becoming-the-assist-king-liverpool-finishing-costly-and-fulham-self-destructing-premier-league-hits-and-misses",
+      "title": "Magical Manzambi produces again as Fulham push self-destruct button",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-27T07:03:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T12:36:39.691982+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6kggnredy42o",
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-27T06:21:42+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T12:36:39.691982+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo",
+      "title": "Is the injury time out law flawed?",
+      "summary": "Match of the Day pundits Glenn Murray and Wayne Rooney feel Joe Gomez wasn't down on the ground long enough after being fouled to have been considered as requiring to be taken off the field to receive treatment, after Liverpool conceded an equaliser against Hull City while being forced to defend with ten men.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-27T00:10:58+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-27T12:36:39.691982+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o",
+      "title": "Donnarumma needs to be taken out of Man City team - Rooney",
+      "summary": "Match of the Day pundits Wayne Rooney and Glenn Murray believe Gianluigi Donnarumma should be dropped after another \"terrible\" mistake cost Manchester City a goal in their 2-1 win over Newcastle United in the Premier League.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-27T00:10:52+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T12:36:39.691982+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o",
+      "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+      "summary": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-26T23:41:23+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T12:36:39.691982+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmn55rd2pvp2o",
+      "title": "'You have to think to change something' - Maresca on Donnarumma error",
+      "summary": "Enzo Maresca admits he is considering Gianluigi Donnarumma's future as Manchester City's starting goalkeeper, after the Italian made another mistake which led to a goal during his side's 2-1 win over Newcastle United in the Premier League.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-26T23:02:03+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T12:36:39.691982+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo",
+      "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
+      "summary": "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-26T22:37:47+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T12:36:39.691982+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo",
+      "title": "Contentious Hull equaliser earns draw with Liverpool",
+      "summary": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-26T22:37:30+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-27T12:36:39.691982+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o",
+      "title": "Early Maddison strike gives Spurs narrow win over Bournemouth",
+      "summary": "James Maddison scores in back-to-back games as Tottenham leapfrog Bournemouth into 11th in the Premier League, as Marco Rose's side extend their winless run to seven games across all competitions.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-26T22:37:25+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T12:36:39.691982+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/c68x077789pro",
+      "title": "Ipswich end four-match losing streak with goalless draw against Brentford",
+      "summary": "Ipswich Town begin life after Gary O'Neil by ending a run of four straight defeats in the Premier League, with a 0-0 draw against Brentford at home in caretaker head coach Sone Aluko's first game at the helm.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-26T22:37:20+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-27T12:36:39.691982+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo",
+      "title": "Hinshelwood stars as Brighton dominate struggling Fulham",
+      "summary": "Jack Hinshelwood scores twice as Brighton dispatch Fulham 4-0 at Craven Cottage to move up to second in the Premier League.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-26T22:37:14+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T12:36:39.691982+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo",
+      "title": "Sunderland win at Everton as pressure mounts on Moyes",
+      "summary": "Sunderland earn a 2-0 away win over Everton to move four points clear of the relegation zone, as David Moyes' side suffer a third successive defeat in the Premier League.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-26T22:37:09+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T12:36:39.691982+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno",
+      "title": "Gruev howler condemns Leeds to defeat at Villa",
+      "summary": "Ilia Gruev's calamitous own goal helps Aston Villa to a 2-0 win over Leeds United at Villa Park, as Unai Emery's side leapfrog their opponents into fifth place in the Premier League table.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-26T22:37:06+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T12:36:39.691982+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/26/mikel-arteta-crystal-palace-arsenal-premier-league",
+      "title": "Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence",
+      "summary": "Arsenal not kept clean sheet since November League leaders visit Crystal Palace on Sunday Mikel Arteta has insisted he would prefer to win every match 3-2 rather than 1-0, but acknowledged that Arsenal must improve on their recent defensive performances . Arsenal have not kept a clean sheet since the start of November against Hull – a run of eight matches in all competitions. A watertight defence that conceded 27 league goals last season was the foundation of them being crowned champions for the first time in 22 years. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-26T22:30:33+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-27T12:36:39.691982+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13627748/newcastle-1-2-manchester-city-premier-league-highlights",
+      "title": "Doku brilliance helps Man City overcome Donnarumma error to beat Newcastle",
+      "summary": "Highlights from the Premier League match between Newcastle and Manchester City.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-26T22:15:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T12:36:39.691982+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
+      "title": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
+      "summary": "For Gianluigi Donnarumma the consolation was that Manchester City won and his latest error was not a gamechanger after all. As his club await the verdict of their appeal against those multiple breaches of the Premier League’s financial rules, the Italy goalkeeper’s extraordinary loss of form and confidence has become a diverting subplot. Not that it can be much fun for poor Donnarumma, whose inexplicable first-half decision to throw the ball straight to Jacob Murphy – and then watch in horror as the Newcastle winger chipped him to equalise – ensured his name would dominate post-match conversation. Afterwards, Enzo Maresca said his team needed to stop conceding “silly” goals and suggested maybe the moment had arrived to rest Donnarumma. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-26T22:11:36+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T12:36:39.691982+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo",
+      "title": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
+      "summary": "How Newcastle and Man City players rated following their Premier League match.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-26T22:00:02+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T12:36:39.691982+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/528367/michael-morales-admits-he-doesnt-have-long-left-at-170-pounds-i-dont-know-how-i-make-welterweight",
+      "title": "Michael Morales admits he doesn’t have long left at 170 pounds: ‘I don’t know how I make welterweight’",
+      "summary": "Michael Morales doesn’t have long left at 170 pounds. Next month, Morales takes on Carlos Prates for an interim welterweight title in the co-main event of UFC 336 in Toronto. It’s a huge opportunity, not only because the winner will go on to challenge for the undisputed title, but because he will get the chance […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-26T22:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T12:36:39.691982+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6700elxl58wo",
+      "title": "Will Rangers motor on after contrasting Boxing Day in title race?",
+      "summary": "Rangers open up a four-point lead at the top of the Scottish Premiership with a 10th successive victory as Celtic slip up.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-26T21:33:58+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T12:36:39.691982+00:00"
+    },
     {
       "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo",
       "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
@@ -45407,6 +45727,16 @@
       "published": "2026-08-01T07:00:00+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-18T21:33:08.737259+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/report/559612",
+      "title": "Donnarumma's blushes spared once again as Man City beat Newcastle",
+      "summary": "Manchester City beat Newcastle 2-1 to close the gap on leaders Arsenal - despite another high-profile error from goalkeeper Gianluigi Donnarumma that led to a goal.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-07-26T21:47:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-27T12:36:39.691982+00:00"
     },
     {
       "url": "https://www.skysports.com/football/hull-city-vs-liverpool/report/559609",
