@@ -1,23 +1,413 @@
 {
-  "generated_at": "2026-12-29T14:29:35.556735+00:00",
+  "generated_at": "2026-12-29T23:01:47.984147+00:00",
   "stats": {
-    "total": 4728,
+    "total": 4768,
     "categories": {
-      "football": 3172,
-      "formula1": 813,
-      "ufc": 743
+      "football": 3204,
+      "formula1": 815,
+      "ufc": 749
     },
     "priorities": {
-      "HIGH": 1521,
-      "LOW": 2684,
-      "MEDIUM": 523
+      "HIGH": 1532,
+      "LOW": 2707,
+      "MEDIUM": 529
     },
     "sources": 8,
-    "last_scan": "2026-12-29T14:29:33.747305+00:00",
-    "last_scan_new": 27,
+    "last_scan": "2026-12-29T23:01:46.091670+00:00",
+    "last_scan_new": 40,
     "last_scan_errors": 0
   },
   "articles": [
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo",
+      "title": "Everton left to rue missed chances in goalless draw against Man City",
+      "summary": "Geronimo Rulli enjoys a clean sheet on his Premier League debut, as the Manchester City goalkeeper frustrates Everton at the Hill Dickenson Stadium, as the Premier League match between the two sides finishes goalless.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-29T22:58:30+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-29T23:01:46.091670+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo",
+      "title": "Chelsea open to selling Fofana - Wednesday's gossip",
+      "summary": "Chelsea are open to selling Wesley Fofana, Manchester United's Amad Diallo is in demand, and Everton lead the race to sign Espanyol striker Roberto Fernandez.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-29T22:32:54+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-29T23:01:46.091670+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvwn7z75wo",
+      "title": "Arsenal must use 'special talent' Dowman - Arteta",
+      "summary": "Arsenal manager Mikel Arteta says teenager Max Dowman is a \"special talent\" which the Gunners \"need to use\" in their bid to retain the Premier League.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-29T22:31:51+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-29T23:01:46.091670+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo",
+      "title": "Five star Leeds thrash Hull to move into top four",
+      "summary": "Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-29T22:29:08+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-29T23:01:46.091670+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cr0jx666v1yjo",
+      "title": "Marmoush scores but Tottenham held at home by Brighton",
+      "summary": "Omar Marmoush responds to recent criticism from his manager Roberto De Zerbi by scoring for Tottenham, but it's not enough for victory, as the home side are held to a 1-1 draw with Brighton in the Premier League.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-29T22:29:05+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-29T23:01:46.091670+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13628520/everton-0-0-man-city-premier-league-highlights",
+      "title": "Everton earn deserved point as Rulli saves Man City",
+      "summary": "FREE TO WATCH: Highlights from Everton’s match against Manchester City in the Premier League.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-29T22:23:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-29T23:01:46.091670+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
+      "title": "Manchester City drop Donnarumma then two points at improved Everton",
+      "summary": "A stalemate suited neither Manchester City’s nor Everton’s immediate aims at opposite ends of the Premier League but, amid the most testing time of his second spell in charge, there was some respite for David Moyes. An overdue show of fight, resilience and creativity against Enzo Maresca’s team eased some of the mounting pressure on the Everton manager. Everton’s winless run extends to eight matches but there was encouragement in their performance against their Carabao Cup semi-final opponents. They may have added a new striker by the time the teams meet again, with Espanyol’s Roberto Fernández the subject of a £29m bid from the Merseyside club. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-29T22:22:14+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-29T23:01:46.091670+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/everton-vs-manchester-city/report/559617",
+      "title": "Rulli earns Man City draw with Everton after replacing Donnarumma",
+      "summary": "Everton were the better team as they drew 0-0 with a lacklustre Manchester City side who had Geronimo Rulli to thank for the point having replaced Gianluigi Donnarumma.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-29T22:15:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-29T23:01:46.091670+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/crq55zy47x8do",
+      "title": "'Class act' Garner, Cherki struggles - player ratings for Everton v Man City",
+      "summary": "How Everton and Man City players rated following their Premier League match.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-29T22:12:39+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-29T23:01:46.091670+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq200gxy4r3jo",
+      "title": "Key questions for Wednesday's Scottish Premiership",
+      "summary": "What should we look out for in Wednesday's six Scottish Premiership fixtures?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-29T22:01:57+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-29T23:01:46.091670+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/528636/dana-white-reveals-ufc-will-start-airing-on-tnt-and-tbs-in-2027-promises-2027-will-be-way-better-than-this-year-was",
+      "title": "Dana White reveals UFC will start airing on TNT and TBS in 2027, promises 2027 will be ‘way better than this year was’",
+      "summary": "The UFC might be expanding your television viewing options next year. Earlier this year, Paramount-Skydance closed a massive $111 billion acquisition of Warner Bros. Discovery and all of its assets, including networks like HBO, TBS, and TNT. After the acquisition, TKO Group Holdings president and COO Mark Shapiro suggested that the UFC could expand to […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-29T22:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-29T23:01:46.091670+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/southampton-vs-west-ham-united/report/560781",
+      "title": "Soucek fires West Ham to win at Southampton",
+      "summary": "Tomas Soucek marked his 300th West Ham appearance in style by scoring twice in a 3-0 victory over fellow promotion hopefuls Southampton.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-29T22:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-29T23:01:46.091670+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13628451/hull-city-0-5-leeds-united-premier-league-highlights",
+      "title": "Leeds put FIVE past Hull as Stach scores twice in rout",
+      "summary": "FREE TO WATCH: Highlights from the Premier League match between Hull City and Leeds United.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-29T21:46:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-29T23:01:46.091670+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/burnley-vs-lincoln-city/report/560776",
+      "title": "Burnley finally win their first home game of 2026 at the last time of asking",
+      "summary": "Max Alleyne ended Burnley's 437-day wait for a home league victory as they overcame the sending off of captain Josh Cullen to beat Lincoln 1-0.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-29T21:45:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-29T23:01:46.091670+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/bristol-city-vs-stoke-city/report/560775",
+      "title": "Stoke rise to second after win at Bristol City",
+      "summary": "Stoke strengthened their bid for automatic promotion from the Sky Bet Championship as second-half goals from Bae Jun-ho, Bosun Lawal and Justin Devenny earned a 3-0 victory over relegation candidates Bristol City at Ashton Gate.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-29T21:45:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-29T23:01:46.091670+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/millwall-vs-portsmouth/report/560779",
+      "title": "Millwall hit back to beat Portsmouth in thriller",
+      "summary": "Two late goals from Tairyk Arconte completed a dramatic comeback as Millwall stunned Portsmouth 4-2 in a thrilling Championship clash at The Den.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-29T21:45:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-29T23:01:46.091670+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/middlesbrough-vs-bolton-wanderers/report/560778",
+      "title": "Boro see off Bolton to end year top",
+      "summary": "Middlesbrough will end the year sitting pretty at the top of the Sky Bet Championship after narrowly beating in-form Bolton 3-2 at the Riverside Stadium.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-29T21:45:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-29T23:01:46.091670+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/swansea-city-vs-queens-park-rangers/report/560782",
+      "title": "QPR strike in stoppage time to deny Swansea",
+      "summary": "Harvey Vale's stoppage-time equaliser gave QPR a dramatic 2-2 Sky Bet Championship draw at Swansea.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-29T21:45:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-29T23:01:46.091670+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/watford-vs-wolverhampton-wanderers/report/560783",
+      "title": "Wolves drop out of top two after draw at Watford",
+      "summary": "Wolves were booed off by their travelling fans after a gritty 0-0 draw at Watford, their fourth game without a win.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-29T21:45:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-29T23:01:46.091670+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/29/tottenham-brighton-premier-league-match-report",
+      "title": "Kostoulas earns point for Brighton at Tottenham after Marmoush’s fast start",
+      "summary": "For all their progress under Roberto De Zerbi, Tottenham are still missing something. It’s now seven matches unbeaten at a stadium where they seemed cursed until his arrival at the end of last season and Spurs still find themselves within striking distance of the top six. Yet after taking an early lead against his old employers thanks to Omar Marmoush’s redemptive strike, they were pegged back by a 10th goal of the season in all competitions from Brighton’s exciting teenager Charalampos Kostoulas and then failed to take a number of chances to seal victory in the second half. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-29T21:42:01+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-29T23:01:46.091670+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/29/hull-leeds-premier-league-match-report",
+      "title": "Leeds march up to fourth with crushing win to end Hull’s unbeaten home run",
+      "summary": "Dominic Calvert-Lewin sprinted over to the away fans with the ball under his shirt and thumb in mouth to celebrate instigating Leeds’ march to fourth in what could turn out to be a memorable few months for the striker on and off the pitch. It was all too easy against a Hull team unable to compete on any level as their unbeaten home record was ended in style. Leeds are sitting in the Champions League places and are coping with that pressure. James Justin and Nico Elvedi added goals before the break, before Anton Stach’s double took the tally to five, on a night Leeds did not need to break into a sweat against a Hull side missing key players from back to front. Daniel Farke’s team are well-drilled and seized the opportunity to secure three points in the first Premier League meeting between the two clubs. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-29T21:37:02+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-29T23:01:46.091670+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/tottenham-hotspur-vs-brighton-and-hove-albion/report/559623",
+      "title": "Marmoush scores but wasteful Spurs draw with Brighton",
+      "summary": "Omar Marmoush scored on his return to the Spurs side but then missed a sitter in an entertaining 1-1 draw with high-flying Brighton in north London, which also saw Pedro Porro strike a post when clean through on goal in the final minutes.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-29T21:30:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-29T23:01:46.091670+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/hull-city-vs-leeds-united/report/559619",
+      "title": "Leeds score five at Hull in derby demolition to go fourth",
+      "summary": "Leeds United ended Hull City's unbeaten Premier League home record by thrashing their rivals 5-0 in the Yorkshire derby to move up to fourth in the table.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-29T21:30:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-29T23:01:46.091670+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/west-bromwich-albion-vs-preston-north-end/report/560784",
+      "title": "Bottom side Preston stun West Brom with six-goal thrashing",
+      "summary": "Preston turned the form book on its head to thrash West Brom 6-0 in the Sky Bet Championship at The Hawthorns.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-29T21:30:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-29T23:01:46.091670+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13628436/spurs-1-1-brighton-premier-league-highlights",
+      "title": "Brighton claim point at Spurs as Marmoush scores then misses sitter",
+      "summary": "FREE TO WATCH: Highlights from Tottenham’s match against Brighton in the Premier League.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-29T21:27:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-29T23:01:46.091670+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo",
+      "title": "Man City's Donnarumma dropped for Everton game",
+      "summary": "Manchester City goalkeeper Gianluigi Donnarumma is dropped for Tuesday's Premier League match at Everton following a string of mistakes.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-29T20:00:14+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-29T23:01:46.091670+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/527936/joe-rogan-calls-francis-ngannous-ufc-departure-the-biggest-bummer",
+      "title": "Joe Rogan calls Francis Ngannou’s UFC departure ‘the biggest bummer’",
+      "summary": "Joe Rogan will always wonder what could have been if Francis Ngannou stayed with the UFC. Ngannou made a dramatic departure from the promotion in 2023 following prolonged negotiations that involved Ngannou campaigning for UFC athletes to have more power at the bargaining table as well as health insurance, and the fighter also wanting to […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-29T20:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-29T23:01:46.091670+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/wrexham-vs-blackburn-rovers/report/560785",
+      "title": "Gudjohnsen fires Blackburn past Wrexham",
+      "summary": "Andri Gudjohnsen put Wrexham to the sword once again as Blackburn ended a five-match winless run with a 1-0 Sky Bet Championship victory that halted the Red Dragons' play-off charge.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-29T19:45:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-29T23:01:46.091670+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/crq55z04pjqyo",
+      "title": "Oxford to appoint Appleton as interim head coach",
+      "summary": "Oxford United will appoint former boss Michael Appleton as their interim head coach, BBC Radio Oxford report.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-29T19:18:47+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-29T23:01:46.091670+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/528576/merab-dvalishvili-slams-shara-bullet-for-attacking-giga-chikadze-at-hype-press-conference",
+      "title": "Merab Dvalishvili slams Shara Bullet for attacking Giga Chikadze at Hype press conference",
+      "summary": "Merab Dvalishvili is standing by his his fellow Georgian fighter Giga Chikadze following a press conference brawl with Shara Bullet. Ahead of an upcoming Hype Fighting Championship event, Bullet (a.k.a. Shara Magomedov) instigated an onstage physical confrontation with Chikadze that resulted in Magomedov rocking Chikadze with a punch. It was an ugly incident, one that […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-29T18:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-29T23:01:46.091670+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/brady-hiestand-out-old-new",
+      "title": "Brady Hiestand | Out With The Old, In With The New",
+      "summary": "Brady Hiestand Reflects On Successful Return To Action, Discusses Goals For 2027 Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-29T17:52:37+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-29T23:01:46.091670+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/f1/news/12433/13628391/christian-horner-ferrari-hold-exploratory-talks-with-former-red-bull-team-boss-amid-assessment-of-internal-external-candidates",
+      "title": "Ferrari hold talks with Horner and other candidates",
+      "summary": "Ferrari have held talks with Christian Horner as they evaluate who will replace Fred Vasseur as team principal, Sky Sports News understands.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-12-29T17:42:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-29T23:01:46.091670+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cq700ejlgdl8o",
+      "title": "Why did clubs fail to vote through youth football changes in 2026?",
+      "summary": "Plans were put forward aimed at developing home-grown talent, so what were the stumbling blocks?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-29T17:30:56+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-29T23:01:46.091670+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8lyyzkwv29do",
+      "title": "Aluko likely to lead Ipswich in next two games",
+      "summary": "Sone Aluko is likely to stay in charge of Ipswich Town for their next two Premier League games as they search for a replacement for Gary O'Neil.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-29T17:20:53+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-29T23:01:46.091670+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxj00q7r03rlo",
+      "title": "Celtic not in 'bad shape' for title run-in - Forrest",
+      "summary": "Celtic are not in the \"bad shape\" they were at this time last season before going on to win the Scottish title, winger James Forrest has insisted despite falling further behind Rangers.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-29T16:47:20+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-29T23:01:46.091670+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/live-blog/11095/13626530/wrexham-vs-blackburn-live-championship-match-updates-score-stream-and-free-highlights",
+      "title": "Boro win; West Ham beat Saints & Stoke up to second - EFL highlights",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-29T16:30:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-29T23:01:46.091670+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/528375/mma-fightings-2026-fighter-of-the-year-justin-gaethje",
+      "title": "MMA Fighting’s 2026 Fighter of the Year: Justin Gaethje",
+      "summary": "It was a wild year in MMA in 2026 with numerous champions defending titles, other champions being dethroned with promotions rising and falling and numerous fighters putting on career best performances. But like every year, some athletes rise above the rest with spectacular outings that last forever. The kinds of fights that live on beyond […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-29T16:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-29T23:01:46.091670+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/then-im-like-the-pogacar-of-f1-max-verstappen-jokes-about-yo-yo-racing-in-2026/10885470",
+      "title": "\"Then I'm like the Pogacar of F1\" – Verstappen jokes about yo-yo racing in 2026",
+      "summary": "Although Max Verstappen is certainly no fan of the current Formula 1 regulations, the Dutchman demonstrated in both Las Vegas and Abu Dhabi that he has mastered the energy management game. Pierre Gasly described the night race on the Strip as a Tour de France stage, with the Grand Prix producing an all-time record of 352 overtakes. The combination of the slipstream and overtake mode proved ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-29T15:34:20+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-29T23:01:46.091670+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/528489/jon-jones-still-contemplates-possible-ufc-return-after-recognizing-heavyweight-is-wide-open-with-ciryl-gane-as-champion",
+      "title": "Jon Jones still contemplates possible UFC return after recognizing heavyweight is ‘wide open’ with Ciryl Gane as champion",
+      "summary": "Jon Jones is probably done fighting, but he still contemplates a return to the UFC, especially when he looks at the lay of the land at heavyweight. Widely considered the greatest of all-time, Jones walked away from the sport after surrendering his heavyweight title following lopsided wins over Ciryl Gane and Stipe Miocic. But that […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-29T15:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-29T23:01:46.091670+00:00"
+    },
     {
       "url": "https://www.formula1.com/en/latest/article/exclusive-the-f1-team-bosses-choose-their-top-10-drivers-of-2026.1qfFMIiQemefd1G7bFCR1h",
       "title": "The F1 team bosses choose their top 10 drivers of 2026",
@@ -4397,6 +4787,16 @@
       "published": "2026-12-22T05:00:56+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-24T13:10:44.083179+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/iplayer/episode/m000qf0f/the-godfather",
+      "title": "Star-studded, iconic, Oscar-winning mafia epic",
+      "summary": "Directed by Francis Ford Coppola and starring Al Pacino, Marlon Brando and Diane Keaton",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-22T00:50:20+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-29T23:01:46.091670+00:00"
     },
     {
       "url": "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o",
