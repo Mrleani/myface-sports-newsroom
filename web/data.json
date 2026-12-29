@@ -1,23 +1,273 @@
 {
-  "generated_at": "2026-12-29T01:27:12.575723+00:00",
+  "generated_at": "2026-12-29T14:29:35.556735+00:00",
   "stats": {
-    "total": 4701,
+    "total": 4728,
     "categories": {
-      "football": 3151,
-      "formula1": 809,
-      "ufc": 741
+      "football": 3172,
+      "formula1": 813,
+      "ufc": 743
     },
     "priorities": {
-      "HIGH": 1516,
-      "LOW": 2668,
-      "MEDIUM": 517
+      "HIGH": 1521,
+      "LOW": 2684,
+      "MEDIUM": 523
     },
     "sources": 8,
-    "last_scan": "2026-12-29T01:27:10.482722+00:00",
-    "last_scan_new": 29,
+    "last_scan": "2026-12-29T14:29:33.747305+00:00",
+    "last_scan_new": 27,
     "last_scan_errors": 0
   },
   "articles": [
+    {
+      "url": "https://www.formula1.com/en/latest/article/exclusive-the-f1-team-bosses-choose-their-top-10-drivers-of-2026.1qfFMIiQemefd1G7bFCR1h",
+      "title": "The F1 team bosses choose their top 10 drivers of 2026",
+      "summary": "F1's team bosses have cast their votes to select who they believe is driver of the year.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-12-29T14:29:33.747305+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/end-of-year-report-red-bulls-best-and-worst-moments-from-2026-and-driver-head-to-heads.4IT1IvBsUJykicgna22fsK",
+      "title": "Red Bull’s best and worst moments from 2026",
+      "summary": "Red Bull began 2026 in a less than ideal spot, but ended the season as arguably the form team in F1.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-12-29T14:29:33.747305+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o",
+      "title": "'Mistake to stay quiet' - Fofana apologises to Chelsea fans",
+      "summary": "Chelsea defender Wesley Fofana apologises to fans, saying it was a \"mistake to stay quiet\" following a controversial interview with a YouTuber last month.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-29T14:17:07+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-29T14:29:33.747305+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c68xx4revy8no",
+      "title": "McInnes warns of Dundee threat to Premiership leaders",
+      "summary": "Derek McInnes tells his Rangers players that their 2-2 draw at Dens Park in October means the Scottish Premiership leaders cannot take victory for granted when Dundee visit on Wednesday.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-29T14:03:29+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-29T14:29:33.747305+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+      "title": "Premier League news: Pochettino ‘trying to avoid’ the table, Iraola wants better finishing",
+      "summary": "Manchester United’s manager says there are ‘a lot of things to improve’, and his Liverpool counterpart is planning finishing lessons Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-29T14:00:55+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-29T14:29:33.747305+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3dxx25428v0o",
+      "title": "Balogun World Cup ban row backfired on USA - Pochettino",
+      "summary": "Former USA coach Mauricio Pochettino says the row that led to Folarin Balogun's World Cup ban being overturned had a major impact on his side's elimination from the competition",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-29T14:00:33+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-29T14:29:33.747305+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/528398/matt-brown-argues-sean-strickland-beating-khamzat-chimaev-as-the-biggest-upset-in-2026",
+      "title": "Matt Brown argues Sean Strickland beating Khamzat Chimaev is the year’s biggest upset",
+      "summary": "There were more than a few shocking results during 2026, including Justin Gaethje’s improbable win over Ilia Topuria at the UFC White House card and Sean Sharaf scoring a brutal knockout against highly touted heavyweight prospect Gable Steveson, but what was actually the biggest upset of 2026? Retired UFC welterweight Matt Brown believes that actually […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-29T14:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-29T14:29:33.747305+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/29/wesley-fofana-apologises-to-chelsea-fans-interview",
+      "title": "Wesley Fofana apologises to Chelsea fans after being booed over interview",
+      "summary": "Defender acknowledges his comments were ‘a mistake’ ‘I need to say sorry to the fans, sorry to the club’ Wesley Fofana has apologised to Chelsea’s fans for an interview in which he appeared to joke about missing a penalty against Liverpool and revealed he almost quit football before his agents pointed out how much money was left on his contract. Fofana has been booed by Chelsea supporters since the YouTube interview, given without the club’s permission, was published last month. After Sunday’s game at Coventry, Xabi Alonso urged the defender to “explain himself” and “accept the responsibility of what he has done wrong”. Fofana has followed his manager’s advice before Wednesday’s fixture at Ipswich. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-29T13:30:54+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-29T14:29:33.747305+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13628325/wesley-fofana-chelsea-defender-apologises-to-fans-and-the-club-and-admits-his-message-was-wrong-in-youtube-interview",
+      "title": "'My message was wrong': Fofana apologises to Chelsea fans over interview",
+      "summary": "Wesley Fofana has apologised to Chelsea fans for his controversial interview with a YouTuber.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-29T13:30:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-29T14:29:33.747305+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/527682/morning-report-daniel-cormier-reacts-to-jake-pauls-knockout-loss-to-cedric-doumbe-its-over",
+      "title": "Morning Report | Daniel Cormier reacts to Jake Paul’s knockout loss to Cedric Doumbe: ‘It’s over’",
+      "summary": "The Jake Paul experiment has finally run its course, at least, so says Daniel Cormier. Last week, Paul took on Cédric Doumbé in his first boxing match since his brutal knockout loss to Anthony Joshua last year. But despite being noticeably larger than Doumbé, and Doumbé’s relative lack of boxing experience, the former Glory kickboxing […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-29T13:00:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-29T14:29:33.747305+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/why-williams-50th-celebration-will-be-a-weird-mix-of-pride-and-guilt/10885393",
+      "title": "Why Williams' 50th celebration will be a weird mix of pride and guilt",
+      "summary": "The 2027 season marks the 50th anniversary of one of F1's oldest teams. Williams turns 50 on 8 February, a moment it will mark with a fan event in London dubbed W50 Live. Williams is celebrating its half-century milestone with mixed emotions. The team Sir Frank Williams and Patrick Head built from humble beginnings became one of the most successful outfits in F1. Williams collected nine ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-29T11:55:55+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-29T14:29:33.747305+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o",
+      "title": "Pogba urges legends to stop 'killing' Man Utd in media",
+      "summary": "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-29T11:39:58+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-29T14:29:33.747305+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o",
+      "title": "Konate on Liverpool exit and wanting to become best in the world",
+      "summary": "Ibrahima Konate says his Liverpool departure was \"not what the fans think\" as he aims to become the best centre-back in the world at Real Madrid.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-29T10:11:39+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-29T14:29:33.747305+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/29/chukwu-yohannes-best-young-players-2027-womens-world-cup-football",
+      "title": "Moving the Goalposts | Chukwu to Yohannes: the best young players in line for Women’s World Cup debuts",
+      "summary": "The 2027 hosts, Brazil, have got an 18-year-old sensation called Kaylane while Felicia Schröder stars for Real Madrid and Sweden The World Cup in Brazil next summer promises to showcase some of the best emerging young talent. Here are youngsters who look poised to make their tournament debut. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-29T10:00:46+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-29T14:29:33.747305+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/picture/2026/dec/29/david-squires-on-footballs-memorable-moments-and-notable-people-from-2026",
+      "title": "David Squires on … football’s memorable moments and notable people from 2026",
+      "summary": "Our cartoonist wraps up another year with a unique recap of the game’s key players and big stories Buy a copy of a cartoon in our Print Shop David’s book, Chaos in the Box: buy it now Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-29T10:00:45+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-29T14:29:33.747305+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8r44225gzzro",
+      "title": "'Hibs eye Tottenham centre-back Dorrington' - gossip",
+      "summary": "Hibernian are linked with Alfie Dorrington with the centre-back reportedly poised to leave Tottenham Hotspur, while Besiktas are said to still be interested in Nicolas Raskin while wanting to offload Vaclav Cerny.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-29T09:12:12+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-29T14:29:33.747305+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885384",
+      "title": "Red Bull ties down two more key F1 figures after Verstappen and Mekies",
+      "summary": "Red Bull has prioritised stability in 2026. Max Verstappen announced a contract extension until the end of 2030 ahead of his final home race at Zandvoort, and Laurent Mekies followed suit two months later. Having signed his new deal in October, the team principal is under contract at Red Bull until the end of 2031. Following the conclusion of the 2026 Formula 1 season, Red Bull has announced ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-29T08:56:45+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-29T14:29:33.747305+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo",
+      "title": "The potential striker signings that could save a club's season",
+      "summary": "BBC Sport looks at some of the strikers who could be available this January.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-29T08:21:46+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-29T14:29:33.747305+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/29/gianluigi-donnarumma-mistakes-errors-manchester-city-enzo-maresca",
+      "title": "Donnarumma’s yips leaves reluctant Maresca with no choice but to act | John Brewin",
+      "summary": "Having initially defended his goalkeeper, Manchester City manager cannot allow his error-strewn run to continue Gianluigi Donnarumma’s dose of the goalkeeping yips throws up a series of questions. First, just who is Gerónimo Rulli, the backup Manchester City keeper in line to replace the Italian? Anyone asking may recognise a familiar face, even if they have not caught his appearances in the Carabao Cup this season. He was an unused member of Argentina’s squads, an active chorus-line member, at the 2022 and 2026 World Cups. The proverbial “safe pair of hands” in the view of Lionel Scaloni, who entrusted Rulli with a couple of qualifying appearances in 2025. In his second spell at City, having been on the books in Pep Guardiola’s first season though loaned to Real Sociedad, Rulli has been the toast of the club’s supporters before. The La Plata‑born Rulli was the Villarreal goalkeeper who scored the decisive penalty and saved David De Gea’s spot-kick when Manchester United were beaten in the 2021 Europa League final , which ended with an 11-10 shootout in Gdansk. “I’d lost count,” he said later. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-29T08:00:43+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-29T14:29:33.747305+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sounds/play/p0pwhpmk",
+      "title": "Listen: Why do Celtic's numbers not add up? And what now for Hibs?",
+      "summary": "Scottish Footbal Debrief - Celtic's statistical puzzle and Hibs' struggle for goals.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-29T08:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-29T14:29:33.747305+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o",
+      "title": "The amateur goalkeepers with millions of online fans",
+      "summary": "In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-29T07:32:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-29T14:29:33.747305+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13628095/premier-league-watch-every-game-of-midweek-matchweek-18-festive-fixtures-on-sky-sports-and-stream-with-no-contract-on-now",
+      "title": "How to watch every midweek PL game on Sky Sports this week",
+      "summary": "The festive football continues with a full midweek round of Premier League fixtures on December 29 and 30 – and you can watch every match on Sky Sports.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-29T07:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-29T14:29:33.747305+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o",
+      "title": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
+      "summary": "BBC Sport analyses the circumstances that might dictate Arsenal's transfer business next month and in future windows.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-29T06:53:11+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-29T14:29:33.747305+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw8dd91qg11ro",
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-29T06:35:48+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-29T14:29:33.747305+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck240vvmr5dpo",
+      "title": "The Welshman trying to improve world's second-worst team",
+      "summary": "After working at numerous academies in the UK, 30-year-old Ewan Gunter is trying to develop football on the Caribbean island of Anguilla.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-29T04:45:25+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-29T14:29:33.747305+00:00"
+    },
     {
       "url": "https://www.ufc.com/news/zuffa-boxing-best-rounds-year-2026",
       "title": "Zuffa Boxing | Best Rounds Of The Year 2026",
@@ -127,6 +377,16 @@
       "published": "2026-12-28T20:00:00+00:00",
       "priority": "HIGH",
       "first_seen": "2026-12-29T01:27:10.482722+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckpqqlqw2glgo",
+      "title": "Celtic prioritise winger amid Hassan and Tounekti doubts",
+      "summary": "Celtic are prioritising signing a wide player in the January transfer window after it emerged over the weekend that Haissem Hassan has \"a couple of disciplinary issues that he has to resolve\" while Sebastian Tounekti could be sidelined for the remainder of the season.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-28T19:27:16+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-29T14:29:33.747305+00:00"
     },
     {
       "url": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o",
@@ -10517,6 +10777,16 @@
       "published": "2026-12-14T14:23:50+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-15T00:23:00.776584+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13623781/christmas-and-new-year-football-live-on-sky-sports-premier-league-plus-all-108-efl-matches-from-three-festive-rounds",
+      "title": "Festive football continues - all EFL games live tonight!",
+      "summary": "For the first time, Sky Sports will show all 108 EFL matches from the Sky Bet Championship, League One, and League Two exclusively live across three complete rounds of fixtures, running from Boxing Day to Saturday, January 2 2027.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-14T14:11:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-29T14:29:33.747305+00:00"
     },
     {
       "url": "https://www.mmafighting.com/ufc/526333/ufc-335-report-did-alex-pereira-just-punch-his-ticket-to-another-heavyweight-title-shot",
