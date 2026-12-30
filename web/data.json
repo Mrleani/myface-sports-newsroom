@@ -1,23 +1,313 @@
 {
-  "generated_at": "2026-12-29T23:01:47.984147+00:00",
+  "generated_at": "2026-12-30T13:37:07.832703+00:00",
   "stats": {
-    "total": 4768,
+    "total": 4798,
     "categories": {
-      "football": 3204,
-      "formula1": 815,
-      "ufc": 749
+      "football": 3232,
+      "formula1": 816,
+      "ufc": 750
     },
     "priorities": {
-      "HIGH": 1532,
-      "LOW": 2707,
-      "MEDIUM": 529
+      "HIGH": 1539,
+      "LOW": 2727,
+      "MEDIUM": 532
     },
     "sources": 8,
-    "last_scan": "2026-12-29T23:01:46.091670+00:00",
-    "last_scan_new": 40,
+    "last_scan": "2026-12-30T13:37:06.080019+00:00",
+    "last_scan_new": 30,
     "last_scan_errors": 0
   },
   "articles": [
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/30/transfer-targets-january-window-europe",
+      "title": "Europe’s wanted men: 10 transfer targets to keep an eye on in the January window",
+      "summary": "A forward who has hit 30 goals this season and Feyenoord’s youngest captain feature on our list Men’s transfer window: all the deals from Europe’s top five leagues The 24-year-old forward made no secret of his interest in moving to England before Christmas when he described the Premier League as “a spectacular league – just like the one in Spain” and said: “So why not? Right now, I see myself at Espanyol this Christmas. We’ll have to see what happens after that.” It hasn’t taken long for suitors to emerge, with Everton thought to be willing to pay Fernández’s £29m release clause. Manchester United have also been linked with the Spain international, who has scored nine times in 17 La Liga appearances this season after joining Espanyol from the Portuguese side Braga in 2025. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-30T13:04:08+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-30T13:37:06.080019+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/30/santos-goalkeeper-diogenes-boat-accident-brazil",
+      "title": "Santos goalkeeper Diógenes found dead after boat accident at Brazilian resort",
+      "summary": "25-year-old is fourth person known to have died Diógenes had emerged as Santos’s starting goalkeeper The Santos ⁠goalkeeper ⁠Diógenes ​has been ⁠found dead after ⁠a ​boating ‌accident off ‌the coast ‌of Brazil’s Rio de Janeiro state, ‌local authorities and the ​club said on ⁠Wednesday. He ​was 25. The accident near ⁠the coastal resort town of Búzios on Tuesday also claimed the lives of his 11-month-old son ⁠Miguel Vinicius, the player’s mother, Vilma Maria Silva, and the ​child’s nanny Katia Regina ‌Nunes, Santos said ‌in a statement. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-30T12:51:40+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T13:37:06.080019+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/articles/c8qlqq9wk60eo",
+      "title": "Highs, lows & controversy - Scottish sport 2026 in pictures",
+      "summary": "From Scotland's World Cup return to the Commonwealth Games in Glasgow, here are the pictures that tell the story of 2026 in Scottish sport.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-30T12:27:57+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T13:37:06.080019+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq39ggx7rd22o",
+      "title": "Quiz: How well do you remember the Championship in 2026?",
+      "summary": "From unwanted EFL records and Championship players starring at the World Cup, it has been quite the year in 2026 - but how well do you remember it?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-30T12:18:13+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-30T13:37:06.080019+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
+      "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
+      "summary": "Joint List calls for investigation into events at match against Bnei Sakhnin and Israeli FA’s failure to act against anti-Arab incitement Israeli Arab lawmakers have formally complained to football’s international governing body, Fifa, after a match in Jerusalem was marred by racist chanting and the display of a fake pig’s head draped in a keffiyeh. The fixture on Tuesday between the Jerusalem-based club Beitar, long notorious for its history of anti-Arab abuse, and Bnei Sakhnin, the most successful Israeli Arab team, featured chants calling for the burning of Palestinian villages and invoking the death of Ahmad Tibi, a prominent Israeli Arab politician. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-30T12:13:37+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T13:37:06.080019+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/video/2026/dec/30/five-star-leeds-tame-tigers-and-honours-even-in-de-zerbi-derby-football-weekly-video",
+      "title": "Five-star Leeds tame Tigers and honours even in De Zerbi derby | Football Weekly – video",
+      "summary": "Max Rushden is joined by Barry Glendenning , Dan Bardell and Nedum Onuoha to discuss the latest Premier League action Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-30T12:11:06+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T13:37:06.080019+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr1eenwx0y47o",
+      "title": "Freedman leaves role amid Premier League return links",
+      "summary": "Dougie Freedman leaves his role at Saudi Arabian side Diriyah amid reports linking him with a move back to the Premier League.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-30T11:47:56+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-30T13:37:06.080019+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13618362/dick-schreuder-interview-nec-nijmegen-tactics-explained-and-the-journey-from-barnet-to-mls-with-sporting-kansas-city",
+      "title": "Meet the ex-Barnet coach now one of football's most exciting tacticians",
+      "summary": "NEC Nijmegen had re-established themselves as a respectable Eredivisie side but it took Dick Schreuder’s arrival at the start of last season to propel the club to a new level, while playing some of the most innovative and entertaining football in Europe.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-30T11:30:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T13:37:06.080019+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq5yyr1vek47o",
+      "title": "Mackay leaves Hibs amid recruitment restructure",
+      "summary": "Malky Mackay leaves his role as Hibernian sporting director, with chairman Ian Gordon saying the club have \"a responsibility to address\" supporter frustration.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-30T11:22:04+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T13:37:06.080019+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/crz66p11d6j8o",
+      "title": "How a South African teenager ended up playing with England's 1966 winners",
+      "summary": "Several of England's 1966 World Cup-winning team starred as guest players in South Africa in the 1970s, inspiring teenager Colin Gie.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-30T11:16:57+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T13:37:06.080019+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6kggzr7kxk9o",
+      "title": "Cardiff's Moylan living the dream amid transfer talk",
+      "summary": "Jack Moylan says he is \"living the dream\" at Cardiff City amid suggestions he will attract transfer interest from Premier League clubs.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-30T11:15:08+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-30T13:37:06.080019+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8wyydpyw7gqo",
+      "title": "Fifa said NI players needed British passport in 2006",
+      "summary": "Fifa, world football's governing body, told the Irish Football Association that only players with a British passport could play for Northern Ireland in 2006.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-30T10:31:39+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T13:37:06.080019+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/30/kathryn-nesbitt-world-cup-female-referees",
+      "title": "‘It still shocks me to think about’: Kathryn Nesbitt on making World Cup history with all-female referee crew",
+      "summary": "The chemist turned soccer official had an eventful year, headlined by her work at the men’s World Cup in North America. Now on a break as she expects her first child, she reflects on a career spent breaking barriers Much of Kathryn Nesbitt’s officiating career has required blazing new trails. Her résumé, which begins with her first assignment in 2013, teems with distinguished feats. In 2020, she was the first woman to be named Major League Soccer’s assistant referee of the year and the first to work a men’s championship match in North America. In 2022, she became the first woman to officiate in a men’s World Cup knockout match. In 2023, she was part of the first US refereeing team to handle a World Cup final. This year provided its own famous firsts, working with established crewmates Tori Penso and Brooke Mayo as the first all-female, all-American crew at a men’s World Cup. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-30T10:00:18+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-30T13:37:06.080019+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/30/match-of-the-day-extract-football-look-away-now",
+      "title": "The birth of Match of the Day: how the BBC’s gamechanger bred an audience of armchair fans",
+      "summary": "A new book explores how a TV show broadened football’s appeal single-handed, just in time for England to win the World Cup In 1964, the BBC launched a new channel. BBC2 was created with a remit to offer greater experimentation, supported by a better-quality picture with cameras using the European 625-line UHF format. Technically, this would enable a transition to a new world of colour television well before the end of the decade. The channel’s new controller was David Attenborough, who pioneered the broadening of television content. Viewers needed a new set or aerial to view the new service, but it was an opportunity to explore a different style of television output that expanded the programme possibilities around culture, drama, documentary, education and sport. The channel’s more relaxed style – its first presenter Gerald Priestland wore his tie under a V-neck pullover rather than a jacket – was perfect for developing new programme formats, including arts and science programming that would more easily fill the BBC’s remit for educational and social output. Niche programming allowed comedy and satire to thrive, whilst in sport, an expanded schedule allowed for longer and deeper co",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-30T10:00:17+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-30T13:37:06.080019+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3n00j4wlq51o",
+      "title": "Rangers set to offer Raskin new deal - Gossip",
+      "summary": "Rangers to discuss new contract with Nicolas Raskin, while Gornik Zabrze aim to secure on-loan Celtic midfielder Paulo Bernardo on permanent deal.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-30T09:43:08+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-30T13:37:06.080019+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/red-bull-details-what-caused-verstappens-mysterious-issue-in-2026/10885547",
+      "title": "Red Bull details what caused Verstappen's mysterious issue in 2026",
+      "summary": "Aside from the difficulties associated with the much-discussed Formula 1 regulations, one topic repeatedly cropped up at Red Bull in 2026: car degradation. Max Verstappen spoke about it openly after qualifying at Monza, for example. The Dutchman explained that the performance of his RB22 would sometimes deteriorate over the course of a session or race, particularly at the rear of the car. He ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-30T09:13:33+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-30T13:37:06.080019+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego",
+      "title": "Santos goalkeeper and baby son die in speedboat accident",
+      "summary": "Santos goalkeeper Diogenes Vinicius da Silva and his 11-month-old son are among four people to have died in a speedboat accident east of Rio de Janeiro.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-30T08:23:09+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T13:37:06.080019+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/sport/2026/dec/30/the-best-sports-photos-of-2026-and-the-stories-behind-them",
+      "title": "The best sports photos of 2026 and the stories behind them",
+      "summary": "From Erling Haaland smacking an opponent in the face to a boxer’s missing toupee, here’s our annual wrap of the best images – with commentary from the photographers Over the past 12 months we’ve received approximately 6 million sports photographs from around the world and we’ve published more than 20,000 across our website and print. Quite the tidal wave. It’s never easy to select a definitive cut of the best images, especially in a year with so many major sporting events, but here are the frames that caught our attention on account of their composition, newsworthiness, humour, creativity, or a combination of all four. Reflections – by Alessandro Garofalo 126mm, 1/500th, f/4, ISO 8000 Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-30T08:00:15+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T13:37:06.080019+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sounds/play/p0pwm908",
+      "title": "Listen: Relegation roulette and Premiership predictions for 2027",
+      "summary": "Six teams, three points and some bold Premiership predictions for 2027.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-30T08:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T13:37:06.080019+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno",
+      "title": "The 'next Van Dijk' thriving after Barca and Chelsea setbacks",
+      "summary": "Xavier Mbuyamba is rebuilding his career with LASK after overcoming adversity at Barcelona and Chelsea.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-30T07:43:30+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T13:37:06.080019+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cvwyypj4wzy6o",
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-30T06:15:54+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T13:37:06.080019+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/sport/2026/dec/30/the-alternative-2026-sports-awards-quotes-gaffes-and-animal-cameos",
+      "title": "The alternative 2026 sports awards: quotes, gaffes and animal cameos",
+      "summary": "The best and worst of 2026 – featuring Manchester City’s budget, 53 red cards and a duck who met the president “Tuesday will be Power Plant Day, and Bridge Day … There will be nothing like it!!! Open the Fuckin’ Strait, you crazy bastards, or you’ll be living in Hell – JUST WATCH! Praise be to Allah” – Fifa peace prize winner , Easter Sunday . Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-30T06:00:14+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T13:37:06.080019+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/528601/josh-hokit-calls-out-podcaster-will-compton-for-wrestling-match-at-raf",
+      "title": "Josh Hokit calls out podcaster, ex-NFL player Will Compton for wrestling match at RAF",
+      "summary": "Josh Hokit could see action outside of the UFC in 2027. The heavyweight contender recently took aim at popular podcaster and NFL veteran Will Compton, questioning his wrestling skills and kicking off a social media back and forth that Compton addressed on an episode of Bussin’ With The Boys. See Hokit’s initial tweet below, which […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-30T00:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T13:37:06.080019+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o",
+      "title": "'Be careful what you wish for' - Moyes warns fans",
+      "summary": "Everton boss David Moyes warns fans to be \"careful what you wish for\" after they voiced their frustration at the club's recent poor run of form.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-29T23:54:57+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T13:37:06.080019+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/29/championship-roundup-10-man-burnley-end-437-day-wait-for-home-league-win",
+      "title": "Championship roundup: 10-man Burnley end 437-day wait for home league win",
+      "summary": "Clarets win at home in 2026 at final time of asking Preston still bottom despite thrashing West Brom 6-0 Max Alleyne ended Burnley ’s 437-day wait for a home league victory as they overcame the sending-off of their captain, Josh Cullen, to beat Lincoln 1-0. The on-loan Manchester City defender, 21, scored his first career league goal in the 66th minute, driving in from the edge of the penalty area after Adam Reach had failed to clear Oliver Sonne’s left-wing cross with any conviction. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-29T23:53:50+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-30T13:37:06.080019+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13628549/man-utd-and-everton-interested-in-bringing-john-stones-back-to-england-as-doubts-grow-over-lisandro-martinezs-united-future-paper-talk",
+      "title": "Papers: Everton and Man Utd keen on Stones",
+      "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-29T23:39:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-30T13:37:06.080019+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o",
+      "title": "Spurs on the up but De Zerbi must fix obvious striker flaw",
+      "summary": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-29T23:23:18+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T13:37:06.080019+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13628032/premier-league-talking-points-as-alvaro-arbeloa-faces-arsenal-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
+      "title": "PL talking points: Man Utd set for six-pointer as Arbeloa faces Arsenal test",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-29T23:16:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T13:37:06.080019+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo",
+      "title": "Leeds fans dreaming of Europe after hammering Hull to reach top four",
+      "summary": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-29T23:12:26+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T13:37:06.080019+00:00"
+    },
     {
       "url": "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo",
       "title": "Everton left to rue missed chances in goalless draw against Man City",
@@ -267,6 +557,16 @@
       "published": "2026-12-29T21:27:00+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-29T23:01:46.091670+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cqrllxj2xd71o",
+      "title": "'A phenomenal career' - Republic of Ireland stalwart McClean retires",
+      "summary": "McClean had played for Derry City, Sunderland, West Brom, Stoke City, Wigan Athletic and Wrexham.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-29T20:36:54+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T13:37:06.080019+00:00"
     },
     {
       "url": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo",
