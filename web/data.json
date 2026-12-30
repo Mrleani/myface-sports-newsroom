@@ -1,23 +1,513 @@
 {
-  "generated_at": "2026-12-30T13:37:07.832703+00:00",
+  "generated_at": "2026-12-30T23:14:04.685674+00:00",
   "stats": {
-    "total": 4798,
+    "total": 4847,
     "categories": {
-      "football": 3232,
-      "formula1": 816,
-      "ufc": 750
+      "football": 3269,
+      "formula1": 818,
+      "ufc": 760
     },
     "priorities": {
-      "HIGH": 1539,
-      "LOW": 2727,
-      "MEDIUM": 532
+      "HIGH": 1545,
+      "LOW": 2766,
+      "MEDIUM": 536
     },
     "sources": 8,
-    "last_scan": "2026-12-30T13:37:06.080019+00:00",
-    "last_scan_new": 30,
+    "last_scan": "2026-12-30T23:14:03.199216+00:00",
+    "last_scan_new": 49,
     "last_scan_errors": 0
   },
   "articles": [
+    {
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035zxm",
+      "title": "Match of the Day: Premier League highlights",
+      "summary": "All the goals from the final round of Premier League fixtures in 2026.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-31T00:06:04+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o",
+      "title": "Liverpool score five as they fight back to beat 10-man Villa",
+      "summary": "Liverpool fight back from 2-0 down to beat Aston Villa 5-2 at Villa Park, as Andoni Iraola's side take advantage of Tyrone Mings being sent off for Villa before half-time and secure a win that moves them back into the Premier League top four.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-30T23:10:31+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmx2258p4dvwo",
+      "title": "'I'm so happy' - Pochettino praises Man Utd after Sunderland win",
+      "summary": "Mauricio Pochettino expresses his happiness at Manchester United completing back-to-back wins in the Premier League, following a 2-0 victory over Sunderland in the Premier League.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-30T23:08:07+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13628795/aston-villa-2-5-liverpool-premier-league-highlights",
+      "title": "Liverpool produce INCREDIBLE comeback to beat 10-man Villa",
+      "summary": "FREE TO WATCH: Highlights from Aston Villa’s match against Liverpool in the Premier League.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-30T22:58:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6rmm2jzv1j1o",
+      "title": "VAR is being ruined by the 'human' element - Lampard",
+      "summary": "Coventry City manager Frank Lampard criticises the decision to award Brentford a penalty for a grab by Matt Grimes on Kevin Schade, arguing that VAR \"could be a good thing\" but that \"the human side of it isn't working correctly,\" as his side are beaten 3-1 at home in the Premier League.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-30T22:54:06+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqdj1770xlyeo",
+      "title": "Nottingham Forest fight back to snatch draw against Newcastle",
+      "summary": "Nottingham Forest come from 2-0 behind to draw with Newcastle United in a four-goal thriller at St James' Park.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-30T22:42:19+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm0rkxx0l85no",
+      "title": "Rogers scores stunner as Chelsea add to Ipswich's woes",
+      "summary": "Morgan Rogers scores the pick of the goals with a brilliant curling effort as Chelsea beat Ipswich Town 4-0 at Portman Road to leave the home side rooted to the bottom of the Premier League.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-30T22:36:52+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq8j4kkkkrpzo",
+      "title": "Brooks helps Bournemouth beat Crystal Palace to end winless run",
+      "summary": "David Brooks scores his first Premier League goal in 12 months to help Bournemouth beat Crystal Palace 2-0 at Selhurst Park in the Premier League, to end a run of seven games without a win across all competitions.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-30T22:33:08+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/f1/news/12433/13628603/kings-new-years-honours-list-lando-norris-and-jonny-bairstow-among-sports-stars-recognised-in-2027-edition",
+      "title": "Norris, Bairstow feature on King's New Year's Honours list",
+      "summary": "Lando Norris and Jonny Bairstow are among several sports stars to have been recognised on the King's New Year's Honours list.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-12-30T22:30:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/30/scottish-premiership-rangers-dundee-camilo-duran-celtic-aberdeen-motherwell-hibernian-st-mirren",
+      "title": "Scottish Premiership: Rangers squash 10-man Dundee as Durán double boosts Celtic",
+      "summary": "Kim Min-su scores twice as leaders win 3-0 at Ibrox Celtic edge out Dundee United; Hibs see off St Mirren Relentless Rangers warmed up for Sunday’s top-of-the-table clash with Celtic by sweeping aside 10-man Dundee 3-0 at Ibrox. Owen Goodman, the Dundee goalkeeper, was sent off in bizarre circumstances by the referee, Calum Scott, in the 11th minute after picking up the ball outside his penalty area. From the resultant free-kick, the 20-year-old South Korea attacker Kim Min-su put a strike beyond the substitute keeper Kieran O’Hara, albeit via deflection. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-30T22:29:47+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/c5gm3eeepypro",
+      "title": "Arsenal extend lead at the top after fighting back to beat Fulham",
+      "summary": "Arsenal come from behind to beat Fulham 2-1 at Craven Cottage to move six points clear at the top of the Premier League, as Fulham suffer a fourth successive defeat.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-30T22:28:49+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/ckreg111019po",
+      "title": "Brentford get back to winning ways after beating Coventry",
+      "summary": "Brentford reignite their hopes of qualifying for European football after a comfortable 3-1 win against Coventry City in the Premier League.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-30T22:28:43+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/crkgv00eq2z2o",
+      "title": "Man Utd beat Sunderland to earn consecutive wins",
+      "summary": "Marcus Rashford scores Manchester United's fastest goal of the season to help Mauricio Pochettino's side beat Sunderland 2-0 at Old Trafford and secure back-to-back wins for the first time since May.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-30T22:28:36+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report",
+      "title": "Chiesa leads stunning Liverpool comeback victory as Mings red costs Aston Villa",
+      "summary": "On the opening day of last season, Federico Chiesa popped up to regain Liverpool the lead over Bournemouth with only a couple of minutes of normal time remaining. Liverpool won 4-2 that August night. Andoni Iraola was on the other end of that seesawing contest at Anfield but this time he was able to celebrate as Chiesa scored with his first touch to cap a wild comeback, sparked by the first-half dismissal of Tyrone Mings. Chiesa has found appearances, let alone big performances hard to come by since joining Liverpool but he will go down as a cult hero because of moments like this. He has more Premier League goals (three) than starts (two). By the end, Liverpool’s joyous away support were cycling through the Christmas songs, Lewis Koumas and Florian Wirtz adding to the lopsided scoreline. Villa’s flying start felt an awful long time ago. Pau Torres and Villa’s captain, John McGinn, earned a two-goal lead inside 26 minutes but Mings’ dangerous tackle on Alexis Mac Allister turned the game. Trey Nyoni scored his first Premier League goal deep into first-half stoppage time and after the break Mac Allister equalised, before Chiesa and Koumas struck to end Villa’s 13-game unbeaten run. C",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-30T22:25:11+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/30/ipswich-chelsea-premier-league-match-report",
+      "title": "Rogers and João Pedro seal dominant Chelsea win at Ipswich after Caicedo double",
+      "summary": "Two years to the day, Ipswich had celebrated their sole home league win of a doomed campaign when beating Chelsea. To be in a similar struggle is disheartening. Still under Sone Aluko’s caretaker charge, they end 2026 bottom of the Premier League. Ten days, and two games beyond the axing of Gary O’Neil, the managerial vacancy remains unfilled. After Anthony Barry turned down the opportunity, advanced talks with Carlos Corberán are yet to bear fruit. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-30T22:23:23+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/aston-villa-vs-liverpool/report/559614",
+      "title": "Liverpool put five past 10-man Villa in astonishing turnaround",
+      "summary": "Liverpool produced an astonishing comeback from two down to defeat 10-man Aston Villa 5-2 at Villa Park and end their opponents’ 13-game unbeaten run.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-30T22:15:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/ipswich-town-vs-chelsea/report/559620",
+      "title": "Chelsea rampage past managerless Ipswich",
+      "summary": "Chelsea rounded off an improved December with a thumping 4-0 win over Ipswich.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-30T22:15:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/30/manchester-united-sunderland-premier-league-match-report",
+      "title": "Rashford and Fernandes sink Sunderland as Manchester United turn on style",
+      "summary": "Manchester United are up to 15th after registering a second ­consecutive league win for the first time this term, their hero again Marcus ­Rashford who, after scoring in Sunday’s 2-0 ­victory over Nottingham ­Forest, scored Wednesday’s opener and assisted Bruno Fernandes’ second. Mauricio Pochettino’s ­impressive unit could even afford a missed ­Fernandes’ penalty against Sunderland who, like Forest, were held in a chokehold for large swathes of the contest. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-30T22:03:33+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/30/crystal-palace-bournemouth-premier-league-match-report",
+      "title": "Bournemouth end winless run to push Palace deeper into relegation trouble",
+      "summary": "Just when Thomas Frank thought Crystal Palace were starting to find their groove, a damaging defeat against a resurgent Bournemouth sucked the wind out of their sails. Marco Rose’s side were good value for their first victory in seven matches in all competitions after missing a hatful of chances in the first half before David Brooks – a player Palace tried to sign in the summer of 2025 – eventually delivered the hammer blow. A late penalty from Justin Kluivert only rubbed salt in Frank’s wounds. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-30T22:01:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/528815/joe-rogan-told-dana-white-fck-boxing-and-suggested-getting-into-kickboxing-instead",
+      "title": "Joe Rogan told Dana White ‘f*ck boxing’ and suggested getting into kickboxing instead",
+      "summary": "Joe Rogan is a longtime advocate for kickboxing and Muay Thai fights and that’s why he told UFC CEO Dana White to skip out on boxing and focus on those striking arts instead. Over the past year, White has spent a lot of time building and growing Zuffa Boxing, an endeavor that is funded by […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-30T22:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/30/coventry-brentford-premier-league-match-report",
+      "title": "Igor Thiago pulls the strings as Brentford punish 10-man Coventry",
+      "summary": "Igor Thiago scored from the penalty spot and set up the goals that bookended this victory as Brentford’s surge towards European football continued apace. Keith Andrews’s side have now lost only once in eight league games. Coventry have conceded 12 goals in three consecutive home defeats despite Jack Rudoni scoring an equaliser and striking a post shortly afterwards when Frank Lampard’s team were in the ascendancy. But a disputed penalty just before half-time and a red card for Frank Onyeka, the former Brentford midfielder, midway through the second half mean Coventry remain three points above the relegation zone. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-30T21:58:37+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/30/newcastle-united-nottingham-forest-premier-league-match-report",
+      "title": "Gibbs-White inspires Forest fightback before Burn’s reckless red for Newcastle",
+      "summary": "The weather reports warned of impending snow and ice in the north-east but Newcastle remained oblivious of the threat posed by Nottingham Forest until it was too late. Leading courtesy of two first-half goals from the impressive Harvey Barnes, too many Newcastle players permitted their minds to wander. They had seriously underestimated Forest’s resilience and rather fell apart after Oliver Glasner’s team began the second half with two quick goals from Liam Delap and Morgan Gibbs-White. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-30T21:48:05+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/30/fulham-arsenal-premier-league-match-report",
+      "title": "Tzolis seals comeback as scattergun Arsenal edge out battling Fulham",
+      "summary": "The bongs of the new year clock, uncertain times abroad, the old order yielding to new. But some things seem immutably fixed. Death. April tax demands. And Arsenal somehow still six points clear in this slow bicycle race of a Premier League season. In many ways this 2-1 defeat of Fulham was a statement performance from the champions. And that statement was: we’re not really that good, but we will keep coming. And we are for now better than the rest of you, even with only two engines functioning and a small fire in the galley area. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-30T21:47:14+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13628731/fulham-1-2-arsenal-premier-league-highlights",
+      "title": "Arsenal edge Fulham to extend lead at top as pressure mounts on Arbeloa",
+      "summary": "FREE TO WATCH: Highlights from Fulham’s match against Arsenal in the Premier League.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-30T21:41:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/rangers-vs-dundee/report/558457",
+      "title": "Kim shines as table-topping Rangers beat Dundee to extend winning run",
+      "summary": "Minsu Kim scored his sixth goal in six games as Rangers ended the year in style with a 3-0 victory over 10-man Dundee to extend their winning run to 11 games.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-30T21:35:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/dundee-united-vs-celtic/report/558454",
+      "title": "Duran at the double as Celtic remain in touch at the top",
+      "summary": "Camilo Duran scored twice against Dundee United to earn Celtic a 2-1 win and ensure they lost no more ground on Rangers ahead of their trip to Ibrox.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-30T21:35:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/manchester-united-vs-sunderland/report/559621",
+      "title": "Man Utd beat Sunderland to ease relegation fears",
+      "summary": "Manchester United ended 2026 with back-to-back wins for the first time this season as Bruno Fernandes atoned for a penalty miss by getting on the scoresheet in a 2-0 victory over Sunderland.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-30T21:30:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/newcastle-united-vs-nottingham-forest/report/559622",
+      "title": "Newcastle's fortress crumbles again to surrender two-goal lead in Forest draw",
+      "summary": "Newcastle's dismal home record was extended by a resurgent Nottm Forest side who came from two goals down to snatch a 2-2 draw at St James’ Park in a classic game of two halves.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-30T21:30:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/crystal-palace-vs-bournemouth/report/559616",
+      "title": "Bournemouth end winless run to keep Palace in drop zone",
+      "summary": "Bournemouth ended their seven-game winless run with a 2-0 victory over Crystal Palace at Selhurst Park, leaving Thomas Frank's side to finish 2026 in the Premier League relegation zone.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-30T21:30:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/coventry-city-vs-brentford/report/559615",
+      "title": "Thiago plays key role as Brentford overcome 10-man Coventry",
+      "summary": "Igor Thiago scored one goal and set up the other two as Brentford earned a 3-1 victory over 10-man Coventry.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-30T21:30:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13628723/man-utd-2-0-sunderland-premier-league-highlights",
+      "title": "Rashford and Bruno on target as Man Utd overcome Sunderland",
+      "summary": "Highlights from the Premier League as Manchester United take on Sunderland.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-30T21:29:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/fulham-vs-arsenal/report/559618",
+      "title": "Arsenal edge past Fulham to go six clear as pressure heaps on Arbeloa",
+      "summary": "Arsenal moved six points clear at the top of the Premier League with a 2-1 victory over Fulham, increasing the pressure of Alvaro Arbeloa at Craven Cottage.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-30T21:28:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13628707/off-t-mings-40-aston-villa-2-0-liverpool",
+      "title": "Villa down to 10 as Mings sees RED for foul on Mac Allister",
+      "summary": "Tyrone Mings saw red for a foul on Alexis Mac Allister in Aston Villa's Premier League clash with Liverpool.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-30T21:01:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/528802/video-shara-bullet-chokes-gegard-mousasi-unconscious-in-hype-armenia-main-event",
+      "title": "Video: Shara Bullet chokes Gegard Mousasi unconscious in Hype Armenia main event",
+      "summary": "Shara “Bullet” Magomedov gave Gegard Mousasi the rudest welcome back to action possible. The UFC middleweight contender needed mere seconds to snatch a ninja choke on Mousasi and leave him unconsciousness in the middle of ring at their Hype Armenia match in Yereven on Wednesday. Watch the fast finish below. Mousasi certainly wasn’t timid in […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-30T20:36:31+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/latest-news/528792/hype-armenia-video-sulambek-aliy-zver-sends-opponent-crashing-through-ropes-with-one-punch-knockout",
+      "title": "Hype Armenia video: Sulambek Aliy Zver sends opponent crashing through ropes with one-punch knockout",
+      "summary": "Sulambek Aliy Zver made a statement at Hype Armenia. The bare-knuckle boxing specialist showed off his power at Wednesday’s event at Karen Demirchyan Sports and Concerts Complex in Yerevan, Armenia, capping off the opening round of his fight against Amirkhan Oev with a nasty right hand knockout that nearly nocked Oev out of the ring. […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-30T20:11:33+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o",
+      "title": "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?",
+      "summary": "With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso has turned to?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-30T20:08:01+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/528584/live-hype-armenia-results-bullet-vs-mousasi",
+      "title": "Hype Armenia Results: Bullet vs. Mousasi",
+      "summary": "MMA Fighting has Hype Armenia results for the Bullet vs. Mousasi fight card from Karen Demirchyan Sports and Concerts Complex in Yerevan, Armenia, on Wednesday. UFC middleweight contender Shara “Bullet” Magomedov faces longtime MMA veteran Gegard Mousasi in the new main event. Magomedov has already made headlines for the wrong reason this week after brawling […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-30T20:01:03+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/528750/justin-gaethje-coach-tells-him-why-he-should-retire",
+      "title": "Justin Gaethje coach tells him why he should retire",
+      "summary": "Justin Gaethje is still undecided on whether he will fight again, but longtime coach and friend Trevor Wittman knows where he stands on the matter. With his stunning UFC White House triumph over Ilia Topuria in June, Gaethje became the promotion’s undisputed lightweight champion, the crowning achievement of what has been a legendary career up […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-30T20:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv2dd4dz25ypo",
+      "title": "Man Utd to battle Bayern for Matanovic - Thursday's gossip",
+      "summary": "Manchester United are set to compete with Bayern Munich to sign striker Igor Matanovic, Nottingham Forest are in talks with wingback Maxi Araujo and Borussia Dortmund are interested in signing Jeremie Frimpong on loan from Liverpool.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-30T19:11:08+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/raf-wrestling/528743/islam-makhachev-debut-headlines-raf-17-opponent-revealed",
+      "title": "Islam Makhachev debut headlines RAF 17, opponent revealed",
+      "summary": "Islam Makhachev has his first assignment for RAF. On Wednesday, the promotion announced that the reigning UFC welterweight champion is set to make his debut when he wrestles former Bellator champion Jason Jackson in the main event of RAF 17 on Jan. 23 in Charlotte, N.C. See the announcement below. UFC lightweight contender Arman Tsarukyan […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-30T18:00:41+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/528759/arman-tsarukyan-withdraws-from-raf-17-citing-upcoming-ufc-commitments",
+      "title": "Arman Tsarukyan withdraws from RAF 17 citing ‘upcoming UFC commitments’",
+      "summary": "Arman Tsarukyan is out of his next RAF match, but a UFC fight is just around the corner. The top lightweight contender broke the news Wednesday that he has withdrawn from his wrestling match against Henry Cejudo, which was set to headline RAF 17 on Jan. 23 in Charlotte, N.C. Tsarukyan cited “upcoming UFC commitments” […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-30T17:35:16+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmx203le9gzqo",
+      "title": "Bristol City appoint Oxford's Ramsey as head coach",
+      "summary": "Bristol City appoint Oxford United boss Aaron Ramsey as their new manager.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-30T17:00:58+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/30/aaron-ramsey-appointed-bristol-city-head-coach-oxford-united",
+      "title": "Aaron Ramsey confirmed as Bristol City head coach with club in relegation fight",
+      "summary": "Former Arsenal midfielder joins from Oxford United Championship club without a win since 31 October Aaron Ramsey has been tasked with preserving Bristol City’s Championship status after being appointed their head coach on a three-and-a-half-year contract. His first game will be at home against West Ham on Friday. Bristol City dropped a place to 23rd after a 3-0 home defeat by Stoke on Tuesday and are winless in 11 matches. The 36-year-old former Arsenal midfielder joins from Oxford United, whom he guided to second in League One this season in his first full-time management post since retiring as a player. He did not take charge of their 2-1 defeat at Bromley on Tuesday. Ramsey also had a three-game spell in caretaker charge of his boyhood club, Cardiff, at the end of the 2024-25 season. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-30T17:00:26+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/528724/video-jiri-prochazka-walks-across-hot-embers-in-firewalking-ritual",
+      "title": "Video: Jiri Prochazka walks across hot embers in firewalking ritual",
+      "summary": "Jiri Prochazka is heading into a new year with the same energy. Known for his unorthodox training and preparation methods, the former UFC light heavyweight champion is at it again, posting a video to social media in which he took part in a firewalking ritual that saw him take a brisk stroll over some burning […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-30T17:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sounds/play/p0pwp7q4",
+      "title": "Is Ramsey right for Bristol City & biggest moment of 2026",
+      "summary": "What was the greatest EFL story of the year?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-30T16:07:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/528635/paddy-pimblett-reveals-expected-2027-return-date",
+      "title": "Paddy Pimblett reveals expected 2027 return date",
+      "summary": "Paddy Pimblett had an eventful 2026 and doesn’t think fans will have to wait much longer to see how he follows up on his recent win. While “The Baddy” fell short of capturing an interim lightweight title in January when he lost an entertaining fight to Justin Gaethje, he bounced back in impressive fashion the […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-30T16:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/30/aldershot-town-sack-tyrese-dyce-second-red-card-in-month",
+      "title": "Aldershot Town sack player after second red card in a month for wild tackles",
+      "summary": "Tyrese Dyce’s lunge led to a brawl against Worthing Defender also dismissed in game with Forest Green Aldershot Town have sacked their defender Tyrese Dyce after two straight red cards this month, one of which sparked a touchline brawl against National League rivals Worthing. The Jamaican defender was let go the day after he scythed down striker Charley Kendall in the 72nd minute, with the Shots trailing 3-1 at the Sussex Transport Community Stadium on Monday. That challenge mirrored his tackle against Forest Green Rovers on 5 December. The score was 2-2 at the time of Dyce’s 45th-minute lunge and Aldershot slipped to a 5-2 defeat. The Shots stand 16th in the National League after 25 games and are without a win in three matches, having lost 2-1 to Woking on Boxing Day. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-30T15:41:34+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/f1/news/12433/13622098/mercedes-boss-toto-wolff-opens-up-on-being-a-parent-to-child-in-motorsport-with-son-in-go-karting",
+      "title": "Wolff reveals 'yellow card' warning from go-karting son",
+      "summary": "Mercedes boss Toto Wolff has opened up on the experience of being a racing parent, admitting he has already received a \"yellow card\" from his young son for showing too much emotion at kart tracks.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-12-30T15:22:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/528464/bmf-champ-diego-lopes-lays-out-ideal-scenarios-for-next-fight-after-quick-knockout-of-charles-oliveira",
+      "title": "BMF champ Diego Lopes lays out ideal scenarios for next fight after quick knockout over Charles Oliveira",
+      "summary": "Diego Lopes slept Charles Oliveira in 58 seconds at UFC 335, the fastest someone has ever finished “do Bronx” in MMA, to claim the BMF belt and make history on Dec. 12. And he has no plans slowing down after that. Days removed from an epic finish, and feeling refreshed after partying in his native […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-30T14:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
     {
       "url": "https://www.theguardian.com/football/2026/dec/30/transfer-targets-january-window-europe",
       "title": "Europe’s wanted men: 10 transfer targets to keep an eye on in the January window",
