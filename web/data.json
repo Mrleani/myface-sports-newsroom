@@ -1,23 +1,343 @@
 {
-  "generated_at": "2026-12-31T13:50:51.222356+00:00",
+  "generated_at": "2026-12-31T23:06:33.361515+00:00",
   "stats": {
-    "total": 4896,
+    "total": 4932,
     "categories": {
-      "football": 3309,
-      "formula1": 822,
-      "ufc": 765
+      "football": 3335,
+      "formula1": 823,
+      "ufc": 774
     },
     "priorities": {
-      "HIGH": 1558,
-      "LOW": 2801,
-      "MEDIUM": 537
+      "HIGH": 1573,
+      "LOW": 2819,
+      "MEDIUM": 540
     },
     "sources": 8,
-    "last_scan": "2026-12-31T13:50:49.678870+00:00",
-    "last_scan_new": 49,
+    "last_scan": "2026-12-31T23:06:32.158330+00:00",
+    "last_scan_new": 36,
     "last_scan_errors": 0
   },
   "articles": [
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/31/fleetwood-town-terminate-harrison-neals-contract-over-non-football-incident",
+      "title": "Fleetwood Town terminate Harrison Neal’s contract over ‘non-football incident’",
+      "summary": "Midfielder released ‘on grounds of gross misconduct’ Neal had been suspended since the start of December Fleetwood Town have announced the termination of Harrison Neal’s contract “following a non-football-related incident”. The midfielder has not featured for Fleetwood since their 1-0 League Two victory at Northampton on 1 December, and missed the team’s Carabao Cup quarter-final defeat by Everton two weeks ago. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-31T22:14:30+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-31T23:06:32.158330+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/boxing/528732/teddy-atlas-breaks-down-only-thing-that-mattered-in-jake-paul-knockout-loss-to-cedric-doumbe",
+      "title": "Teddy Atlas breaks down ‘only thing that mattered’ in Jake Paul’s knockout loss to Cedric Doumbe",
+      "summary": "Jake Paul’s knockout loss to Cedric Doumbe has been dissected from all angles, but according to famed boxing analyst Teddy Atlas, it’s all very simple. Atlas broke down Paul’s potentially career-changing defeat on his YouTube channel, putting heavy emphasis on the different paths that led Doumbe and Paul to their Christmas Eve clash that ended […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-31T22:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T23:06:32.158330+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2027/jan/01/tony-popovic-named-head-coach-of-south-korean-club-after-socceroos-exit",
+      "title": "Tony Popovic named head coach of South Korean club after Socceroos exit",
+      "summary": "Popovic is the first foreign manager to take charge of Ulsan HD FC He announced his exit following the postponement of the Asian Cup Former Socceroos manager Tony Popovic has been appointed head coach ⁠of South Korea’s Ulsan HD, less than a week after confirming his departure from the national team. Popovic led the Australians to ⁠the knockout ⁠rounds ​of the World Cup in July, losing on penalties to Egypt in the last ⁠32, but announced on Monday he was standing down from the role following protracted negotiations with Football Australia. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-31T21:28:55+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-31T23:06:32.158330+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/31/everton-bid-29m-roberto-fernandez-trigger-espanyol-buyout-clause",
+      "title": "Everton bid £29m to trigger Roberto Fernández’s buyout clause at Espanyol",
+      "summary": "Blues given permission to talk to Spain striker Everton hope to have new owners for 2027-28 season Everton have been given permission to speak to Espanyol’s Roberto Fernández after triggering the striker’s buyout clause. The 24-year-old has a release sum of €35m (£29m) which is applicable only to Barcelona and English clubs. However, the clause increases by €10m (£8m) on 15 January and the Merseyside club have made their move. Fernández has scored 10 times in 18 matches this season, including nine goals in the league, and David Moyes is desperate for reinforcements up front. A shambolic summer transfer window left him with just the raw Thierno Barry, who has 13 goals so far –, including seven in the league, as his only striker. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-31T21:00:19+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-31T23:06:32.158330+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/raf-wrestling/528940/josh-hokit-makes-his-raf-debut-against-corey-anderson-at-raf-18",
+      "title": "Josh Hokit makes his RAF debut against Corey Anderson at RAF 18",
+      "summary": "Josh Hokit didn’t get his wish. Earlier this week, Hokit called out ex-NFL player and podcaster Will Compton for a wrestling match at Real American Freestyle. For the time being, that’s not happening, but on Thursday, RAF announced that MMA Fighting’s 2026 Breakthrough Fighter of the Year will make his promotional debut against PFL light […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-31T21:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-31T23:06:32.158330+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o",
+      "title": "Arsenal to rival Chelsea for Scott - Friday's gossip",
+      "summary": "Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform Liverpool of Rio Ngumoha interest, plus more.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-31T20:39:11+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-31T23:06:32.158330+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o",
+      "title": "Everton to open talks with Espanyol striker Fernandez",
+      "summary": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-31T20:03:49+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-31T23:06:32.158330+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/mvp-mma/528933/mvp-announces-cuts-as-it-is-reshaping-the-pfl-roster-heavyweight-champion-sergei-bilostenniy-let-go",
+      "title": "MVP announces cuts as it is ‘reshaping the PFL roster’; heavyweight champion Sergei Bilostenniy let go",
+      "summary": "The Professional Fighters League is no more, and that apparently means some of its fighter contracts are, too. In July, the PFL and Jake Paul’s Most Valuable Promotions announced a merger where, starting in 2027, the two brands would fold under the MVP banner. The specifics of exactly what this will look like are still […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-31T20:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-31T23:06:32.158330+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo",
+      "title": "Black football pioneer Stacey dies aged 82",
+      "summary": "Steve Stacey, became the first footballer of African-American heritage to play in the English football league, when he appeared for Wrexham in 1966.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-31T19:48:17+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T23:06:32.158330+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/elijah-smith-wants-remove-any-doubts-2027",
+      "title": "Elijah Smith Wants To Remove Any Doubts In 2027",
+      "summary": "DWCS Grad Elijah Smith Reflects On Successful Year Inside The Octagon, Makes Intentions For New Year Known Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-31T19:18:19+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T23:06:32.158330+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no",
+      "title": "The men's footballers who could be on the move in January",
+      "summary": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-31T19:07:30+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-31T23:06:32.158330+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/zuffa-boxing-best-fights-2026",
+      "title": "Zuffa Boxing | Best Fights Of 2026",
+      "summary": "Take A Look Back At A Fistful Of Fantastic Fights From Zuffa Boxing’s First Year. Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-31T18:57:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T23:06:32.158330+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/31/five-great-premier-league-free-signings",
+      "title": "Five great Premier League free transfers, from Gullit to Okocha",
+      "summary": "With Dominic Calvert-Lewin staking a claim to being the Premier League’s best freebie, we look at another quintet who made a mark without a fee Calvert-Lewin finds ‘flow state’ to continue renaissance An arrival that made it clear English football’s top flight had well and truly entered a new era. Gullit was a bona fide superstar of European football and Chelsea were a rather average outfit in the mid-1990s, but the Dutchman felt enough of a pull having left Sampdoria to make west London his home. And he went on to shine in trademark classy fashion in a sweeper role under Glenn Hoddle before becoming player-manager, leading Chelsea to the FA Cup in 1997, their first major trophy in 26 years. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-31T18:00:02+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-31T23:06:32.158330+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/527417/anything-but-fighting-drew-dober-loves-mass-effect-batman-shares-video-game-picks",
+      "title": "Anything but fighting: Drew Dober loves Mass Effect, Batman, shares video game picks",
+      "summary": "NEW YORK — UFC lightweight veteran Drew Dober speaks with MMA Fighting’s José Youngs on Anything But Fighting about his love for Mass Effect and Batman and shares some of his favorite video games, including Skyrim, Baldur’s Gate, and Final Fantasy VII. Dober (29-16, 1 NC) most recently came up short to Chris Duncan at […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-31T18:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T23:06:32.158330+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/31/jj-gabriel-seals-real-madrid-move-manchester-united-fee-sell-on-clause",
+      "title": "JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause",
+      "summary": "Forward cut ties with United in September Madrid confirm 16-year-old joining their academy Manchester United have agreed a compensation fee for JJ Gabriel with Real Madrid believed to be more than the Fifa-regulation £300,000, after the 16-year-old walked out on the club in September. United did not want to lose the forward, who signed for the academy in 2022, but once it became clear he was determined to depart they acted to ensure the process was as smooth as possible. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-31T17:43:10+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-31T23:06:32.158330+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sounds/play/m0035ynj",
+      "title": "Football Daily",
+      "summary": "Rick & Lloyd ask an ex-player, a journalist, and a tactics analyst for their predictions.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-31T17:26:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T23:06:32.158330+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo",
+      "title": "Everton aiming to have new owners by summer 2027",
+      "summary": "Everton are optimistic they will have new owners by summer 2027 as talks over a sale progress.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-31T17:01:59+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T23:06:32.158330+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13628381/phil-parkinson-discusses-wrexhams-progression-as-welsh-club-try-again-to-pull-off-the-premier-league-dream",
+      "title": "Parkinson on setting standards that help Wrexham's Premier League bid",
+      "summary": "\"We're in a good groove at the moment,\" replied Phil Parkinson when questioned about Wrexham's recent upturn. \"It's like any manager in this division, you're looking for consistency.\"",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-31T17:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T23:06:32.158330+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/we-are-against-time-why-cadillac-had-to-stop-thinking-long-term/10885764",
+      "title": "\"We are against time\": Why Cadillac had to stop thinking long term",
+      "summary": "Sergio Perez has warned that Cadillac cannot sacrifice immediate progress at the altar of its long-term ambitions in Formula 1. The US-owned team, a partnership between TWG Motorsports and General Motors, is in the process of building a huge new factory in Fishers, a suburb of Indianapolis, as well as ramping up to design and build its own power units in Charlotte, North Carolina. At the ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-31T16:30:04+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T23:06:32.158330+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/528876/between-the-links-looking-back-on-2026-awards-reaction-plus-raf-exec-chad-bronstein-reacts-to-islam-makhachevs-debut",
+      "title": "Between the Links: Looking back on 2026, awards reaction; Plus, RAF exec Chad Bronstein reacts to Islam Makhachev’s debut",
+      "summary": "The UFC took center stage in the combat sports world in 2026, and with Justin Gaethje’s spectacular year and undisputed title win leading the way, it was a memorable campaign. But other promotions had their moments as well, and we say goodbye to PFL and hello to MVP MMA in 2027. What are some of […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-31T16:30:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-31T23:06:32.158330+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro",
+      "title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
+      "summary": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-31T16:28:02+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-31T23:06:32.158330+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13628940/jj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet",
+      "title": "Real Madrid agree deal with Man Utd to sign 16-year-old JJ Gabriel",
+      "summary": "Real Madrid have agreed a deal with Manchester United to sign 16-year-old JJ Gabriel.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-31T16:14:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T23:06:32.158330+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gg2qyxv12o",
+      "title": "Jersey sign homegrown ex-Bournemouth striker Pitman",
+      "summary": "Jersey Bulls sign veteran striker Brett Pitman on a short-term basis.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-31T16:07:04+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T23:06:32.158330+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/527775/2026-best-of-the-rest-awards-event-of-the-year-retirement-of-the-year-bozo-of-the-year-and-more",
+      "title": "2026 Best of the Rest Awards: Event of the Year, Retirement of the Year, Bozo of the Year, and more",
+      "summary": "We did it, everyone! Another year in the books! In just a few short hours (or right now, depending on where you are in the world when this gets published), 2026 will come to an end. It’s been a formative year in the world of combat sports — the UFC began its Paramount+ era, the […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-31T16:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T23:06:32.158330+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league",
+      "title": "Aston Villa launch appeal against Tyrone Mings’ red card in Liverpool game",
+      "summary": "Defender sent off for foul on Alexis Mac Allister in 5-2 loss Unai Emery unhappy with perceived VAR inconsistencies Aston Villa have appealed to the Football Association against Tyrone Mings’ red card that triggered Liverpool’s 5-2 Premier League comeback victory on Wednesday. The referee, Andy Madley, deemed Mings’ first-half tackle on Alexis Mac Allister serious foul play. Villa were leading 2-0 when Mings was sent off after a video review. The video assistant referee, Matt Donohue, advised Madley that Mings caught Mac Allister “on the shin, with studs. Straight leg, serious foul play.” Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-31T16:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T23:06:32.158330+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq622g7znjrjo",
+      "title": "New boss Ramsey excited by quality in Bristol City ranks",
+      "summary": "New Bristol City head coach Aaron Ramsey on City's quality, reconnecting with fans and getting stuck into his challenge.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-31T15:53:48+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T23:06:32.158330+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do",
+      "title": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
+      "summary": "BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-31T15:32:45+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T23:06:32.158330+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjn55xl17nl4o",
+      "title": "EFL preview: New year, new beginnings?",
+      "summary": "BBC Sport highlights five things to look out for in the first round of EFL fixtures in 2027.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-31T15:05:56+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-31T23:06:32.158330+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/31/dominic-calvert-lewin-id-like-everyone-on-the-planet-to-feel-the-way-im-feeling-now",
+      "title": "Dominic Calvert-Lewin finds his ‘flow state’ to continue Leeds renaissance",
+      "summary": "Former Everton striker is staking a claim to be the Premier League’s greatest free transfer after flourishing in Yorkshire Is Dominic Calvert-Lewin the best free transfer in Premier League history? The Leeds striker surely ranks as a contender but, at one recent stage, things were very different. “Eighteen months ago no one wanted to know me,” he said. “A lot of people wrote me off.” That included many Everton fans who had pretty much given up on a seemingly injury-prone player, the scorer of only 12 Premier League goals across his final three seasons on Merseyside. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-31T14:06:04+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-31T23:06:32.158330+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/528510/the-great-divide-did-the-ufc-hit-new-highs-or-reach-new-lows-in-2026",
+      "title": "The Great Divide: Did the UFC hit new highs or reach new lows in 2026?",
+      "summary": "The UFC is still the undisputed champion of the MMA world. But is it by domination or default? It was another rollicking year for Dana White and company, including a surreal trip to the White House, and few would argue that the UFC machine is as successful as ever. That said, as happy as the […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-31T14:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-31T23:06:32.158330+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13628918/daniel-farke-leeds-manager-signs-new-contract-until-the-summer-of-2029",
+      "title": "Farke signs new Leeds contract",
+      "summary": "Leeds manager Daniel Farke has signed a new deal with the club until the summer of 2029.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-31T14:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-31T23:06:32.158330+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o",
+      "title": "Farke signs new Leeds deal until 2029",
+      "summary": "Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-31T13:59:50+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-31T23:06:32.158330+00:00"
+    },
     {
       "url": "https://www.formula1.com/en/latest/article/norris-appointed-mbe-in-new-year-honours-list-for-services-to-motorsport-and-charity.4lzjOMk8xluoZzaVeAKWFe",
       "title": "Norris appointed MBE in New Year Honours list",
@@ -37,6 +357,16 @@
       "published": null,
       "priority": "LOW",
       "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/31/football-2026-england-mexico-argentina-azteca-world-cup-arsenal-premier-league",
+      "title": "From the Azteca to AI: football delivered again in 2026, if only I could remember it | Max Rushden",
+      "summary": "England beat Mexico but lost to Argentina; Cambridge were promoted but Arsenal won the Premier League, and I’ve still got my boots on It’s New Year’s Eve – definitely a day that meant more to me 30 years ago. Back then, 1996 and we’ve got tickets to the Eagle. I hope Oli’s and Clive’s fake IDs work. I’ve got a £10 note. I want my five pints of Kronenbourg before desperately failing to kiss anyone as the clock strikes midnight and proceeding to vomit in a bush or fall asleep on Parker’s Piece on the walk home. If they don’t get past the bouncers, I guess we’ll all go to the Granta. For comparison, three years ago I saw in the new year working on TalkSport. Sunday morning UK time, 10pm-00.30am Melbourne time. The studio I was broadcasting in reset my pass at midnight, so when the show finished I couldn’t get out of the building. The security man had gone for a walk and I was banging on the windows until he let me out. I then drove out of the car park into gridlocked traffic. I wanted a separate lane for people who always drive down Collins Street at half past midnight on a Sunday night. I am not one of you. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-31T13:38:59+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T23:06:32.158330+00:00"
     },
     {
       "url": "https://www.bbc.co.uk/sport/football/articles/c6gmm84yxd83o",
@@ -97,6 +427,16 @@
       "published": "2026-12-31T12:30:00+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmzxx1g2vnedo",
+      "title": "Parkinson set for LMA Hall of Fame 1,000 Club",
+      "summary": "Wrexham's Phil Parkinson is to be inducted into the League Managers Association Hall of Fame 1,000 Club after Friday's game against Bolton.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-31T12:12:49+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T23:06:32.158330+00:00"
     },
     {
       "url": "https://www.theguardian.com/football/video/2026/dec/31/liverpool-merciless-after-mings-red-and-arsenal-end-2026-on-top-football-weekly-extra-video",
@@ -1217,6 +1557,16 @@
       "published": "2026-12-30T06:00:14+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-30T13:37:06.080019+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035ykc",
+      "title": "The hidden psychology behind The Traitors' twists and betrayals",
+      "summary": "Professor Hannah Fry goes behind the scenes to reveal the science driving every dramatic curveball",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-30T06:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T23:06:32.158330+00:00"
     },
     {
       "url": "https://www.mmafighting.com/ufc/528601/josh-hokit-calls-out-podcaster-will-compton-for-wrestling-match-at-raf",
@@ -9377,6 +9727,16 @@
       "published": "2026-12-18T10:04:51+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-18T11:56:07.093713+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13622048/january-transfer-window-2027-when-does-the-window-open-and-when-is-deadline-day-for-premier-league-efl-and-more",
+      "title": "January transfer window 2027 - all you need to know ahead of opening",
+      "summary": "The 2027 January transfer window is looming and these are the key dates you need to know.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-18T10:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-31T23:06:32.158330+00:00"
     },
     {
       "url": "https://www.autosport.com/f1/news/key-ferrari-f1-engineer-matteo-togninalli-departs-maranello/10883646",
