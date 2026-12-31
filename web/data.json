@@ -1,23 +1,393 @@
 {
-  "generated_at": "2026-12-30T23:14:04.685674+00:00",
+  "generated_at": "2026-12-31T13:50:51.222356+00:00",
   "stats": {
-    "total": 4847,
+    "total": 4896,
     "categories": {
-      "football": 3269,
-      "formula1": 818,
-      "ufc": 760
+      "football": 3309,
+      "formula1": 822,
+      "ufc": 765
     },
     "priorities": {
-      "HIGH": 1545,
-      "LOW": 2766,
-      "MEDIUM": 536
+      "HIGH": 1558,
+      "LOW": 2801,
+      "MEDIUM": 537
     },
     "sources": 8,
-    "last_scan": "2026-12-30T23:14:03.199216+00:00",
+    "last_scan": "2026-12-31T13:50:49.678870+00:00",
     "last_scan_new": 49,
     "last_scan_errors": 0
   },
   "articles": [
+    {
+      "url": "https://www.formula1.com/en/latest/article/norris-appointed-mbe-in-new-year-honours-list-for-services-to-motorsport-and-charity.4lzjOMk8xluoZzaVeAKWFe",
+      "title": "Norris appointed MBE in New Year Honours list",
+      "summary": "Lando Norris has been appointed as an MBE (Member of the Order of the British Empire) for services to motorsport and charity in King Charles III’s 2027 New Year Honours list.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/why-the-winter-break-is-the-perfect-time-for-f1-bettors.21TPNthdYXlv0Vv3Dfew55",
+      "title": "Why the winter break is the perfect time for F1 bettors",
+      "summary": "We take a look at the pros and cons of F1 betting before testing takes place in February.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6gmm84yxd83o",
+      "title": "Mackay brought belief back to Blackburn",
+      "summary": "BBC Radio Lancashire's Andy Bayes reflects on the life of ex-Blackburn Rovers manager Don Mackay, who has died aged 86.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-31T13:25:23+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/31/max-dowman-signs-arsenal-contract-2029-first-professional-deal",
+      "title": "Max Dowman signs Arsenal contract to 2029 and aims to build on ‘crazy’ start",
+      "summary": "Dowman signs first professional deal on 17th birthday He says his ambition is ‘making history with the team’ Max Dowman has said he wants to make more history for Arsenal after signing his first professional contract on his 17th birthday and described his record-breaking exploits so far as “crazy”. Dowman has signed an initial deal until June 2029, with an option to extend for another two years. Under Fifa regulations, players under 18 are not permitted to sign a professional contract for longer than three years. Agreement for the deal was reached last January but it couldn’t be signed until he turned 17. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-31T13:13:57+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/rizin/528866/super-rizin-6-results-razhabali-shaidulloev-demolishes-kyoma-akimoto-joins-mvp-mma-as-21-0-featherweight-champion",
+      "title": "Super RIZIN 6 results: Razhabali Shaidulloev demolishes Kyoma Akimoto, joins MVP MMA as 21-0 featherweight champion",
+      "summary": "Razhabali Shaidulloev will join MVP MMA in 2027 as the reigning RIZIN and PFL featherweight champion, and soon-to-be officially crowned MVP MMA titleholder, after a dominating victory over Kyoma Akimoto in the main event of Super RIZIN 6 on Dec. 31. Shaidulloev put his RIZIN title on the line in his final appearance on the […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-31T13:03:01+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/528772/morning-report-dominick-cruz-says-coach-shouldnt-interfere-with-ulberg-vs-stirling-fight-get-the-fck-out-of-my-way-im-trying-to-win-a-title",
+      "title": "Morning Report | Dominick Cruz says coach shouldn’t interfere with Ulberg vs. Stirling fight: ‘Get the f*ck out of my way, I’m trying to win a title’",
+      "summary": "Dominick Cruz believes Carlos Ulberg and Navajo Stirling should control their destinies, not their coach. Ulberg currently holds the UFC light heavyweight title and Stirling emerged as a top contender this year with four knockout victories in nine months, including wins over former champions Jiri Prochazka and Jan Blachowicz. With Ulberg set to return from […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-31T13:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwr77rxdmkd0o",
+      "title": "'Make or break' - Championship transfer window preview",
+      "summary": "BBC Sport correspondents covering all 24 clubs in the Championships discuss their hopes and fears leading into the January transfer window.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-31T12:49:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13628663/devs-digest-team-of-the-season-race-heats-up-qprs-amar-sanghrajka-joins-five-uk-based-players-in-declaring-interest-to-represent-india",
+      "title": "Dev's Digest: Team of the Season race heats up",
+      "summary": "The race to feature in the British South Asians in Football Team of the Season is heating up at the halfway stage of the campaign.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-31T12:30:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/video/2026/dec/31/liverpool-merciless-after-mings-red-and-arsenal-end-2026-on-top-football-weekly-extra-video",
+      "title": "Liverpool merciless after Mings red and Arsenal end 2026 on top | Football Weekly Extra – video",
+      "summary": "Max Rushden is joined by Barry Glendenning , Lucy Ward and Seb Hutchinson to discuss the last action of 2026 Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-31T12:05:11+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo",
+      "title": "Arsenal's Dowman signs first professional contract",
+      "summary": "Max Dowman signs his first professional contract at Arsenal with the deal running until 2029.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-31T12:01:21+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o",
+      "title": "Man Utd have clicked under Pochettino - Mainoo",
+      "summary": "It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\".",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-31T12:00:37+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/how-red-bull-made-major-strides-with-its-f1-engine-without-aduo-upgrades/10885705",
+      "title": "How Red Bull made major strides with its F1 engine without ADUO upgrades",
+      "summary": "There was considerable surprise when the outcome of the first ADUO period (Additional Development and Upgrade Opportunities) filtered through the Formula 1 paddock in Monaco. It was Red Bull rather than Mercedes that had been ranked highest by the FIA – partly because only the internal combustion engine was assessed rather than the entire power unit. Toto Wolff subsequently acknowledged that ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2026-12-31T12:00:03+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13628835/max-dowman-arsenal-midfielder-signs-first-professional-contract-with-gunners-after-turning-17",
+      "title": "Dowman signs first professional Arsenal contract after turning 17",
+      "summary": "Max Dowman has signed a long-term professional contract with Arsenal after turning 17.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-31T12:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13628859/how-mauricio-pochettino-has-reawakened-marcus-rashford-and-other-man-utd-difference-makers-to-ease-relegation-fears",
+      "title": "How Pochettino has reawakened Man Utd's difference-makers",
+      "summary": "Manchester United lurching from one extreme to the other was a rather fitting end to a troubled 2026. Rock bottom on Christmas Day. Two wins and two clean sheets later, such a sudden rise up the standings is arguably just as confounding.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-31T12:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/31/marco-rose-bournemouth-premier-league-tactics",
+      "title": "Retention and rotation the challenges for Marco Rose as Bournemouth end year on a high",
+      "summary": "Tenth place a fitting reward for German coach who is juggling competitions and also aware the January window could prove disruptive At last, there is some green among the red and grey strands in Bournemouth’s festive form guide. Memories of their 11-game winning run had quickly grown distant as Marco Rose’s side struggled through a seven-match stretch without a victory. In their 2026 finale, Bournemouth bucked that troubling trend with a 2-0 win at Crystal Palace that flattered the hosts. The visitors were largely in control throughout Wednesday’s game, outshooting Palace 20-8 to lead 3.01-0.65 on the xG ledger. David Brooks provided the breakthrough before Justin Kluivert dispatched a late penalty. Bournemouth close the calendar year sitting 10th with 26 points from 18 matches. This time last year they were 15th with 23 points from 19 matches. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-31T11:38:47+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/31/womens-super-league-january-transfer-window-chelsea-manchester-city-arsenal",
+      "title": "January transfer window 2027: what every Women’s Super League club wants",
+      "summary": "From Chelsea to Charlton, the right attacking or defensive reinforcement could make or break the season All the deals from the world’s top six leagues Arsenal Arsenal’s most significant change going into the new year and January transfer window has been managerial, with Renée Slegers’s exit after a disappointing start to the season followed by the announcement of Nick Cushing’s return to the Women’s Super League as her replacement. With the club having signed eight players in the summer before struggling to make all the puzzle pieces fit, there is unlikely to be much movement. A high-quality defensive midfielder could be a hole they are looking to fill, with one eye on life after the 36-year-old Kim Little. SW Aston Villa Only Charlton and Everton have scored fewer goals than Villa, so adding a goalscorer is a must for a team who were unable to replace Kirsty Hanson last summer. Finding a stand-in for Rachel Daly, who announced in September that she was expecting her first child in March, is the priority in this window, although it is an area where lots of teams are trying to strengthen. TG Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-31T11:25:48+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/rizin/528853/super-rizin-6-results-shinya-aoki-retires-from-mma-with-dominant-victory-over-taisei-sakuraba",
+      "title": "Super RIZIN 6 results: Shinya Aoki retires from MMA with dominant victory over Taisei Sakuraba",
+      "summary": "Shinya Aoki closed his career with a dominant victory over a much younger Taisei Sakuraba at Super RIZIN 6 in Nagoya, Japan, on Dec. 31. Aoki, who retired Taisei’s father Kazushi Sakuraba on the very first RIZIN card back in 2015, entered a ring for the final time to meet “Saku Jr.” at RIZIN’s traditional […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2026-12-31T11:06:39+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/articles/cxddd927jg13o",
+      "title": "What were the most-read Scottish sport stories of 2026?",
+      "summary": "With a packed year for Scottish sport coming to an end, BBC Scotland looks back at our most-read stories of 2026.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-31T11:04:13+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo",
+      "title": "Maguire penalty award at Arsenal was incorrect - panel",
+      "summary": "Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on 2 December, the Premier League's Key Match Incidents Panel rules.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-31T10:02:13+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13626620/henrik-rydstrom-interview-hammarby-coach-talks-tactical-innovation-the-rise-of-relationism-and-his-columbus-crew-exit",
+      "title": "Innovative coach Rydstrom talks relationism tactics and why Man City are boring",
+      "summary": "Henrik Rydstrom was one game away from pulling off a dramatic title win in Sweden. Eleven points behind when appointed in June, victory on the final day would have been enough for Hammarby to become champions for the first time in 25 years.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-31T10:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6899g1g44zpo",
+      "title": "Oxford appoint Appleton as interim head coach",
+      "summary": "Oxford United appoint former boss Michael Appleton as their interim head coach.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-31T09:37:39+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13628846/myles-lewis-skelly-arsenal-boss-mikel-arteta-will-not-let-england-midfielder-go-in-january-despite-lack-of-action",
+      "title": "'He's part of my plans' - Arteta will not let Lewis-Skelly leave Arsenal",
+      "summary": "Mikel Arteta has defiantly said Myles Lewis-Skelly will not be sold despite leaving the England international out of his squad for a third consecutive match as Arsenal won 2-1 at Fulham.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-31T09:25:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/31/stoke-rule-out-promotion-womens-team-wsl2-billionaire-owner",
+      "title": "Title-chasing Stoke City rule out promotion to WSL2 under billionaire owner",
+      "summary": "Reasons cited include stadiums and training pitches Women’s team get £1m a year from John Coates and club Stoke City say their women’s team will not apply for promotion to Women’s Super League 2, despite sitting third in tier three at the halfway stage of the season. Steph Wakelin, the club’s women and girls’ performance director, gave a number of reasons in an in-house interview , including stadiums, availability of pitches at their training ground and what she called a “massive jump” in staffing and operational requirements. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-31T09:24:54+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqy00xgp9l0zo",
+      "title": "Hibs' Elding linked with Bologna - gossip",
+      "summary": "Hibs forward linked with Italian club as Scottish Premiership clubs agree new TV deal.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-31T09:18:11+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13628842/liverpool-come-from-behind-to-win-at-aston-villa-but-jamie-carragher-still-concerned-about-andoni-iraolas-side",
+      "title": "'Not acceptable' - Carra critical of Liverpool despite comeback at Villa",
+      "summary": "Jamie Carragher says he is still worried about Liverpool despite their 5-2 comeback win at Aston Villa .",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-31T09:10:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo",
+      "title": "Transfer sagas and wonder kids - young players to watch in 2027",
+      "summary": "From wonder kids to transfer sagas, BBC Sport takes a look at the young players to keep an eye on in 2027.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-31T08:05:56+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/31/back-of-the-net-can-you-identify-these-football-moments-from-behind-the-goal-quiz",
+      "title": "Back of the net: can you identify these football moments from behind the goal? – quiz",
+      "summary": "Test your recall of memorable goals (and near misses) with our picture quiz Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-31T08:00:46+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckreejrzrrnzo",
+      "title": "Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights",
+      "summary": "What a year of football 2026 has been. We have asked BBC pundits for their highlights of the past 12 months.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-31T07:56:20+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants",
+      "title": "January transfer window 2027: what every Premier League club wants",
+      "summary": "A teenage EFL forward, Real Madrid striker and 6ft 9in goalkeeper feature in our look at who could come and go Transfer window: all the deals from Europe’s top five leagues It was a surprise when Mikel Arteta decided against bringing in an extra attacker in the summer after the departures of Gabriel Martinelli, Leandro Trossard and Gabriel Jesus, and recent performances have suggested Arsenal need something different. They are targeting Antonio Nusa but the Norway forward will not come cheap: RB Leipzig value him at €100m (£83.5m) and have said he won’t be sold in January . Arsenal have also been linked with Brentford’s Kevin Schade and Alphadjo Cisse of Milan. Arteta has insisted the club will only sign players who improve his squad. Rekindling their interest in Vinícius Júnior seems unlikely despite the Brazilian being out of favour at Real Madrid. Martín Zubimendi is one to watch given the Spain midfielder has rarely featured this season and has interest from La Liga clubs. Ed Aarons Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-31T07:00:46+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/12433/13627820/sport-in-2027-premier-league-f1-ryder-cup-rugby-world-cup-the-ashes-pdc-darts-super-league-and-more",
+      "title": "What unmissable sporting moments are coming up in 2027?",
+      "summary": "2027 promises to be one of the biggest sporting years yet! Can Team Europe defend the Ryder Cup, will Arsenal win back-to-back Premier Legue titles, and who will be crowned Formula 1 World Champion? Here are the top storylines to follow…",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2026-12-31T07:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwn77gzr7g45o",
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-31T06:29:03+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo",
+      "title": "A sliding-doors moment - so will the real Liverpool now stand up?",
+      "summary": "Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-31T00:58:09+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/santiago-luna-embracing-ups-and-downs",
+      "title": "Santiago Luna | Embracing The Ups And Downs",
+      "summary": "Promising Bantamweight Prospect Santiago Luna Talks Impact Of First Career Loss, Big Win Over Aleksandre Topuria, Readiness To Fight His Way To The Top Of the Division One-By-One Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-31T00:12:24+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmq55wzx0vgyo",
+      "title": "Who has made Troy's Premier League team of the week?",
+      "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-31T00:09:06+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo",
+      "title": "Why Man Utd's January agenda hangs on Rashford's future",
+      "summary": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-31T00:08:49+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cwr7788rl9llo",
+      "title": "Coventry can't afford defensive errors - Warnock",
+      "summary": "Match of the Day pundit Stephen Warnock highlights \"error after error\" in the Coventry City defence as Frank Lampard's side suffer a 3-1 home defeat to Brentford in the Premier League.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-31T00:08:36+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo",
+      "title": "Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre red card",
+      "summary": "Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances at Ibrox on Wednesday, but was he a victim of miscommunication?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-31T00:06:24+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
     {
       "url": "https://www.bbc.co.uk/iplayer/episode/m0035zxm",
       "title": "Match of the Day: Premier League highlights",
@@ -27,6 +397,116 @@
       "published": "2026-12-31T00:06:04+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13628796/rangers-vs-dundee-confusion-at-ibrox-dundee-goalkeeper-owen-goodman-dismissed-after-drop-ball-incident",
+      "title": "Confusion at Ibrox! Dundee goalkeeper dismissed after drop-ball incident!",
+      "summary": "Dundee's goalkeeper Owen Goodman was dismissed after this drop-ball incident in the game against Rangers.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-31T00:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o",
+      "title": "How Alisson and Nyoni inspired Liverpool's comeback win over Villa",
+      "summary": "Match of the Day pundits Joe Hart and Stephen Warnock praise Alisson's \"never give up\" mentality and Trey Nyoni's ability to \"learn on the job\" as the duo inspire Liverpool to come from two goals down to beat Aston Villa 5-2 at Villa Park in the Premier League.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-30T23:59:26+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo",
+      "title": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
+      "summary": "The Premier League is done for 2026 - but what would a league table for the calendar year look like?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-30T23:56:42+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo",
+      "title": "Man Utd starting to play like a Pochettino team - Hart",
+      "summary": "Match of the Day pundit Joe Hart believes Manchester United are starting to implement Mauricio Pochettino's style of play, highlighting their running and pressing in the 2-0 win over Sunderland at Old Trafford.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-30T23:56:18+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cjdxxnq7k22qo",
+      "title": "How Arsenal keep finding different ways to win",
+      "summary": "Match of the Day pundit Stephen Warnock breaks down how Arsenal keep finding different ways to win in the Premier League, including in their 2-1 victory over Fulham at Craven Cottage.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-30T23:55:58+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2026/dec/30/marcus-rashford-bruno-fernandes-mauricio-pochettino-manchester-united-sunderland",
+      "title": "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United",
+      "summary": "Forward breaks deadlock in 2-0 win over Sunderland Pochettino insists wins will not alter transfer policy Bruno Fernandes said that Marcus Rashford always plays with joy after the forward scored the early opener in Manchester United’s 2-0 win against Sunderland on Wednesday at Old Trafford that lifted Mauricio Pochettino’s team to 15th place in the Premier League. It was Rashford’s second goal in consecutive matches, as United returned two Premier League victories in a row for the first time this season. The 29-year-old forward then set up Fernandes for the second goal; in United’s past four matches Rashford has now scored twice and registered three assists. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2026-12-30T23:54:39+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/youssef-zalal-aching-chance-compete",
+      "title": "Youssef Zalal Aching For A Chance To Compete",
+      "summary": "Ranked Featherweight Youssef Zalal Talks Impactful 2026, Struggles To Secure A Fight, And His Goals For 2027 And Beyond Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2026-12-30T23:47:49+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo",
+      "title": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
+      "summary": "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\".",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-30T23:45:38+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/c3x225gggg2ro",
+      "title": "'I don't agree' - VAR frustrates Emery after Mings red card",
+      "summary": "Aston Villa manager Unai Emery bemoans the role of VAR after Tyrone Mings is sent off in the first half of their 5-2 defeat to Liverpool in the Premier League.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-30T23:32:50+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sounds/play/p0pwqjvv",
+      "title": "Man Utd beat Sunderland for back-to-back wins",
+      "summary": "Arsenal go six points clear & Liverpool produce stunning comeback",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-30T23:23:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/ck244317813zo",
+      "title": "'I was furious' - Jaissle criticises fourth official over throw-in decision",
+      "summary": "Newcastle United head coach Matthias Jaissle believes the fourth official made the \"wrong\" decision not to award his side a throw-in, with play continuing before Dan Burn was sent off for a high challenge on Nottingham Forest's Ryan Yates in the third minute of added time.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-30T23:15:21+00:00",
+      "priority": "HIGH",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
     },
     {
       "url": "https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o",
@@ -47,6 +527,16 @@
       "published": "2026-12-30T23:08:07+00:00",
       "priority": "LOW",
       "first_seen": "2026-12-30T23:14:03.199216+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13626519/premier-league-hits-and-misses-marcus-rashford-emerges-as-mauricio-pochettinos-main-man",
+      "title": "Hits and misses: Rashford emerges as Poch's main man",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-12-30T23:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2026-12-31T13:50:49.678870+00:00"
     },
     {
       "url": "https://www.skysports.com/watch/video/13628795/aston-villa-2-5-liverpool-premier-league-highlights",
