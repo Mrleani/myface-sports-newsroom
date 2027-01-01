@@ -1,23 +1,243 @@
 {
-  "generated_at": "2026-12-31T23:06:33.361515+00:00",
+  "generated_at": "2027-01-01T14:26:59.969837+00:00",
   "stats": {
-    "total": 4932,
+    "total": 4954,
     "categories": {
-      "football": 3335,
-      "formula1": 823,
-      "ufc": 774
+      "football": 3351,
+      "formula1": 827,
+      "ufc": 776
     },
     "priorities": {
-      "HIGH": 1573,
-      "LOW": 2819,
-      "MEDIUM": 540
+      "HIGH": 1580,
+      "LOW": 2833,
+      "MEDIUM": 541
     },
     "sources": 8,
-    "last_scan": "2026-12-31T23:06:32.158330+00:00",
-    "last_scan_new": 36,
+    "last_scan": "2027-01-01T14:26:58.576762+00:00",
+    "last_scan_new": 22,
     "last_scan_errors": 0
   },
   "articles": [
+    {
+      "url": "https://www.formula1.com/en/latest/article/lawrence-barrettos-5-bold-predictions-for-the-2027-season.4yfR2wuVaUifHgEl5qG3Xl",
+      "title": "Lawrence Barretto’s 5 bold predictions for the 2027 season",
+      "summary": "Ahead of the 2027 campaign, F1.com's Lawrence Barretto shares his five bold predictions for the season ahead.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2027-01-01T14:26:58.576762+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/perez-really-happy-with-return-to-f1-as-he-evaluates-promising-first-season-at-cadillac.2l8x4W2azgpzq2lC7BH52r",
+      "title": "Perez evaluates the success of his return to F1 with Cadillac",
+      "summary": "Sergio Perez has assessed the highs and lows of his return to the grid with newcomers Cadillac.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2027-01-01T14:26:58.576762+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo",
+      "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
+      "summary": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2027-01-01T14:09:28+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2027-01-01T14:26:58.576762+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
+      "title": "Millwall v Wolves, transfer window opens, Gabriel ‘fulfilling dream’ at Madrid: football news – live",
+      "summary": "⚽ Happy new year! Get all the latest news and updates ⚽ Today’s fixtures | Tables | And you can email Michael January is an expensive time to buy , unless you’re shopping at Debenhams, and these 10 players won’t come cheap: Tributes have been paid to Steve Stacey, the first footballer of African-American heritage to play professionally in England, after he passed away at the age of 82. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2027-01-01T14:02:25+00:00",
+      "priority": "HIGH",
+      "first_seen": "2027-01-01T14:26:58.576762+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2027/jan/01/pochettino-thanks-pogba-for-defence-of-manchester-united-squad-from-pundit-barbs",
+      "title": "Pochettino thanks Pogba for defence of Manchester United squad from pundit barbs",
+      "summary": "Frenchman says former United players ‘killing’ the side Pochettino: ‘The team really appreciate the support’ Mauricio Pochettino has thanked Paul Pogba for his defence of Manchester United’s squad from the criticism of Roy Keane, Gary Neville and other prominent former players, who the Frenchman believes are “killing” the side. Pogba, who made 233 United appearances in two spells between 2011 and 2022, feels the opinions of Keane and Neville, who captained the team, can affect team performance. He said this week: “When I was playing and I could hear Roy Keane and all the guys … We respect you, we see you as legends, and when we see you guys talking about the club and killing the players, it killed us.” Pogba said the players “give their best” to deliver success. “Let’s not be hard,” he said. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2027-01-01T14:00:21+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-01T14:26:58.576762+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/528952/2026-all-violence-team-who-were-the-most-dangerous-fighters-in-each-weight-class-this-year",
+      "title": "2026 All-Violence Team: Who were the most dangerous fighters in each weight class this year?",
+      "summary": "Another year in MMA has come and gone, and while the biggest trophies have already been handed out, one final honor must be bestowed: the 2026 All-Violence Team. A concept first pioneered by the late, great Jordan Breen, who passed away last year, for Sherdog over 15 years ago, I’ve done my own version of […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2027-01-01T14:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-01T14:26:58.576762+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxp88d34lpgqo",
+      "title": "Charlton sign former Brighton winger March",
+      "summary": "Charlton Athletic sign former Brighton winger Solly March on a short-term deal.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2027-01-01T13:16:30+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-01T14:26:58.576762+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2027/jan/01/premier-league-news-enzo-maresca-goalkeeper-manchester-city-xabi-alonso-fantasy-football-ban-chelsea",
+      "title": "Premier League news: Maresca to make late keeper call, Alonso on fantasy football ban",
+      "summary": "Manchester City’s head coach claims he will decide whether to recall Donnarumma after Saturday’s training Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2027-01-01T13:00:19+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-01T14:26:58.576762+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o",
+      "title": "We discussed following legends - Maresca on Moyes chat",
+      "summary": "Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is \"very difficult to do better\" than predecessor Pep Guardiola.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2027-01-01T12:50:54+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-01T14:26:58.576762+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13629076/millwall-open-scoring-with-stunner-against-wolves",
+      "title": "What a goal! Millwall open scoring with stunner vs Wolves",
+      "summary": "Mathis Servais opens the scoring for Millwall in the Championship game against Wolves.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2027-01-01T12:48:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2027-01-01T14:26:58.576762+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2027/jan/01/guardian-footballer-of-the-year-vozinha-cape-verde-colo-colo-interview",
+      "title": "Guardian Footballer of the Year Vozinha: ‘I always felt I would make it one day’",
+      "summary": "The Cape Verde goalkeeper looks back on achieving worldwide fame at the World Cup after more than 20 years of hard work The Guardian Footballer of the Year is an award given to a player who has done something remarkable, whether by overcoming adversity, helping others or setting a sporting example by acting with exceptional honesty. Spain are putting pressure on Cape Verde in their opening game of the 2026 World Cup. The clock is ticking towards the 47th minute of the first half and Aymeric Laporte is certain he is about to give Spain the lead after directing his header towards the far post. It seems impossible to stop. But, then, across the goal scampers a 40-year-old goalkeeper who produces a finger-top save to deny the centre-back. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2027-01-01T12:00:18+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-01T14:26:58.576762+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/millwall-vs-wolverhampton-wanderers/live/560791",
+      "title": "Servais at the double as Millwall beat Wolves LIVE!",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2027-01-01T12:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-01T14:26:58.576762+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwm225yv557eo",
+      "title": "All done deals from January 2027",
+      "summary": "Check out the significant signings and departures in the Premier League, Scottish Premiership, EFL and Women's Super League.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2027-01-01T11:35:03+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-01T14:26:58.576762+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2027/jan/01/steve-stacey-first-african-american-heritage-footballer-to-play-in-england-dies",
+      "title": "Steve Stacey, first footballer of African-American heritage to play in the UK, dies aged 82",
+      "summary": "The son of a black GI soldier was born in Bristol Defender played 119 times for Wrexham in the 1960s Tributes have been paid to Steve Stacey, the first footballer of African-American heritage to play professionally in UK, after he passed away at the age of 82. Stacey, the son of a black GI soldier, was born in Bristol and played for a number of clubs including Bristol City, Wrexham and Ipswich. The defender made the first of 119 Wrexham appearances in February 1966. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2027-01-01T11:33:45+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-01T14:26:58.576762+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o",
+      "title": "The surprise contenders in Europe's top leagues",
+      "summary": "Lazio, Paris FC, Bayer Leverkusen and Sevilla are hunting titles or Champions League places, but some would say they are overperformers. Will they keep it going into 2027?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2027-01-01T09:50:10+00:00",
+      "priority": "HIGH",
+      "first_seen": "2027-01-01T14:26:58.576762+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/the-dream-max-verstappen-shared-with-dietrich-mateschitz-and-why-he-may-never-drive-for-ferrari/10885820",
+      "title": "Verstappen on the dream he shared with Mateschitz and why he may never drive for Ferrari",
+      "summary": "While Max Verstappen seriously considered walking away from Formula 1 on several occasions during the opening months of 2026 – something he spoke openly about in an exclusive interview with Autosport – the eventual outcome proved to be considerably more positive, including for F1 as a whole. Ahead of his final home race at Zandvoort, Verstappen announced a contract extension with Red Bull ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2027-01-01T09:12:13+00:00",
+      "priority": "HIGH",
+      "first_seen": "2027-01-01T14:26:58.576762+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cknvv58z779mo",
+      "title": "Which striker is top priority? FPL gameweek 19 dilemmas",
+      "summary": "BBC Sport FPL expert Holly Shand looks at some of the biggest dilemmas facing Fantasy Premier League managers heading into gameweek 19.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2027-01-01T08:50:27+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-01T14:26:58.576762+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqgmm8ljjz2xo",
+      "title": "The key player who never gets Wrexham headlines",
+      "summary": "Ben Whiteman loving life as one of Wrexham's most-selected players this season.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2027-01-01T08:25:39+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-01T14:26:58.576762+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/f1/news/12433/13625328/f1-2027-car-and-livery-launch-dates-and-schedule-for-new-formula-1-season-including-f1-the-show-in-milan",
+      "title": "When are F1 teams launching 2027 cars and liveries?",
+      "summary": "Keep up with all the latest confirmed dates for Formula 1 pre-season when teams will reveal their new cars and liveries for the 2027 campaign.",
+      "category": "formula1",
+      "source": "Sky Sports F1",
+      "published": "2027-01-01T07:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2027-01-01T14:26:58.576762+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2027/jan/01/football-transfer-rumours-manchester-united-jarrell-quansah-john-stones",
+      "title": "Football transfer rumours: Manchester United to move for Quansah or Stones?",
+      "summary": "Today’s rumours will take a cup o’ kindness yet Transfer window: all the deals from Europe’s top five leagues Goodbye 2026, hello 2027 – and what a year it’s shaping up to be. Snow storms, mog battles and the hollowing out of human society are all on the early agenda, as is the return of the transfer window, here to light up our January. That means the humble Mill is back too, and we’ll start with our favourite grist providers, Manchester United . It seems home wins over Nottingham Forest and Sunderland weren’t quite enough to convince Mauricio Pochettino that his squad doesn’t need major investment this month. United’s shortlist includes Igor Matanovic , whose goals are leading Freiburg’s title charge. Sadly for Poch – and Freiburg’s title charge – Bayern Munich are also interested in the Croatia striker. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2027-01-01T00:00:05+00:00",
+      "priority": "HIGH",
+      "first_seen": "2027-01-01T14:26:58.576762+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2027/jan/01/premier-league-10-things-to-look-out-for-this-weekend",
+      "title": "Premier League: 10 things to look out for this weekend",
+      "summary": "Gross is still the key man for Brighton, Arsenal eye a rare clean sheet and Arbeloa could be pushed closer to the exit Latest table | Top scorers | Follow us on TikTok too Victory at Elland Road on Friday night would propel Leeds into the top four on goal difference, simultaneously deepening Everton’s relegation fears and bolstering hopes of West Yorkshire hosting European football for the first time in 25 years. “I’ll keep playing Europe down,” says the Leeds manager, Daniel Farke. “There’s many steps still to do. I’m realistic and not naive. But it’s been an amazing 2026 and it’s important to enjoy and value it a bit before we go full steam into the new Year.” While Farke describes his prolific former Everton centre-forward Dominic Calvert-Lewin as “red hot” , many fans are boiling up about the difficulties of getting to Elland Road for an 8pm New Year’s Day kick-off featuring an absence of public transport before and after the final whistle. With all local car parks sold out, taxi drivers seem set to make a killing on a night when Everton’s manager can only hope his team will spare him from chants of “taxi for Moyes”. Louise Taylor Leeds v Everton, Friday 8pm (all times GMT) Bri",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2027-01-01T00:00:05+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-01T14:26:58.576762+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/raf-wrestling/528883/breakout-star-saba-lazishvili-faces-rizin-champ-danny-sabatello-at-raf-18",
+      "title": "Breakout star Saba Lazishvili faces RIZIN champ Danny Sabatello at RAF 18",
+      "summary": "Saba Lazishvili return to the Real American Freestyle mat is officially set. The promotion announced on Thursday that one of the top breakout stars of 2026 faces current RIZIN champ Danny Sabatello at RAF 18. The event takes place Feb. 13 at the Save Mart Center in Fresno, Calif., and streams exclusively on FOX Nation […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2027-01-01T00:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2027-01-01T14:26:58.576762+00:00"
+    },
     {
       "url": "https://www.theguardian.com/football/2026/dec/31/fleetwood-town-terminate-harrison-neals-contract-over-non-football-incident",
       "title": "Fleetwood Town terminate Harrison Neal’s contract over ‘non-football incident’",
