@@ -1,23 +1,313 @@
 {
-  "generated_at": "2027-01-01T14:26:59.969837+00:00",
+  "generated_at": "2027-01-01T23:12:59.144549+00:00",
   "stats": {
-    "total": 4954,
+    "total": 4984,
     "categories": {
-      "football": 3351,
-      "formula1": 827,
-      "ufc": 776
+      "football": 3370,
+      "formula1": 828,
+      "ufc": 786
     },
     "priorities": {
-      "HIGH": 1580,
-      "LOW": 2833,
-      "MEDIUM": 541
+      "HIGH": 1590,
+      "LOW": 2851,
+      "MEDIUM": 543
     },
     "sources": 8,
-    "last_scan": "2027-01-01T14:26:58.576762+00:00",
-    "last_scan_new": 22,
+    "last_scan": "2027-01-01T23:12:57.171471+00:00",
+    "last_scan_new": 30,
     "last_scan_errors": 0
   },
   "articles": [
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no",
+      "title": "My family received death threats - Calvert-Lewin",
+      "summary": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2027-01-01T23:00:55+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-01T23:12:57.171471+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/c63rrle3dwq8o",
+      "title": "Everton have been in more difficult positions before - Moyes",
+      "summary": "Everton manager David Moyes maintains his club have a fighting chance of staying in the Premier League, believing both himself and Everton have overcome tougher positions in the past.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2027-01-01T22:55:23+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-01T23:12:57.171471+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o",
+      "title": "I'm happy to have Calvert-Lewin - Farke",
+      "summary": "Leeds United manager Daniel Farke praises the performance of Dominic Calvert-Lewin, who scored and assisted in a win against the striker's former club Everton.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2027-01-01T22:46:49+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-01T23:12:57.171471+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o",
+      "title": "Leeds beat struggling Everton to jump into top four",
+      "summary": "Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2027-01-01T22:39:12+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-01T23:12:57.171471+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13628882/bukayo-saka-arsenal-boss-mikel-arteta-reveals-england-forward-could-return-from-injury-against-ipswich-on-saturday",
+      "title": "Arteta: Saka closing in on Arsenal return against Ipswich",
+      "summary": "Arsenal forward Bukayo Saka could return from injury when the Gunners face Ipswich on Saturday, according to manager Mikel Arteta.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2027-01-01T22:30:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2027-01-01T23:12:57.171471+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats",
+      "title": "Calvert-Lewin: Scoring against Everton was about more than football",
+      "summary": "Leeds striker Dominic Calvert-Lewin said his goal against former club Everton was about \"more than football\" after revealing the emotional toll of receiving death threats in the wake of his Toffees' exit.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2027-01-01T22:17:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-01T23:12:57.171471+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13629206/man-utd-open-talks-with-paris-fc-to-sign-defender-mohamed-sylla-with-psg-also-interested-paper-talk",
+      "title": "Papers: Man Utd open talks for defender amid PSG interest",
+      "summary": "The top stories and transfer rumours from Saturday's newspapers...",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2027-01-01T22:15:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2027-01-01T23:12:57.171471+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13629236/leeds-united-3-1-everton-premier-league-highlights",
+      "title": "Leeds dominate Everton as Calvert-Lewin haunts former side",
+      "summary": "FREE TO WATCH: Highlights from the Premier League match between Leeds and Everton.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2027-01-01T22:04:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-01T23:12:57.171471+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2027/jan/01/everton-leeds-premier-league-match-report",
+      "title": "Calvert-Lewin haunts Everton to move Leeds up to fourth and boost European push",
+      "summary": "Leeds’s push for European football continued at pace with another statement victory, as they began the new year with a comfortable win over an Everton side whose winless run in the league has now stretched to nine matches. Daniel Farke’s side enjoyed a transformative 2026, and 2027 could be even better on this evidence. This time 12 months ago, they were embroiled in a relegation battle before pulling away to safety thanks to a fantastic second half of the season. That momentum has rolled into this campaign, with Leeds now looking like bona fide European football contenders with their high-energy and aggressive style under the German. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2027-01-01T22:03:05+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-01T23:12:57.171471+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/528740/justin-gaethje-doesnt-think-winning-ufc-title-in-2020-would-have-been-a-good-thing",
+      "title": "Justin Gaethje doesn’t think winning UFC title in 2020 ‘would have been a good thing’",
+      "summary": "Justin Gaethje took a long, winding road to the top of the UFC, and he’s grateful for every bump along the way. This past June, in the main event of a historic UFC White House card, Gaethje put the exclamation point an an already all-time great career by handing Ilia Topuria his first defeat to […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2027-01-01T22:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-01T23:12:57.171471+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/leeds-united-vs-everton/report/559629",
+      "title": "Calvert-Lewin shines as Leeds beat Everton on poor night for Pickford",
+      "summary": "Dominic Calvert-Lewin shone against his former club as Leeds comfortably beat Everton 3-1 on a night when Jordan Pickford showed why he is behind England team-mate James Trafford in the goalkeeper pecking order.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2027-01-01T22:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-01T23:12:57.171471+00:00"
+    },
+    {
+      "url": "https://www.ufc.com/news/the-10-lets-get-it-started",
+      "title": "The 10 | Let’s Get It Started!",
+      "summary": "Highlighting The Most Interesting Fights To Open The Year Inside The Octagon Read the Full Article Here",
+      "category": "ufc",
+      "source": "UFC Official",
+      "published": "2027-01-01T20:22:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-01T23:12:57.171471+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po",
+      "title": "Man Utd's Quansah interest dismissed - Saturday's gossip",
+      "summary": "England defender Jarell Quansah is on Manchester United's radar, Rayan Ait-Nouri is set to leave Manchester City and Harvey Elliott could move to Hull.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2027-01-01T20:17:58+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-01T23:12:57.171471+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/528623/arman-tsarukyan-says-usman-nurmagomedov-is-still-a-long-way-from-fighting-him-nurmagomedov-responds",
+      "title": "Arman Tsarukyan says Usman Nurmagomedov is ‘still a long way’ from fighting him; Nurmagomedov responds",
+      "summary": "Arman Tsarukyan isn’t thinking about Usman Nurmagomedov. Heading into 2027, one of MMA’s biggest questions is who will fight for the UFC lightweight title next. Current champion Justin Gaethje is contemplating retirement, and if he doesn’t, it’s up in the air who will fight Gaethje, with Arman Tsarukyan and featherweight champion Alexander Volkanovski as the […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2027-01-01T20:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2027-01-01T23:12:57.171471+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/burnley-vs-sheffield-united/report/560788",
+      "title": "Burnley match 2026 home win total with New Year's Day fightback",
+      "summary": "Burnley began the new year with a dramatic comeback from two goals down to beat Sheffield United 4-2.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2027-01-01T19:20:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-01T23:12:57.171471+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no",
+      "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
+      "summary": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2027-01-01T19:08:26+00:00",
+      "priority": "HIGH",
+      "first_seen": "2027-01-01T23:12:57.171471+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/529011/video-conor-mcgregor-quotes-famous-jerry-maguire-line-in-unhinged-new-years-eve-speech",
+      "title": "Video: Conor McGregor quotes famous ‘Jerry Maguire’ line in unhinged New Year’s Eve speech",
+      "summary": "Conor McGregor is carrying the same energy as always heading into 2027. Despite a disappointing return to action this year, McGregor was bristling with optimism on New Year’s Eve, which he celebrated at Black Forge Inn pub in Dublin, Ireland. Among those in attendance was Academy Award-winning actor Cuba Gooding Jr., and McGregor quoted Gooding’s […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2027-01-01T19:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-01T23:12:57.171471+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/529074/veteran-referee-larry-landless-dies-at-62-tributes-pour-in-from-mma-community",
+      "title": "Veteran referee Larry Landless dies at 62, tributes pour in from MMA community",
+      "summary": "Veteran referee and martial artist Larry Landless has died at the age of 62. Landless passed away following a long battle with cancer. His longtime friend and former PFL official Greg Savage announced the sad news on social media. “Very sad news today,” Savage wrote. “My friend Larry Landless, a true MMA pioneer who reffed […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2027-01-01T18:19:10+00:00",
+      "priority": "HIGH",
+      "first_seen": "2027-01-01T23:12:57.171471+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/527424/anything-but-fighting-malcolm-wellmaker-loves-batman-the-animated-series-dcau-anime",
+      "title": "Anything but fighting: Malcolm Wellmaker loves Batman: The Animated Series, DCAU, anime",
+      "summary": "LAS VEGAS — UFC bantamweight Malcolm Wellmaker returns to Anything But Fighting with José Youngs to reveal his new love of Batman: The Animated Series, the DC Animated Universe, and update fans on his anime fandom. Wellmaker (10-4) most recently dropped a split decision to John Yannis at UFC 335 in Las Vegas. The two […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2027-01-01T18:00:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2027-01-01T23:12:57.171471+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2027/jan/01/championship-roundup-millwall-wolves-middlesbrough-southampton-west-ham",
+      "title": "Championship roundup: Middlesbrough tighten grip at top with 7-1 mauling of Preston",
+      "summary": "West Brom defeat Stoke and leapfrog them to second Burnley come from two down to beat Sheffield United Middlesbrough strengthened their position at the top of the Championship table as they thrashed Preston 7-1 to claim their biggest victory under Kim Hellberg. The Teessiders were in imperious form as they scored four goals before the break, with Aidan Morris claiming a double and Tommy Conway and Amario Cozier-Duberry also finding the net. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2027-01-01T17:53:33+00:00",
+      "priority": "HIGH",
+      "first_seen": "2027-01-01T23:12:57.171471+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/mvp-mma/528995/mvp-mma-executive-nakisa-bidarian-releases-statement-after-mass-fighter-releases",
+      "title": "MVP MMA executive Nakisa Bidarian releases statement after mass fighter releases",
+      "summary": "MVP MMA has reportedly released hundreds of fighters from its roster and executive Nakisa Bidarian is now responding to the widespread criticism to the news. On Friday, Bidarian released a statement defending the promotion’s decision to cull the roster, calling its current business model “not sustainable” after merging with PFL this past July. See Bidarian’s […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2027-01-01T17:16:26+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2027-01-01T23:12:57.171471+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2027/jan/01/bristol-city-west-ham-championship-match-report",
+      "title": "Aaron Ramsey’s Bristol City reign starts with painful late defeat to West Ham",
+      "summary": "The Three Lions pub in Bedminster, a mile down the road from Ashton Gate, has made a habit of welcoming new managers to the city and this week it was no different. Outside, a colourful pop-art poster depicts Aaron Ramsey as a superhero, red cape soaring through the air. Leaning into the West Country thing, the establishment has christened him Ciderman. Bristol City require a saviour to maintain their Championship status and the early signs, chiefly a swarming second-half performance, were positive despite Ramsey’s first game ending in defeat. West Ham, a team belatedly on the up under Scott Parker, rise to sixth but the hosts were the better side after the break, only for the substitute Mohamadou Kanté to strike late on. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2027-01-01T17:10:35+00:00",
+      "priority": "HIGH",
+      "first_seen": "2027-01-01T23:12:57.171471+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2027/jan/01/premier-league-team-news-predicted-lineups-for-the-weekend-action",
+      "title": "Premier League team news: predicted lineups for the weekend action",
+      "summary": "It’s top versus bottom as Arsenal host Ipswich while Manchester United bid for a third straight win at Brighton Saturday 12.30pm TNT Sports 1 Venue Amex Stadium Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2027-01-01T17:06:44+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-01T23:12:57.171471+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/529025/max-holloway-targets-diego-lopes-and-bmf-title-in-early-2027",
+      "title": "Max Holloway targets Diego Lopes and BMF title in early 2027",
+      "summary": "Max Holloway is letting Diego Lopes know that he’s down to scrap. Lopes closed out 2026 in style, scoring a hellacious 58-second knockout over Charles Oliveira in the main event of UFC 335 to claim the “BMF” title and establish himself as a contender at 155 and 145 pounds. Afterwards, he named Holloway as his […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2027-01-01T17:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-01T23:12:57.171471+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/fia-2027-f1-tweaks-will-make-noticeable-difference/10885891",
+      "title": "FIA: 2027 F1 tweaks will make \"noticeable difference\"",
+      "summary": "Formula 1's powertrain tweaks for 2027 will make a \"noticeable difference\" based on early driver feedback, says the FIA's single-seater director Nikolas Tombazis, who expects teams to find over 40bhp over the winter with the updated regulations. The dominance of battery charge in the early rounds of 2026 prompted the FIA to make a series of tweaks, ultimately in three stages: emergency changes ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2027-01-01T16:59:22+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-01T23:12:57.171471+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o",
+      "title": "Eyeing top six & facing relegation at same time - the Premiership paradox",
+      "summary": "New year, new hope and dreams, but the same enjoyably chaotic Scottish Premiership.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2027-01-01T16:52:59+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-01T23:12:57.171471+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2027/jan/01/arthur-sales-mamelodi-sundowns-dies-aged-24-training-collision-head-injury-brazilian-forward",
+      "title": "Arthur Sales, Mamelodi Sundowns’ Brazilian forward, dies aged 24 after training collision",
+      "summary": "South African club ‘deeply saddened’ after player dies of head injury sustained on 19 December The Brazilian forward Arthur Sales has died at the age of 24 after sustaining a head injury in training with his South African club Mamelodi Sundowns. Sales, who previously played in Brazil, Belgium and Portugal, was part of the Sundowns team that lost to Paris Saint-Germain in the Intercontinental Cup final in Qatar on 16 December. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2027-01-01T16:51:59+00:00",
+      "priority": "HIGH",
+      "first_seen": "2027-01-01T23:12:57.171471+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/raf-wrestling/528888/id-be-crucified-aljamain-sterling-reacts-to-ufc-champ-islam-makhachevs-raf-debut-set-for-week-before-interim-title-fight",
+      "title": "‘I’d be crucified’: Aljamain Sterling reacts to UFC champ Islam Makhachev’s RAF debut set for week before interim title fight",
+      "summary": "Aljamain Sterling understands how Islam Makhachev is approaching the back end of his career, but he also gets why fans are lashing out at the welterweight champion. On Wednesday, RAF announced that the originally slated RAF 17 main event between Arman Tsarukyan and Henry Cejudo is being postponed—which Tsarukyan said was due to “UFC obligations”—and […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2027-01-01T16:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2027-01-01T23:12:57.171471+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/mvp-mma/528960/video-a-j-mckee-finds-out-from-kick-stream-hes-been-cut-from-pfl-after-mvp-transition-teases-move-to-ufc",
+      "title": "Video: A.J. McKee finds out from Kick stream he’s been cut from PFL after MVP transition, teases move to UFC",
+      "summary": "AJ McKee did not see this coming. On Thursday, MVP announced that it was “reshaping” the PFL roster heading into 2027 as the promotion intended to pursue a new vision. Practically, what that meant was releasing several fighters from their promotional contracts, among them former Bellator featherweight champion A.J. McKee, who got the news while […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2027-01-01T15:00:00+00:00",
+      "priority": "HIGH",
+      "first_seen": "2027-01-01T23:12:57.171471+00:00"
+    },
     {
       "url": "https://www.formula1.com/en/latest/article/lawrence-barrettos-5-bold-predictions-for-the-2027-season.4yfR2wuVaUifHgEl5qG3Xl",
       "title": "Lawrence Barretto’s 5 bold predictions for the 2027 season",
@@ -347,6 +637,16 @@
       "published": "2026-12-31T19:07:30+00:00",
       "priority": "HIGH",
       "first_seen": "2026-12-31T23:06:32.158330+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/iplayer/episode/m003621b",
+      "title": "When Scotland Met Boston",
+      "summary": "Tartan Army tales from the World Cup. Cheers, beers and a match made in Massachusetts",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2026-12-31T19:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-01T23:12:57.171471+00:00"
     },
     {
       "url": "https://www.ufc.com/news/zuffa-boxing-best-fights-2026",
