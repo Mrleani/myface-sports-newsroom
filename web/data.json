@@ -1,23 +1,243 @@
 {
-  "generated_at": "2027-01-01T23:12:59.144549+00:00",
+  "generated_at": "2027-01-02T12:57:37.927538+00:00",
   "stats": {
-    "total": 4984,
+    "total": 5007,
     "categories": {
-      "football": 3370,
-      "formula1": 828,
-      "ufc": 786
+      "football": 3389,
+      "formula1": 831,
+      "ufc": 787
     },
     "priorities": {
-      "HIGH": 1590,
-      "LOW": 2851,
-      "MEDIUM": 543
+      "HIGH": 1592,
+      "LOW": 2870,
+      "MEDIUM": 545
     },
     "sources": 8,
-    "last_scan": "2027-01-01T23:12:57.171471+00:00",
-    "last_scan_new": 30,
+    "last_scan": "2027-01-02T12:57:36.615791+00:00",
+    "last_scan_new": 23,
     "last_scan_errors": 0
   },
   "articles": [
+    {
+      "url": "https://www.formula1.com/en/latest/article/betting-stats-you-can-learn-from-ahead-of-the-2027-season.4ZS3tWOTkMj8cvu8jmzZ6b",
+      "title": "Betting stats to learn from before the 2027 season",
+      "summary": "We look back at the important betting lessons to learn from the 2026 season.",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "LOW",
+      "first_seen": "2027-01-02T12:57:36.615791+00:00"
+    },
+    {
+      "url": "https://www.formula1.com/en/latest/article/5-things-to-be-excited-for-in-the-2027-formula-1-season.2VvK2ahHUPxou2WsrxBCKz",
+      "title": "5 things to be excited for in the 2027 F1 season",
+      "summary": "A new Formula 1 season beckons, with fresh faces, a new-look calendar and exhilarating championship battle all in store…",
+      "category": "formula1",
+      "source": "Formula1.com",
+      "published": null,
+      "priority": "HIGH",
+      "first_seen": "2027-01-02T12:57:36.615791+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o",
+      "title": "Benitez appointed as Ipswich boss",
+      "summary": "Rafael Benitez is appointed the new manager of Ipswich Town on a deal until the summer of 2029.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2027-01-02T12:48:39+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-02T12:57:36.615791+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-premier-league-live-score-updates",
+      "title": "Brighton v Manchester United: Premier League – live",
+      "summary": "⚽ Premier League updates from the 12.30pm GMT kick-off ⚽ Live scores | Table | Follow us on Instagram | Mail Barry Mauricio Pochettino: As the latest ringmaster of the Premier League’s most dysfunctional circus, Mauricio Pochettino was asked for his thoughts on the comparatively well run football club that is Brighton in the build-up to today’s game. “Brighton are having a fantastic season but not only this season, when you see back the way that Brighton is working in the last five, six, seven, maybe 10 years, it’s an amazing journey,” he said. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2027-01-02T12:44:12+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-02T12:57:36.615791+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live",
+      "title": "Rafael Benítez makes shock return as Ipswich manager; Fleetwood say Neal sacked for ‘discriminatory behaviour’ – matchday live",
+      "summary": "⚽ Seven Premier League games in store, 12.30pm GMT start ⚽ Today’s games | Latest tables | Top scorers | Email Alex So if Declan Rice is a thermostat … what other Premier League footballers can we equate to household devices? Is Virgil van Dijk a dishwasher because of his ability to clean everything up and make others look neat and tidy? Is Bruno Fernandes a kettle, blowing hot and cold? Answers in the comments please. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2027-01-02T12:43:56+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-02T12:57:36.615791+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq988prwx7p4o",
+      "title": "Fleetwood fired Neal for 'discriminatory behaviour'",
+      "summary": "League Two club Fleetwood Town say they sacked midfielder Harrison Neal for \"alleged discriminatory behaviour\".",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2027-01-02T12:29:50+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-02T12:57:36.615791+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13629335/rafa-benitez-paul-merson-reacts-to-ipswichs-appointment-of-former-liverpool-boss",
+      "title": "'Flabbergasted!' - Merse reacts to Ipswich's Benitez appointment",
+      "summary": "Paul Merson admits he's 'flabbergasted' by Ipswich's appointment of Rafa Benitez as their new manager.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2027-01-02T12:11:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-02T12:57:36.615791+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/watch/video/13629329/rafael-benitez-jamie-ohara-left-stunned-at-ipswich-announcement-of-new-manager",
+      "title": "'What? Is this a joke?!' - O'Hara's HILARIOUS live reaction to Benitez's appointment",
+      "summary": "The moment Jamie O'Hara, Alan Pardew and Clinton Morrison found out that former Liverpool and Everton boss Rafa Benitez had been appointed the new Ipswich manager.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2027-01-02T11:15:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2027-01-02T12:57:36.615791+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/c52ee3v8wdxgo",
+      "title": "Ipswich reject Forest's bid for defender Davis",
+      "summary": "Ipswich Town reject Nottingham Forest's bid of more than £20m for defender Leif Davis.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2027-01-02T11:11:40+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-02T12:57:36.615791+00:00"
+    },
+    {
+      "url": "https://www.autosport.com/f1/news/bottas-cadillac-reliability-woes-cost-me-50-of-2026-f1-season/10885971",
+      "title": "Bottas: Cadillac reliability woes cost me 50% of 2026 F1 season",
+      "summary": "Valtteri Bottas reckons that Cadillac's mechanical issues across its maiden Formula 1 season cost him about half of the year, as the Finn suffered with poor reliability more than team-mate Sergio Perez. The American squad produced its first F1 car for 2026 and, while performance was always expected to be somewhere near the rear of the field given its status as an all-new entity, reliability ... Keep reading",
+      "category": "formula1",
+      "source": "Autosport F1",
+      "published": "2027-01-02T11:00:11+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-02T12:57:36.615791+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-manchester-united/live/559627",
+      "title": "De Cuyper gives Brighton early lead vs Man Utd LIVE!",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2027-01-02T11:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-02T12:57:36.615791+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13626924/rafa-benitez-appointed-ipswich-head-coach-on-contract-until-2029-following-gary-oneil-sacking",
+      "title": "Ipswich appoint Benitez as manager",
+      "summary": "Ipswich have appointed Rafa Benitez as their new manager.",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2027-01-02T11:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-02T12:57:36.615791+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cvlyy45gxr77o",
+      "title": "'He is encouraged to ask to leave' - the disruption when clubs target your star player",
+      "summary": "Tony Pulis explains how everyone is unsettled at your club when other teams target your key players in January, even if you don't want to sell.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2027-01-02T09:26:07+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-02T12:57:36.615791+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2027/jan/02/brazil-welcome-party-2027-womens-world-cup",
+      "title": "Brazil is ready to welcome you to the Women’s World Cup: it will be one big party | Júlia Belas Trindade",
+      "summary": "As we turn our focus to 2027 we are looking forward to hosting fans from all over the globe to showcase our culture, cuisine and love for football The countdown to the 2027 World Cup is on and in Brazil we are ready to welcome you with open arms. We do not know how many people will attend but early ticket sales suggest it is going to be one big party . Even before the general sale opened more than one million tickets had been sold. If you are looking for a month filled with football, music, culture and unforgettable experiences, there will be no better place to be. If you are planning to attend the June-July extravaganza please do take the time to get to know the country beyond football. Learn a few expressions in Brazilian Portuguese, listen to local music, talk to people and show interest in the places you visit. Brazilians love seeing visitors enjoying the country and a little curiosity goes a long way. Wherever you go and whatever you do you will be even more welcome if you arrive with an open mind. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2027-01-02T08:00:44+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-02T12:57:36.615791+00:00"
+    },
+    {
+      "url": "https://www.theguardian.com/football/2027/jan/02/old-firm-celtic-rangers-martin-oneill-derek-mcinnes-ibrox",
+      "title": "Old Firm clash pits beleaguered O’Neill against merry McInnes at Ibrox",
+      "summary": "Celtic’s backroom failures leave Martin O’Neill in the firing line as Rangers host on Sunday while unbeaten in 21 games Seldom in recent history has it been so appropriate to depict an Old Firm fixture as a tale of two managers. Celtic will cross Glasgow on Sunday with opprobrium swirling around Martin O’Neill. Meanwhile, Derek McInnes is less than half a season from reaching his holy grail at Rangers. Point-missing is something of an art within Scottish football. It has reared its head again around O’Neill, who has been viciously criticised in certain circles amid Celtic’s struggles. The defending champions trail Rangers by four points before the derby, with McInnes’s men rightly strong favourites to swat aside Celtic on the back of a run of 21 games unbeaten. O’Neill, it is none too sensitively claimed, is a 74-year-old clinging on in an environment that moved on from his managerial genre long ago. Continue reading...",
+      "category": "football",
+      "source": "The Guardian Football",
+      "published": "2027-01-02T08:00:44+00:00",
+      "priority": "HIGH",
+      "first_seen": "2027-01-02T12:57:36.615791+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq788x075nzjo",
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2027-01-02T06:37:08+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-02T12:57:36.615791+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o",
+      "title": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
+      "summary": "Cesc Fabregas was 16 when he joined Arsenal at the start of a glittering playing career. Now he is one of Europe's best young coaches.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2027-01-02T06:33:31+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-02T12:57:36.615791+00:00"
+    },
+    {
+      "url": "https://www.mmafighting.com/ufc/529001/mma-pros-celebrate-new-years-2026-highlights",
+      "title": "MMA pros celebrate New Year’s, 2026 highlights",
+      "summary": "As always, the MMA community celebrated New Year’s Eve and New Year’s Day in style, toasting to their victories in 2026 and looking ahead to an even better 2027. By now, the confetti has fallen, the sparklers have gone out, and plenty of fine food and drink has been consumed. But it wasn’t all about […]",
+      "category": "ufc",
+      "source": "MMA Fighting",
+      "published": "2027-01-02T00:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-02T12:57:36.615791+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sounds/play/p0pvfhf4",
+      "title": "Cesc Fabregas: Arsenal, Chelsea & his managerial ambitions",
+      "summary": "How was it leaving La Masia for London at 16, and where did he play his best football?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2027-01-02T00:00:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-02T12:57:36.615791+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o",
+      "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
+      "summary": "Defeat by Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2027-01-01T23:51:39+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-02T12:57:36.615791+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/news/11095/13629103/premier-league-predictions-jones-knows-best-bets-leeds-vs-everton-live-on-friday-night-football",
+      "title": "PL Predictions: How will your team fare this weekend?",
+      "summary": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League .",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2027-01-01T23:20:00+00:00",
+      "priority": "MEDIUM",
+      "first_seen": "2027-01-02T12:57:36.615791+00:00"
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo",
+      "title": "Key man Rice is Arsenal's 'thermostat', says Arteta",
+      "summary": "Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team.",
+      "category": "football",
+      "source": "BBC Sport Football",
+      "published": "2027-01-01T23:17:56+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-02T12:57:36.615791+00:00"
+    },
     {
       "url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no",
       "title": "My family received death threats - Calvert-Lewin",
@@ -45227,6 +45447,16 @@
       "published": "2026-11-11T10:17:09+00:00",
       "priority": "LOW",
       "first_seen": "2026-11-11T13:29:18.531107+00:00"
+    },
+    {
+      "url": "https://www.skysports.com/football/arsenal-vs-ipswich-town/live/559624",
+      "title": "Arsenal vs Ipswich LIVE! Have your say on Town's shock Benitez appointment...",
+      "summary": "",
+      "category": "football",
+      "source": "Sky Sports Football",
+      "published": "2026-11-11T10:05:00+00:00",
+      "priority": "LOW",
+      "first_seen": "2027-01-02T12:57:36.615791+00:00"
     },
     {
       "url": "https://www.theguardian.com/football/2026/nov/11/mauricio-pochettino-manchester-united-usmnt",
